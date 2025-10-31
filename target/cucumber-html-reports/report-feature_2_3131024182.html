@@ -74,7 +74,7 @@ $(document).ready(function() {
   <tbody>
     <tr class="info">
       <td>conduitApp</td>
-      <td>12 May 2025, 23:41</td>
+      <td>29 Oct 2025, 13:52</td>
     </tr>
   </tbody>
 </table>
@@ -127,19 +127,19 @@ $(document).ready(function() {
         <tbody>
         <tr>
           <td class="tagname">conduitApp/feature/SingUp.feature</td>
-          <td      class="passed"    >8</td>
           <td >0</td>
-          <td >0</td>
+          <td      class="failed"    >1</td>
+          <td     class="skipped"   >7</td>
           <td >0</td>
           <td >0</td>
           <td class="total">8</td>
 
-          <td  class="passed"    >1</td>
           <td >0</td>
+          <td  class="failed"    >1</td>
           <td class="total">1</td>
 
-          <td class="duration" data-value="1109823300">1.109</td>
-          <td class="passed">Passed</td>
+          <td class="duration" data-value="2279800">0.002</td>
+          <td class="failed">Failed</td>
         </tr>
         </tbody>
 
@@ -173,7 +173,7 @@ $(document).ready(function() {
 </div>
 
 
-<div class="brief passed">
+<div class="brief failed">
   <span class="keyword indention">Feature</span>
   <span class="name">conduitApp/feature/SingUp.feature</span>
 
@@ -191,12 +191,12 @@ $(document).ready(function() {
 </div>
 
 
-  <span class="lead-duration duration">0.011</span>
+  <span class="lead-duration duration">0.002</span>
 
 
-  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-1">
+  <span data-toggle="collapse" class=" collapsable-control" data-target="#element-1">
 
-<div class="brief passed">
+<div class="brief failed">
   <span class="keyword indention">Background</span>
   <span class="name"></span>
 
@@ -207,16 +207,16 @@ $(document).ready(function() {
   </span>
   <div class="description indention"></div>
 
-  <div id="element-1" class="collapse collapsable-details ">
+  <div id="element-1" class="collapse collapsable-details  in ">
 
 
 
 
 
 <div class="steps inner-level">
-  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-2">
+  <div data-toggle="collapse" class=" collapsable-control" data-target="#steps-2">
 
-<div class="brief passed">
+<div class="brief failed">
   <span class="keyword indention">Steps</span>
   <span class="name"></span>
 
@@ -226,15 +226,15 @@ $(document).ready(function() {
 
   </div>
 
-  <div id="steps-2" class="inner-level collapse collapsable-details ">
+  <div id="steps-2" class="inner-level collapse collapsable-details  in ">
       <div class="step">
 
 
-<div class="brief step-name-* passed">
+<div class="brief step-name-* failed">
   <span class="keyword indention">*</span>
   <span class="name">def dataGenerator = Java.type('helpers.DataGenerator')</span>
 
-  <span class="lead-duration duration">0.011</span>
+  <span class="lead-duration duration">0.002</span>
 
 </div>
 
@@ -243,16 +243,44 @@ $(document).ready(function() {
 
 
 
+  <div class="inner-level">
+    <div class="message indention">
+      <div data-toggle="collapse" class=" collapsable-control" data-target="#msg-3">
+          <a>js</a>
+      </div>
+      <div id="msg-3" class="collapse collapsable-details  in ">
+        <pre>js failed:
+&gt;&gt;&gt;&gt;
+01: Java.type('helpers.DataGenerator')
+&lt;&lt;&lt;&lt;
+org.graalvm.polyglot.PolyglotException: TypeError: Access to host class helpers.DataGenerator is not allowed or does not exist.
+- &lt;js&gt;.:program(Unnamed:1)
+
+classpath:conduitApp/feature/SingUp.feature:4</pre>
+      </div>
+    </div>
+  </div>
+
 
 
 
   <div class="inner-level">
     <div class="docstring indention">
-      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-3">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-4">
           <a>Doc string</a>
       </div>
-      <div id="msg-3" class="collapse collapsable-details">
-        <pre>23:41:46.780 karate.env system property was: null 
+      <div id="msg-4" class="collapse collapsable-details">
+        <pre>13:52:35.617 karate.env system property was: null 
+13:52:35.621 classpath:conduitApp/feature/SingUp.feature:4
+* def dataGenerator = Java.type('helpers.DataGenerator')
+js failed:
+&gt;&gt;&gt;&gt;
+01: Java.type('helpers.DataGenerator')
+&lt;&lt;&lt;&lt;
+org.graalvm.polyglot.PolyglotException: TypeError: Access to host class helpers.DataGenerator is not allowed or does not exist.
+- &lt;js&gt;.:program(Unnamed:1)
+
+classpath:conduitApp/feature/SingUp.feature:4
 </pre>
       </div>
     </div>
@@ -268,7 +296,7 @@ $(document).ready(function() {
       <div class="step">
 
 
-<div class="brief step-name-Given passed">
+<div class="brief step-name-Given skipped">
   <span class="keyword indention">Given</span>
   <span class="name">url apiUrl</span>
 
@@ -312,12 +340,12 @@ $(document).ready(function() {
 </div>
 
 
-  <span class="lead-duration duration">1.097</span>
+  <span class="lead-duration duration">0.000</span>
 
 
-  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-4">
+  <span data-toggle="collapse" class=" collapsable-control" data-target="#element-5">
 
-<div class="brief passed">
+<div class="brief failed">
   <span class="keyword indention">Scenario Outline</span>
   <span class="name">Scenario Outline name: New user Sign Up</span>
 
@@ -328,16 +356,16 @@ $(document).ready(function() {
   </span>
   <div class="description indention"></div>
 
-  <div id="element-4" class="collapse collapsable-details ">
+  <div id="element-5" class="collapse collapsable-details  in ">
 
 
 
 
 
 <div class="steps inner-level">
-  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-5">
+  <div data-toggle="collapse" class=" collapsable-control" data-target="#steps-6">
 
-<div class="brief passed">
+<div class="brief failed">
   <span class="keyword indention">Steps</span>
   <span class="name"></span>
 
@@ -347,16 +375,16 @@ $(document).ready(function() {
 
   </div>
 
-  <div id="steps-5" class="inner-level collapse collapsable-details ">
+  <div id="steps-6" class="inner-level collapse collapsable-details  in ">
       <div class="step">
           <div class="comment indention"># Generar datos aleatorios para el nuevo usuario</div>
 
 
-<div class="brief step-name-* passed">
+<div class="brief step-name-* skipped">
   <span class="keyword indention">*</span>
   <span class="name">def randomEmail = dataGenerator.getRandomEmail()</span>
 
-  <span class="lead-duration duration">0.241</span>
+  <span class="lead-duration duration">0.000</span>
 
 </div>
 
@@ -380,11 +408,11 @@ $(document).ready(function() {
           <div class="comment indention">#* if (!isNoAuth) karate.configure('headers', { Authorization: 'Token ' + accessToken })</div>
 
 
-<div class="brief step-name-* passed">
+<div class="brief step-name-* skipped">
   <span class="keyword indention">*</span>
   <span class="name">def randomUsername = dataGenerator.getRandomUsername()</span>
 
-  <span class="lead-duration duration">0.050</span>
+  <span class="lead-duration duration">0.000</span>
 
 </div>
 
@@ -408,7 +436,7 @@ $(document).ready(function() {
           <div class="comment indention"># Configurar endpoint y cuerpo de la solicitud</div>
 
 
-<div class="brief step-name-Given passed">
+<div class="brief step-name-Given skipped">
   <span class="keyword indention">Given</span>
   <span class="name">path 'users'</span>
 
@@ -435,7 +463,7 @@ $(document).ready(function() {
       <div class="step">
 
 
-<div class="brief step-name-And passed">
+<div class="brief step-name-And skipped">
   <span class="keyword indention">And</span>
   <span class="name">request</span>
 
@@ -453,10 +481,10 @@ $(document).ready(function() {
 
   <div class="inner-level">
     <div class="docstring indention">
-      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-6">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-7">
           <a>Doc string</a>
       </div>
-      <div id="msg-6" class="collapse collapsable-details">
+      <div id="msg-7" class="collapse collapsable-details">
         <pre>{
     &quot;user&quot;: {
         &quot;email&quot;: &quot;#(randomEmail)&quot;,
@@ -478,11 +506,11 @@ $(document).ready(function() {
       <div class="step">
 
 
-<div class="brief step-name-When passed">
+<div class="brief step-name-When skipped">
   <span class="keyword indention">When</span>
   <span class="name">method POST</span>
 
-  <span class="lead-duration duration">0.804</span>
+  <span class="lead-duration duration">0.000</span>
 
 </div>
 
@@ -494,39 +522,6 @@ $(document).ready(function() {
 
 
 
-  <div class="inner-level">
-    <div class="docstring indention">
-      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-7">
-          <a>Doc string</a>
-      </div>
-      <div id="msg-7" class="collapse collapsable-details">
-        <pre>23:41:47.092 request:
-1 &gt; POST https://conduit-api.bondaracademy.com/api/users
-1 &gt; Authorization: Token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoyNTIxM30sImlhdCI6MTc0NzExMTMwNSwiZXhwIjoxNzUyMjk1MzA1fQ.HZXcbKYQc_lhD9JqLud8ywR5Elzgg0Mtvt3AHjvaUQ0
-1 &gt; Content-Type: application/json; charset=UTF-8
-1 &gt; Content-Length: 89
-1 &gt; Host: conduit-api.bondaracademy.com
-1 &gt; Connection: Keep-Alive
-1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
-1 &gt; Accept-Encoding: gzip,deflate
-{&quot;user&quot;:{&quot;email&quot;:&quot;shaniqua@yopmail.com&quot;,&quot;password&quot;:&quot;12345689&quot;,&quot;username&quot;:&quot;shirley.batz&quot;}}
-
-23:41:47.894 response time in milliseconds: 801
-1 &lt; 201
-1 &lt; x-powered-by: Express
-1 &lt; vary: Origin
-1 &lt; content-type: application/json; charset=utf-8
-1 &lt; etag: W/&quot;148-7hiaEV5j8ygRAiLCwdUy0YbzJaQ&quot;
-1 &lt; x-cloud-trace-context: de9f510e3db8f436a2d8e3e6d1c2052d
-1 &lt; date: Tue, 13 May 2025 04:41:48 GMT
-1 &lt; server: Google Frontend
-1 &lt; Content-Length: 328
-{&quot;user&quot;:{&quot;id&quot;:26562,&quot;email&quot;:&quot;shaniqua@yopmail.com&quot;,&quot;username&quot;:&quot;shirley.batz&quot;,&quot;bio&quot;:null,&quot;image&quot;:&quot;https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg&quot;,&quot;token&quot;:&quot;eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoyNjU2Mn0sImlhdCI6MTc0NzExMTMwOCwiZXhwIjoxNzUyMjk1MzA4fQ.ITbfuMstFBADx5PuJNiCS4eqE474No1iDgknZYVa-BE&quot;}}
-
-</pre>
-      </div>
-    </div>
-  </div>
 
 
 
@@ -538,7 +533,7 @@ $(document).ready(function() {
       <div class="step">
 
 
-<div class="brief step-name-Then passed">
+<div class="brief step-name-Then skipped">
   <span class="keyword indention">Then</span>
   <span class="name">status 201</span>
 

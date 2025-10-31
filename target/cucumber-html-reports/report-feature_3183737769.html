@@ -74,7 +74,7 @@ $(document).ready(function() {
   <tbody>
     <tr class="info">
       <td>conduitApp</td>
-      <td>12 May 2025, 23:41</td>
+      <td>31 Oct 2025, 14:04</td>
     </tr>
   </tbody>
 </table>
@@ -127,19 +127,19 @@ $(document).ready(function() {
         <tbody>
         <tr>
           <td class="tagname">conduitApp/feature/Articles.feature</td>
-          <td      class="passed"    >13</td>
+          <td      class="passed"    >6</td>
+          <td      class="failed"    >2</td>
+          <td     class="skipped"   >11</td>
           <td >0</td>
           <td >0</td>
-          <td >0</td>
-          <td >0</td>
-          <td class="total">13</td>
+          <td class="total">19</td>
 
-          <td  class="passed"    >1</td>
           <td >0</td>
+          <td  class="failed"    >1</td>
           <td class="total">1</td>
 
-          <td class="duration" data-value="2149084300">2.149</td>
-          <td class="passed">Passed</td>
+          <td class="duration" data-value="1961640000">1.961</td>
+          <td class="failed">Failed</td>
         </tr>
         </tbody>
 
@@ -171,7 +171,7 @@ $(document).ready(function() {
 </div>
 
 
-<div class="brief passed">
+<div class="brief failed">
   <span class="keyword indention">Feature</span>
   <span class="name">conduitApp/feature/Articles.feature</span>
 
@@ -189,12 +189,12 @@ $(document).ready(function() {
 </div>
 
 
-  <span class="lead-duration duration">1.385</span>
+  <span class="lead-duration duration">1.961</span>
 
 
-  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-1">
+  <span data-toggle="collapse" class=" collapsable-control" data-target="#element-1">
 
-<div class="brief passed">
+<div class="brief failed">
   <span class="keyword indention">Background</span>
   <span class="name"></span>
 
@@ -205,16 +205,16 @@ $(document).ready(function() {
   </span>
   <div class="description indention"></div>
 
-  <div id="element-1" class="collapse collapsable-details ">
+  <div id="element-1" class="collapse collapsable-details  in ">
 
 
 
 
 
 <div class="steps inner-level">
-  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-2">
+  <div data-toggle="collapse" class=" collapsable-control" data-target="#steps-2">
 
-<div class="brief passed">
+<div class="brief failed">
   <span class="keyword indention">Steps</span>
   <span class="name"></span>
 
@@ -224,15 +224,15 @@ $(document).ready(function() {
 
   </div>
 
-  <div id="steps-2" class="inner-level collapse collapsable-details ">
+  <div id="steps-2" class="inner-level collapse collapsable-details  in ">
       <div class="step">
 
 
-<div class="brief step-name-Given passed">
-  <span class="keyword indention">Given</span>
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
   <span class="name">url apiUrl</span>
 
-  <span class="lead-duration duration">0.001</span>
+  <span class="lead-duration duration">0.000</span>
 
 </div>
 
@@ -250,7 +250,64 @@ $(document).ready(function() {
           <a>Doc string</a>
       </div>
       <div id="msg-3" class="collapse collapsable-details">
-        <pre>23:41:44.091 &lt;&lt; lock released, cached callSingle: classpath:helpers/CreateToken.feature
+        <pre>14:02:12.336 karate.env system property was: null 
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* failed">
+  <span class="keyword indention">*</span>
+  <span class="name">def tokenResponse = callonce read('classpath:Helpers/CreateToken.feature')</span>
+
+  <span class="lead-duration duration">0.988</span>
+
+</div>
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="message indention">
+      <div data-toggle="collapse" class=" collapsable-control" data-target="#msg-4">
+          <a>status</a>
+      </div>
+      <div id="msg-4" class="collapse collapsable-details  in ">
+        <pre>status code was: 403, expected: 200, response time in milliseconds: 948, url: https://conduit-api.bondaracademy.com/api/users/login, response: 
+{&quot;errors&quot;:{&quot;email or password&quot;:[&quot;is invalid&quot;]}}
+classpath:Helpers/CreateToken.feature:8
+classpath:conduitApp/feature/Articles.feature:4</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-5">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-5" class="collapse collapsable-details">
+        <pre>14:02:13.329 classpath:conduitApp/feature/Articles.feature:4
+* def tokenResponse = callonce read('classpath:Helpers/CreateToken.feature')
+status code was: 403, expected: 200, response time in milliseconds: 948, url: https://conduit-api.bondaracademy.com/api/users/login, response: 
+{&quot;errors&quot;:{&quot;email or password&quot;:[&quot;is invalid&quot;]}}
+classpath:Helpers/CreateToken.feature:8
+classpath:conduitApp/feature/Articles.feature:4
 </pre>
       </div>
     </div>
@@ -268,7 +325,7 @@ $(document).ready(function() {
 
 <div class="brief step-name- passed">
   <span class="keyword indention"></span>
-  <span class="name">helpers/CreateToken.feature</span>
+  <span class="name">Helpers/CreateToken.feature</span>
 
   <span class="lead-duration duration">0.000</span>
 
@@ -297,7 +354,7 @@ $(document).ready(function() {
   <span class="keyword indention">&gt; Given</span>
   <span class="name">url apiUrl</span>
 
-  <span class="lead-duration duration">0.001</span>
+  <span class="lead-duration duration">0.000</span>
 
 </div>
 
@@ -311,50 +368,11 @@ $(document).ready(function() {
 
   <div class="inner-level">
     <div class="docstring indention">
-      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-4">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-6">
           <a>Doc string</a>
       </div>
-      <div id="msg-4" class="collapse collapsable-details">
-        <pre>23:41:42.638 karate.env system property was: null 
-23:41:42.647 &gt;&gt; lock acquired, begin callSingle: classpath:helpers/CreateToken.feature
-</pre>
-      </div>
-    </div>
-  </div>
-
-
-
-
-
-
-
-      </div>
-      <div class="step">
-
-
-<div class="brief step-name-&amp;gt; * passed">
-  <span class="keyword indention">&gt; *</span>
-  <span class="name">print 'Valor de apiUrl:', apiUrl</span>
-
-  <span class="lead-duration duration">0.002</span>
-
-</div>
-
-
-
-
-
-
-
-
-
-  <div class="inner-level">
-    <div class="docstring indention">
-      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-5">
-          <a>Doc string</a>
-      </div>
-      <div id="msg-5" class="collapse collapsable-details">
-        <pre>23:41:42.708 [print] Valor de apiUrl: https://conduit-api.bondaracademy.com/api/ 
+      <div id="msg-6" class="collapse collapsable-details">
+        <pre>14:02:12.343 &gt;&gt; lock acquired, begin callonce: read('classpath:Helpers/CreateToken.feature')
 </pre>
       </div>
     </div>
@@ -399,9 +417,9 @@ $(document).ready(function() {
 
 <div class="brief step-name-&amp;gt; And passed">
   <span class="keyword indention">&gt; And</span>
-  <span class="name">request</span>
+  <span class="name">request {&quot;user&quot;: {&quot;email&quot;: &quot;#(userEmail)&quot;,&quot;password&quot;: &quot;#(userPassword)&quot;}}</span>
 
-  <span class="lead-duration duration">0.041</span>
+  <span class="lead-duration duration">0.016</span>
 
 </div>
 
@@ -413,21 +431,6 @@ $(document).ready(function() {
 
 
 
-  <div class="inner-level">
-    <div class="docstring indention">
-      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-6">
-          <a>Doc string</a>
-      </div>
-      <div id="msg-6" class="collapse collapsable-details">
-        <pre>{
-    &quot;user&quot;: {
-        &quot;email&quot;: &quot;#(UserEmail)&quot;,
-        &quot;password&quot;: &quot;#(UserPassword)&quot;
-    }
-}</pre>
-      </div>
-    </div>
-  </div>
 
 
 
@@ -441,9 +444,9 @@ $(document).ready(function() {
 
 <div class="brief step-name-&amp;gt; When passed">
   <span class="keyword indention">&gt; When</span>
-  <span class="name">method post</span>
+  <span class="name">method Post</span>
 
-  <span class="lead-duration duration">1.331</span>
+  <span class="lead-duration duration">0.951</span>
 
 </div>
 
@@ -461,27 +464,27 @@ $(document).ready(function() {
           <a>Doc string</a>
       </div>
       <div id="msg-7" class="collapse collapsable-details">
-        <pre>23:41:43.056 request:
+        <pre>14:02:12.371 request:
 1 &gt; POST https://conduit-api.bondaracademy.com/api/users/login
 1 &gt; Content-Type: application/json; charset=UTF-8
-1 &gt; Content-Length: 64
+1 &gt; Content-Length: 62
 1 &gt; Host: conduit-api.bondaracademy.com
 1 &gt; Connection: Keep-Alive
 1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
 1 &gt; Accept-Encoding: gzip,deflate
-{&quot;user&quot;:{&quot;email&quot;:&quot;zony123rbd@gmail.com&quot;,&quot;password&quot;:&quot;123456789&quot;}}
+{&quot;user&quot;:{&quot;email&quot;:&quot;#(userEmail)&quot;,&quot;password&quot;:&quot;#(userPassword)&quot;}}
 
-23:41:44.081 response time in milliseconds: 1022
-1 &lt; 200
+14:02:13.320 response time in milliseconds: 948
+1 &lt; 403
 1 &lt; x-powered-by: Express
 1 &lt; vary: Origin
 1 &lt; content-type: application/json; charset=utf-8
-1 &lt; etag: W/&quot;140-VzGYQguzZkloxlcMsUOTw8CBGHk&quot;
-1 &lt; x-cloud-trace-context: a71d3939c5bcd78c22e0863dceac0e69
-1 &lt; date: Tue, 13 May 2025 04:41:45 GMT
+1 &lt; etag: W/&quot;2f-83PWxEwXkLR3WfVjo3wqB0FwKlU&quot;
+1 &lt; x-cloud-trace-context: 4bb49a423f9a65efc97787fb10be6fcf;o=1
+1 &lt; date: Fri, 31 Oct 2025 19:02:13 GMT
 1 &lt; server: Google Frontend
-1 &lt; Content-Length: 320
-{&quot;user&quot;:{&quot;email&quot;:&quot;zony123rbd@gmail.com&quot;,&quot;username&quot;:&quot;sandrovillegas&quot;,&quot;bio&quot;:&quot;asd&quot;,&quot;image&quot;:&quot;https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg&quot;,&quot;token&quot;:&quot;eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoyNTIxM30sImlhdCI6MTc0NzExMTMwNSwiZXhwIjoxNzUyMjk1MzA1fQ.HZXcbKYQc_lhD9JqLud8ywR5Elzgg0Mtvt3AHjvaUQ0&quot;}}
+1 &lt; Content-Length: 47
+{&quot;errors&quot;:{&quot;email or password&quot;:[&quot;is invalid&quot;]}}
 
 </pre>
       </div>
@@ -498,9 +501,64 @@ $(document).ready(function() {
       <div class="step">
 
 
-<div class="brief step-name-&amp;gt; Then passed">
+<div class="brief step-name-&amp;gt; Then failed">
   <span class="keyword indention">&gt; Then</span>
   <span class="name">status 200</span>
+
+  <span class="lead-duration duration">0.003</span>
+
+</div>
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="message indention">
+      <div data-toggle="collapse" class=" collapsable-control" data-target="#msg-8">
+          <a>status</a>
+      </div>
+      <div id="msg-8" class="collapse collapsable-details  in ">
+        <pre>status code was: 403, expected: 200, response time in milliseconds: 948, url: https://conduit-api.bondaracademy.com/api/users/login, response: 
+{&quot;errors&quot;:{&quot;email or password&quot;:[&quot;is invalid&quot;]}}
+classpath:Helpers/CreateToken.feature:8</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-9">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-9" class="collapse collapsable-details">
+        <pre>14:02:13.325 classpath:Helpers/CreateToken.feature:8
+Then status 200
+status code was: 403, expected: 200, response time in milliseconds: 948, url: https://conduit-api.bondaracademy.com/api/users/login, response: 
+{&quot;errors&quot;:{&quot;email or password&quot;:[&quot;is invalid&quot;]}}
+classpath:Helpers/CreateToken.feature:8
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-&amp;gt; * skipped">
+  <span class="keyword indention">&gt; *</span>
+  <span class="name">def authToken = response.user.token</span>
 
   <span class="lead-duration duration">0.000</span>
 
@@ -525,11 +583,65 @@ $(document).ready(function() {
       <div class="step">
 
 
-<div class="brief step-name-&amp;gt; * passed">
-  <span class="keyword indention">&gt; *</span>
-  <span class="name">def authToken =  response.user.token</span>
+<div class="brief step-name-* skipped">
+  <span class="keyword indention">*</span>
+  <span class="name">def accessToken = tokenResponse.authToken</span>
 
-  <span class="lead-duration duration">0.006</span>
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* skipped">
+  <span class="keyword indention">*</span>
+  <span class="name">header Authorization = 'Token ' + accessToken</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* skipped">
+  <span class="keyword indention">*</span>
+  <span class="name">print 'Token usado:', accessToken</span>
+
+  <span class="lead-duration duration">0.000</span>
 
 </div>
 
@@ -567,14 +679,14 @@ $(document).ready(function() {
 </div>
 
 
-  <span class="lead-duration duration">0.763</span>
+  <span class="lead-duration duration">0.000</span>
 
 
-  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-8">
+  <span data-toggle="collapse" class=" collapsable-control" data-target="#element-10">
 
-<div class="brief passed">
+<div class="brief failed">
   <span class="keyword indention">Scenario</span>
-  <span class="name">create new articulo</span>
+  <span class="name">Create new article</span>
 
 
      <i class="chevron fa fa-fw"></i>
@@ -583,16 +695,16 @@ $(document).ready(function() {
   </span>
   <div class="description indention"></div>
 
-  <div id="element-8" class="collapse collapsable-details ">
+  <div id="element-10" class="collapse collapsable-details  in ">
 
 
 
 
 
 <div class="steps inner-level">
-  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-9">
+  <div data-toggle="collapse" class=" collapsable-control" data-target="#steps-11">
 
-<div class="brief passed">
+<div class="brief failed">
   <span class="keyword indention">Steps</span>
   <span class="name"></span>
 
@@ -602,14 +714,66 @@ $(document).ready(function() {
 
   </div>
 
-  <div id="steps-9" class="inner-level collapse collapsable-details ">
+  <div id="steps-11" class="inner-level collapse collapsable-details  in ">
       <div class="step">
-          <div class="comment indention">#print 'Valor de apiUrl:', Token</div>
-          <div class="comment indention">#Given header Authorization = 'Token '+token</div>
 
 
-<div class="brief step-name-And passed">
-  <span class="keyword indention">And</span>
+<div class="brief step-name-* skipped">
+  <span class="keyword indention">*</span>
+  <span class="name">def random = Math.floor(Math.random() * 100000)</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* skipped">
+  <span class="keyword indention">*</span>
+  <span class="name">def title = 'Articulo Karate ' + random</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Given skipped">
+  <span class="keyword indention">Given</span>
   <span class="name">path 'articles'</span>
 
   <span class="lead-duration duration">0.000</span>
@@ -635,7 +799,7 @@ $(document).ready(function() {
       <div class="step">
 
 
-<div class="brief step-name-And passed">
+<div class="brief step-name-And skipped">
   <span class="keyword indention">And</span>
   <span class="name">request</span>
 
@@ -653,16 +817,16 @@ $(document).ready(function() {
 
   <div class="inner-level">
     <div class="docstring indention">
-      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-10">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-12">
           <a>Doc string</a>
       </div>
-      <div id="msg-10" class="collapse collapsable-details">
+      <div id="msg-12" class="collapse collapsable-details">
         <pre>{
     &quot;article&quot;: {
         &quot;tagList&quot;: [],
-        &quot;title&quot;: &quot;asdsas2SSSssdSSSWEs wssss&quot;,
-        &quot;description&quot;: &quot;das223&quot;,
-        &quot;body&quot;: &quot;dsa2da424s2&quot;
+        &quot;title&quot;: &quot;#(title)&quot;,
+        &quot;description&quot;: &quot;descripcion de prueba&quot;,
+        &quot;body&quot;: &quot;contenido de prueba&quot;
     }
 }</pre>
       </div>
@@ -679,11 +843,11 @@ $(document).ready(function() {
       <div class="step">
 
 
-<div class="brief step-name-When passed">
+<div class="brief step-name-When skipped">
   <span class="keyword indention">When</span>
-  <span class="name">method post</span>
+  <span class="name">method POST</span>
 
-  <span class="lead-duration duration">0.762</span>
+  <span class="lead-duration duration">0.000</span>
 
 </div>
 
@@ -695,39 +859,6 @@ $(document).ready(function() {
 
 
 
-  <div class="inner-level">
-    <div class="docstring indention">
-      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-11">
-          <a>Doc string</a>
-      </div>
-      <div id="msg-11" class="collapse collapsable-details">
-        <pre>23:41:44.103 request:
-1 &gt; POST https://conduit-api.bondaracademy.com/api/articles
-1 &gt; Authorization: Token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoyNTIxM30sImlhdCI6MTc0NzExMTMwNSwiZXhwIjoxNzUyMjk1MzA1fQ.HZXcbKYQc_lhD9JqLud8ywR5Elzgg0Mtvt3AHjvaUQ0
-1 &gt; Content-Type: application/json; charset=UTF-8
-1 &gt; Content-Length: 106
-1 &gt; Host: conduit-api.bondaracademy.com
-1 &gt; Connection: Keep-Alive
-1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
-1 &gt; Accept-Encoding: gzip,deflate
-{&quot;article&quot;:{&quot;tagList&quot;:[],&quot;title&quot;:&quot;asdsas2SSSssdSSSWEs wssss&quot;,&quot;description&quot;:&quot;das223&quot;,&quot;body&quot;:&quot;dsa2da424s2&quot;}}
-
-23:41:44.862 response time in milliseconds: 758
-1 &lt; 201
-1 &lt; x-powered-by: Express
-1 &lt; vary: Origin
-1 &lt; content-type: application/json; charset=utf-8
-1 &lt; etag: W/&quot;194-f1Z3TP8CgoeBvfy1qvXFfTCdj3I&quot;
-1 &lt; x-cloud-trace-context: dcbd7df1999a9cd8b922c855b69d6db9
-1 &lt; date: Tue, 13 May 2025 04:41:45 GMT
-1 &lt; server: Google Frontend
-1 &lt; Content-Length: 404
-{&quot;article&quot;:{&quot;slug&quot;:&quot;asdsas2SSSssdSSSWEs-wssss-25213&quot;,&quot;title&quot;:&quot;asdsas2SSSssdSSSWEs wssss&quot;,&quot;description&quot;:&quot;das223&quot;,&quot;body&quot;:&quot;dsa2da424s2&quot;,&quot;tagList&quot;:[],&quot;createdAt&quot;:&quot;2025-05-13T04:41:45.750Z&quot;,&quot;updatedAt&quot;:&quot;2025-05-13T04:41:45.750Z&quot;,&quot;favorited&quot;:false,&quot;favoritesCount&quot;:0,&quot;author&quot;:{&quot;username&quot;:&quot;sandrovillegas&quot;,&quot;bio&quot;:&quot;asd&quot;,&quot;image&quot;:&quot;https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg&quot;,&quot;following&quot;:false}}}
-
-</pre>
-      </div>
-    </div>
-  </div>
 
 
 
@@ -739,9 +870,36 @@ $(document).ready(function() {
       <div class="step">
 
 
-<div class="brief step-name-Then passed">
+<div class="brief step-name-Then skipped">
   <span class="keyword indention">Then</span>
   <span class="name">status 201</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And skipped">
+  <span class="keyword indention">And</span>
+  <span class="name">match response.article.title == title</span>
 
   <span class="lead-duration duration">0.000</span>
 

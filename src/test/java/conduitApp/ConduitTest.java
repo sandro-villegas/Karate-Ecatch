@@ -18,7 +18,7 @@ class ConduitTest {
 
     @Karate.Test
     Karate testTags() {
-        return Karate.run().tags("@debug").relativeTo(getClass());
+        return Karate.run().tags("@P1").relativeTo(getClass());
 
     }
 

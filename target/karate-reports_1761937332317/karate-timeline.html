@@ -1,0 +1,32 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <title>Karate Timeline</title>
+    <style>
+      body, html { font-family: arial, sans-serif; font-size: 11pt; }
+      #visualization { box-sizing: border-box; width: 100%; height: 300px; }
+      .vis-item.failed { background-color: #F2928C; }
+      .page-heading { padding: 0.5em; margin-bottom: 0.5em; background-color: lightcyan; border: 1px solid gray; }
+    </style>
+    <script src="res/vis.min.js"></script>
+    <link href="res/vis.min.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <div class="page-heading">
+      <a href="karate-summary.html">Summary</a>
+    </div>     
+    <div id="visualization"></div>
+    <script>
+var groups = [{"content":"main","id":1}];
+var items = [{"id":1,"group":1,"content":"conduitApp\/feature\/Articles[1:9]","start":1761937238889,"end":1761937239506,"title":"conduitApp\/feature\/Articles[1:9] 14:00:38.889-14:00:39.506 Create new article","className":"failed"},{"id":2,"group":1,"content":"conduitApp\/feature\/HomePage[1:7]","start":1761937239705,"end":1761937240241,"title":"conduitApp\/feature\/HomePage[1:7] 14:00:39.705-14:00:40.241 Get all tags","className":"failed"},{"id":3,"group":1,"content":"conduitApp\/feature\/Processcomplet[1:10]","start":1761937240409,"end":1761937241329,"title":"conduitApp\/feature\/Processcomplet[1:10] 14:00:40.409-14:00:41.329 Proceso completado","className":"failed"}];
+</script>
+    <script>
+      var container = document.getElementById('visualization');
+      var timeline = new vis.Timeline(container);
+      timeline.setOptions({groupOrder: 'content'});
+      timeline.setGroups(new vis.DataSet(groups));
+      timeline.setItems(new vis.DataSet(items));
+    </script>
+  </body>
+</html>

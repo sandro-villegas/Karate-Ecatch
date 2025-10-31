@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/>
+    <link rel="stylesheet" href="res/bootstrap.min.css" type="text/css"/>
+    <link rel="stylesheet" href="res/karate-report.css" type="text/css"/>
+    <link rel="shortcut icon" href="favicon.ico"/>
+    <script type="text/javascript" src="res/jquery.min.js"></script>
+    <script type="text/javascript" src="res/jquery.tablesorter.min.js"></script>
+    <script type="text/javascript" src="res/jquery-ui.min.js"></script>
+    <script type="text/javascript" src="res/bootstrap.min.js"></script>
+    <script type="text/javascript" src="res/karate-report.js"></script>
+    <script type="text/javascript" src="res/Resemble.js"></script>
+    <script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.async=!0,p.src=s.api_host+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
+  api_host:'https://app.posthog.com',
+  persistence:'localStorage',
+  autocapture:false,
+  capture_pageview:false,
+  api_transport:'sendBeacon',
+  loaded: function(posthog) { 
+    posthog.capture("report_feature",{distinct_id:"60c1b4cd-7c70-469d-b7e3-1172fc473588",karate_version:"1.5.0",karate_meta:null});
+  }
+});
+</script>
+
+    <title>conduitApp.feature.Processcomplet</title>
+  </head>
+  <body>
+    <div id="root-container">
+      <div id="leftnav">
+        
+        <div>
+  <div class="nav-logo">
+    <a href="https://karatelabs.io">
+      <img src="karate-labs-logo-ring.svg" alt="Karate Labs"/>
+    </a>
+    <div class="nav-count">
+      <div id="nav-pass" class="bg-success">0</div>
+      <div id="nav-fail" class="bg-danger">1</div>
+    </div>
+  </div>
+  <div id="nav-env">
+    <div></div>
+  </div>
+  <div id="nav-type">
+    <div>Scenarios</div>
+  </div>
+  <div id="nav-date">
+    <div>2025-10-30 07:47:03 p. m.</div>
+  </div>
+</div>
+
+        <div class="nav-container">
+          <div class="nav-item failed">
+            <a href="#[1:7]"><span>[1:7]</span> <span>Proceso completado</span></a>
+          </div>
+        </div>
+      </div>
+      <div id="content">
+        <div class="page-heading alert alert-primary">
+          <a href="karate-summary.html">Summary</a><span class="feature-label">|</span>
+          <a href="karate-tags.html">Tags</a><span class="feature-label">|</span>
+          <span class="feature-label">Feature:</span>
+          <span class="feature-path">conduitApp/feature/Processcomplet.feature</span><span class="feature-label">|</span>
+          <span class="feature-name">Test for the home page</span>
+          <span class="feature-description"></span>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[1:7]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                <a class="badge badge-primary" href="karate-tags.html">P1</a>
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[1:7]</span>
+                <span class="scenario-name">Proceso completado</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time failed">
+              <span>ms:</span>&nbsp;<span>80</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[1:7]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[1:7]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.4">
+      <div class="step-ref bg-step">4</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>url apiUrl_ia_tramites</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.4">19:47:03.554 karate.env system property was: null 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:7]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell failed">
+        <span>*</span>&nbsp;<span>def authToken2 = callonce read(&#39;classpath:Helpers/Authentificacion.feature&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell failed">79</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.5">19:47:03.679 classpath:conduitApp/feature/Processcomplet.feature:5
+* def authToken2 = callonce read(&#39;classpath:Helpers/Authentificacion.feature&#39;)
+net.minidev.json.parser.ParseException: Unexpected character (#) at position 54.
+classpath:Helpers/Authentificacion.feature:6
+classpath:conduitApp/feature/Processcomplet.feature:5
+</div>   
+
+  <div>
+        
+    <div class="step-row">
+      <div class="step-container" id="0.5.0.call">
+        <div class="step-ref bg-step">&gt;&gt;</div>
+        <div class="step-indent"></div>
+        <div class="step-cell passed">Helpers.Authentificacion</div>
+      </div>
+      <div class="time-cell passed">54</div>
+    </div>
+    <div>
+      <div><div>
+  
+
+  
+
+  <div class="step-row" data-parent="0.5.0.call">
+    <div class="step-container" id="0.5.0.call.0.5">
+      <div class="step-ref bg-step">5</div>
+      <div class="step-indent"></div>
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>url apiUrlEcatch</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.5.0.call.0.5">19:47:03.605 &gt;&gt; lock acquired, begin callonce: read(&#39;classpath:Helpers/Authentificacion.feature&#39;)
+</div>   
+
+  
+
+</div>
+</div>
+      <div><div>
+  
+
+  
+
+  <div class="step-row" data-parent="0.5.0.call">
+    <div class="step-container" id="0.5.0.call.0.6">
+      <div class="step-ref bg-step">6</div>
+      <div class="step-indent"></div>
+      <div class="step-cell failed">
+        <span>And</span>&nbsp;<span>request</span>
+      </div>
+    </div>
+    <div class="time-cell failed">54</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.5.0.call.0.6">{
+&quot;id&quot;: &quot;#(id)&quot;,
+&quot;password&quot;: &quot;#(password)&quot;,
+&quot;client_id&quot;#(client_id),
+&quot;host_name&quot;: &quot;#(host_name)&quot;,
+&quot;domain&quot;: &quot;#(domain)&quot;
+}</div>
+
+  
+
+  <div class="preformatted" data-parent="0.5.0.call.0.6">19:47:03.674 classpath:Helpers/Authentificacion.feature:6
+And request
+&quot;&quot;&quot;
+{
+&quot;id&quot;: &quot;#(id)&quot;,
+&quot;password&quot;: &quot;#(password)&quot;,
+&quot;client_id&quot;#(client_id),
+&quot;host_name&quot;: &quot;#(host_name)&quot;,
+&quot;domain&quot;: &quot;#(domain)&quot;
+}
+&quot;&quot;&quot;
+net.minidev.json.parser.ParseException: Unexpected character (#) at position 54.
+classpath:Helpers/Authentificacion.feature:6
+</div>   
+
+  
+
+</div>
+</div>
+      <div><div>
+  
+
+  
+
+  <div class="step-row" data-parent="0.5.0.call">
+    <div class="step-container" id="0.5.0.call.0.16">
+      <div class="step-ref bg-step">16</div>
+      <div class="step-indent"></div>
+      <div class="step-cell skipped">
+        <span>When</span>&nbsp;<span>method POST</span>
+      </div>
+    </div>
+    <div class="time-cell skipped">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+      <div><div>
+  
+
+  
+
+  <div class="step-row" data-parent="0.5.0.call">
+    <div class="step-container" id="0.5.0.call.0.17">
+      <div class="step-ref bg-step">17</div>
+      <div class="step-indent"></div>
+      <div class="step-cell skipped">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell skipped">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+      <div><div>
+  
+
+  
+
+  <div class="step-row" data-parent="0.5.0.call">
+    <div class="step-container" id="0.5.0.call.0.18">
+      <div class="step-ref bg-step">18</div>
+      <div class="step-indent"></div>
+      <div class="step-cell skipped">
+        <span>*</span>&nbsp;<span>def authToken2 = response.data.access_token</span>
+      </div>
+    </div>
+    <div class="time-cell skipped">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+    </div>    
+  </div>
+
+</div>
+</div>
+          <div data-parent="[1:7]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell skipped">
+        <span>*</span>&nbsp;<span>print authToken2</span>
+      </div>
+    </div>
+    <div class="time-cell skipped">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.8">
+      <div class="step-ref skipped">8</div>
+      
+      <div class="step-cell skipped">
+        <span>And</span>&nbsp;<span>request</span>
+      </div>
+    </div>
+    <div class="time-cell skipped">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.8">{
+    &quot;process_type_id&quot;: 3,
+    &quot;process_id&quot;: &quot;1abd76c2-7f09-4103-ba90-660417f00812&quot;,
+    &quot;tramites&quot;: [
+        {
+            &quot;numero_tramite&quot;: 1,
+            &quot;tipo_tramite&quot;: &quot;Tramites de trabajadores -- uuid&quot;,
+            &quot;estado_tramite&quot;: &quot;APROBADO&quot;,
+            &quot;documentos&quot;: [
+                {
+                    &quot;tipo_documento&quot;: &quot;Formulario de afiliación y novedades de trabajadores-uuid&quot;,
+                    &quot;fecha_clasificacion&quot;: &quot;2024-10-01T10:00:00Z&quot;,
+                    &quot;fecha_indexacion&quot;: &quot;2024-10-01T10:00:00Z&quot;,
+                    &quot;datos&quot;: [
+                        {
+                            &quot;campos_ilegibles&quot;: []
+                        }
+                    ],
+                    &quot;posiciones&quot;: {},
+                    &quot;scoring&quot;: {
+                        &quot;tiplogia_scoring&quot;: 95.8
+                    },
+                    &quot;paginas&quot;: [
+                        {
+                            &quot;page_number&quot;: 1,
+                            &quot;encoding&quot;: &quot;&quot;,
+                            &quot;file_name&quot;: &quot;documento1_page1.png&quot;,
+                            &quot;url&quot;: &quot;/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba.png&quot;
+                        },
+                        {
+                            &quot;page_number&quot;: 2,
+                            &quot;encoding&quot;: &quot;&quot;,
+                            &quot;file_name&quot;: &quot;documento1_page2.png&quot;,
+                            &quot;url&quot;: &quot;/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba_2.png&quot;
+                        }
+                    ],
+                    &quot;archivo_agrupado&quot;: {
+                        &quot;encoding&quot;: &quot;&quot;,
+                        &quot;file_name&quot;: &quot;DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;,
+                        &quot;url&quot;: &quot;FTP:RUTA/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;
+                    },
+                    &quot;documento_ilegible&quot;: false
+                },
+                {
+                    &quot;tipo_documento&quot;: &quot;Documento de identidad - uuid&quot;,
+                    &quot;fecha_clasificacion&quot;: &quot;2024-10-01T10:00:00Z&quot;,
+                    &quot;fecha_indexacion&quot;: &quot;2024-10-01T10:00:00Z&quot;,
+                    &quot;datos&quot;: [
+                        {
+                            &quot;datos_identificacion&quot;: {
+                                &quot;di_primer_nombre&quot;: &quot;JUAN&quot;,
+                                &quot;segundo_nombre&quot;: &quot;CARLOS&quot;,
+                                &quot;primer_apellido&quot;: &quot;PEREZ&quot;,
+                                &quot;segundo_apellido&quot;: &quot;LOPEZ&quot;,
+                                &quot;tipo_identificacion&quot;: &quot;CC&quot;,
+                                &quot;di_numero_identificacion&quot;: &quot;1234567890&quot;,
+                                &quot;fecha_nacimiento&quot;: &quot;1995-08-12&quot;,
+                                &quot;nacionalidad&quot;: &quot;CO&quot;,
+                                &quot;genero&quot;: &quot;M&quot;,
+                                &quot;campos_ilegibles&quot;: [
+                                    &quot;di_primer_nombre&quot;,
+                                    &quot;di_numero_identificacion&quot;
+                                ]
+                            }
+                        }
+                    ],
+                    &quot;posiciones&quot;: {},
+                    &quot;scoring&quot;: {
+                        &quot;datos_identificacion_scoring&quot;: {
+                            &quot;tiplogia_scoring&quot;: 98.2
+                        }
+                    },
+                    &quot;paginas&quot;: [
+                        {
+                            &quot;page_number&quot;: 1,
+                            &quot;encoding&quot;: &quot;&quot;,
+                            &quot;file_name&quot;: &quot;documento3_page3.png&quot;,
+                            &quot;url&quot;: &quot;https://example.com/documento3_page3.png&quot;
+                        }
+                    ],
+                    &quot;archivo_agrupado&quot;: {
+                        &quot;encoding&quot;: &quot;&quot;,
+                        &quot;file_name&quot;: &quot;DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;,
+                        &quot;url&quot;: &quot;https://example.com/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;
+                    },
+                    &quot;documento_ilegible&quot;: false
+                }
+            ]
+        }
+    ]
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.102">
+      <div class="step-ref skipped">102</div>
+      
+      <div class="step-cell skipped">
+        <span>When</span>&nbsp;<span>method Post</span>
+      </div>
+    </div>
+    <div class="time-cell skipped">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.103">
+      <div class="step-ref skipped">103</div>
+      
+      <div class="step-cell skipped">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell skipped">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.104">
+      <div class="step-ref skipped">104</div>
+      
+      <div class="step-cell skipped">
+        <span>*</span>&nbsp;<span>print response</span>
+      </div>
+    </div>
+    <div class="time-cell skipped">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+

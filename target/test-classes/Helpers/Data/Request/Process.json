@@ -1,0 +1,91 @@
+ {
+                "process_type_id": 3,
+                "process_id": "1abd76c2-7f09-4103-ba90-660417f00812",
+                "tramites": [
+                    {
+                        "numero_tramite": 1,
+                        "tipo_tramite": "Tramites de trabajadores -- uuid",
+                        "estado_tramite": "APROBADO",
+                        "documentos": [
+                            {
+                                "tipo_documento": "Formulario de afiliación y novedades de trabajadores-uuid",
+                                "fecha_clasificacion": "2024-10-01T10:00:00Z",
+                                "fecha_indexacion": "2024-10-01T10:00:00Z",
+                                "datos": [
+                                    {
+                                        "campos_ilegibles": []
+                                    }
+                                ],
+                                "posiciones": {},
+                                "scoring": {
+                                    "tiplogia_scoring": 95.8
+                                },
+                                "paginas": [
+                                    {
+                                        "page_number": 1,
+                                        "encoding": "",
+                                        "file_name": "documento1_page1.png",
+                                        "url": "/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba.png"
+                                    },
+                                    {
+                                        "page_number": 2,
+                                        "encoding": "",
+                                        "file_name": "documento1_page2.png",
+                                        "url": "/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba_2.png"
+                                    }
+                                ],
+                                "archivo_agrupado": {
+                                    "encoding": "",
+                                    "file_name": "DOCUMENTO_IDENTIFICACION_AFILIADO.pdf",
+                                    "url": "FTP:RUTA/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf"
+                                },
+                                "documento_ilegible": false
+                            },
+                            {
+                                "tipo_documento": "Documento de identidad - uuid",
+                                "fecha_clasificacion": "2024-10-01T10:00:00Z",
+                                "fecha_indexacion": "2024-10-01T10:00:00Z",
+                                "datos": [
+                                    {
+                                        "datos_identificacion": {
+                                            "di_primer_nombre": "JUAN",
+                                            "segundo_nombre": "CARLOS",
+                                            "primer_apellido": "PEREZ",
+                                            "segundo_apellido": "LOPEZ",
+                                            "tipo_identificacion": "CC",
+                                            "di_numero_identificacion": "1234567890",
+                                            "fecha_nacimiento": "1995-08-12",
+                                            "nacionalidad": "CO",
+                                            "genero": "M",
+                                            "campos_ilegibles": [
+                                                "di_primer_nombre",
+                                                "di_numero_identificacion"
+                                            ]
+                                        }
+                                    }
+                                ],
+                                "posiciones": {},
+                                "scoring": {
+                                    "datos_identificacion_scoring": {
+                                        "tiplogia_scoring": 98.2
+                                    }
+                                },
+                                "paginas": [
+                                    {
+                                        "page_number": 1,
+                                        "encoding": "",
+                                        "file_name": "documento3_page3.png",
+                                        "url": "https://example.com/documento3_page3.png"
+                                    }
+                                ],
+                                "archivo_agrupado": {
+                                    "encoding": "",
+                                    "file_name": "DOCUMENTO_IDENTIFICACION_AFILIADO.pdf",
+                                    "url": "https://example.com/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf"
+                                },
+                                "documento_ilegible": false
+                            }
+                        ]
+                    }
+                ]
+            }

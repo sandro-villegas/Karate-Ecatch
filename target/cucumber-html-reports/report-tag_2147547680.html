@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+<script src="js/jquery.min.js"></script>
+<script src="js/jquery.tablesorter.min.js"></script>
+<script src="js/Chart.min.js"></script>
+<script src="js/moment.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+
+<link rel="stylesheet" href="css/bootstrap.min.css" type="text/css"/>
+<link rel="stylesheet" href="css/cucumber.css" type="text/css"/>
+<link rel="stylesheet" href="css/font-awesome.min.css"/>
+<link rel="shortcut icon" href="images/favicon.png"/>
+
+<script>
+$(document).ready(function() {
+    // this will tell tablesorter to try looking for the data-value attribute
+    // if present, it'll sort by that instead
+    // otherwise, it'll sort by the text content of the table cell
+    $("#tablesorter").tablesorter({
+        textAttribute: 'data-value',
+        // ignores the first row of the header, the 'scenario', 'steps', since
+        // sorting those doesn't make sense
+        selectorHeaders: '> thead tr:not(.dont-sort) th',
+        // use a stable sort
+        sortStable: true
+    });
+});
+</script>
+
+
+
+
+
+
+
+
+
+
+
+<title>Cucumber Reports  - Tag: @P1</title>
+
+</head>
+<body>
+
+<nav class="navbar navbar-default navbar-fixed-top" id="navigation">
+  <div class="container-fluid">
+    <div class="collapse navbar-collapse">
+      <p class="navbar-text navbar-left">Cucumber Report</p>
+      <ul class="nav navbar-nav navbar-right">
+        <li role="presentation" ><a href="overview-features.html">Features</a></li>
+        <li role="presentation" ><a href="overview-tags.html">Tags</a></li>
+        <li role="presentation" ><a href="overview-steps.html">Steps</a></li>
+        <li role="presentation" ><a href="overview-failures.html">Failures</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<div class="container-fluid">
+  <div class="col-md-5 col-md-offset-1">
+
+<table class="table table-bordered" id="build-info">
+  <thead>
+    <tr>
+      <th>Project</th>
+      <th>Date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="info">
+      <td>conduitApp</td>
+      <td>31 Oct 2025, 14:06</td>
+    </tr>
+  </tbody>
+</table>
+
+  </div>
+  <div class="col-md-3 col-md-offset-2">
+  </div>
+</div>
+
+
+<div id="report-lead" class="container-fluid">
+  <div class="col-md-10 col-md-offset-1">
+    <h2>Tag Report</h2>
+  </div>
+</div>
+
+
+<div class="container-fluid" id="report">
+  <div class="row">
+    <div class="col-md-10 col-md-offset-1">
+      <table class="stats-table">
+
+
+<thead>
+  <tr class="header dont-sort">
+      <th></th>
+    <th colspan="6">Steps</th>
+    <th colspan="3">Scenarios</th>
+    <th colspan="2">Features</th>
+  </tr>
+  <tr>
+    <th>Tag</th>
+    <th class="passed">Passed</th>
+    <th class="failed">Failed</th>
+    <th class="skipped">Skipped</th>
+    <th class="pending">Pending</th>
+    <th class="undefined">Undefined</th>
+    <th class="total">Total</th>
+
+    <th class="passed">Passed</th>
+    <th class="failed">Failed</th>
+    <th class="total">Total</th>
+
+    <th>Duration</th>
+    <th>Status</th>
+  </tr>
+</thead>
+
+
+        <tbody>
+        <tr>
+          <td class="tagname">@P1</td>
+          <td      class="passed"    >9</td>
+          <td >0</td>
+          <td >0</td>
+          <td >0</td>
+          <td >0</td>
+          <td class="total">9</td>
+
+          <td  class="passed"    >1</td>
+          <td >0</td>
+          <td class="total">1</td>
+
+          <td class="duration" data-value="337665000">0.337</td>
+          <td class="passed">Passed</td>
+        </tr>
+        </tbody>
+
+      </table>
+    </div>
+  </div>
+</div>
+
+
+
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-md-1 col-md-offset-10">
+      <i class="fa fa-chevron-circle-down fa-2x collapsable-control"
+        onClick="javascript:$('#report .collapsable-details').collapse('show')"></i>
+      <i class="fa fa-chevron-circle-up fa-2x collapsable-control"
+        onClick="javascript:$('#report .collapsable-details').collapse('hide')"></i>
+    </div>
+  </div>
+</div>
+
+
+<div class="container-fluid" id="report">
+  <div class="row">
+    <div class="col-md-10 col-md-offset-1">
+      <div class="elements">
+
+
+<div class="element">
+    <div class="indention">
+      <b>Feature:</b>
+      <a href="report-feature_9481.html">conduitApp/feature/Processcomplet.feature</a>
+    </div>
+
+
+<div class="tags indention">
+    <b>Tags:</b>
+       <a href="report-tag_2147547680.html">@P1</a>
+</div>
+
+
+  <span class="lead-duration duration">0.337</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-1">
+
+<div class="brief passed">
+  <span class="keyword indention">Scenario</span>
+  <span class="name">Proceso completado</span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-1" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-2">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-2" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">print jsonBodyRequest</span>
+
+  <span class="lead-duration duration">0.002</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-3">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-3" class="collapse collapsable-details">
+        <pre>14:06:13.743 [print] {
+  &quot;process_type_id&quot;: 3,
+  &quot;process_id&quot;: &quot;1abd76c2-7f09-4103-ba90-660417f00812&quot;,
+  &quot;tramites&quot;: [
+    {
+      &quot;numero_tramite&quot;: 1,
+      &quot;tipo_tramite&quot;: &quot;Tramites de trabajadores -- uuid&quot;,
+      &quot;estado_tramite&quot;: &quot;APROBADO&quot;,
+      &quot;documentos&quot;: [
+        {
+          &quot;tipo_documento&quot;: &quot;Formulario de afiliaci&oacute;n y novedades de trabajadores-uuid&quot;,
+          &quot;fecha_clasificacion&quot;: &quot;2024-10-01T10:00:00Z&quot;,
+          &quot;fecha_indexacion&quot;: &quot;2024-10-01T10:00:00Z&quot;,
+          &quot;datos&quot;: [
+            {
+              &quot;campos_ilegibles&quot;: [
+              ]
+            }
+          ],
+          &quot;posiciones&quot;: {
+          },
+          &quot;scoring&quot;: {
+            &quot;tiplogia_scoring&quot;: 95.8
+          },
+          &quot;paginas&quot;: [
+            {
+              &quot;page_number&quot;: 1,
+              &quot;encoding&quot;: &quot;&quot;,
+              &quot;file_name&quot;: &quot;documento1_page1.png&quot;,
+              &quot;url&quot;: &quot;/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba.png&quot;
+            },
+            {
+              &quot;page_number&quot;: 2,
+              &quot;encoding&quot;: &quot;&quot;,
+              &quot;file_name&quot;: &quot;documento1_page2.png&quot;,
+              &quot;url&quot;: &quot;/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba_2.png&quot;
+            }
+          ],
+          &quot;archivo_agrupado&quot;: {
+            &quot;encoding&quot;: &quot;&quot;,
+            &quot;file_name&quot;: &quot;DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;,
+            &quot;url&quot;: &quot;FTP:RUTA/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;
+          },
+          &quot;documento_ilegible&quot;: false
+        },
+        {
+          &quot;tipo_documento&quot;: &quot;Documento de identidad - uuid&quot;,
+          &quot;fecha_clasificacion&quot;: &quot;2024-10-01T10:00:00Z&quot;,
+          &quot;fecha_indexacion&quot;: &quot;2024-10-01T10:00:00Z&quot;,
+          &quot;datos&quot;: [
+            {
+              &quot;datos_identificacion&quot;: {
+                &quot;di_primer_nombre&quot;: &quot;JUAN&quot;,
+                &quot;segundo_nombre&quot;: &quot;CARLOS&quot;,
+                &quot;primer_apellido&quot;: &quot;PEREZ&quot;,
+                &quot;segundo_apellido&quot;: &quot;LOPEZ&quot;,
+                &quot;tipo_identificacion&quot;: &quot;CC&quot;,
+                &quot;di_numero_identificacion&quot;: &quot;1234567890&quot;,
+                &quot;fecha_nacimiento&quot;: &quot;1995-08-12&quot;,
+                &quot;nacionalidad&quot;: &quot;CO&quot;,
+                &quot;genero&quot;: &quot;M&quot;,
+                &quot;campos_ilegibles&quot;: [
+                  &quot;di_primer_nombre&quot;,
+                  &quot;di_numero_identificacion&quot;
+                ]
+              }
+            }
+          ],
+          &quot;posiciones&quot;: {
+          },
+          &quot;scoring&quot;: {
+            &quot;datos_identificacion_scoring&quot;: {
+              &quot;tiplogia_scoring&quot;: 98.2
+            }
+          },
+          &quot;paginas&quot;: [
+            {
+              &quot;page_number&quot;: 1,
+              &quot;encoding&quot;: &quot;&quot;,
+              &quot;file_name&quot;: &quot;documento3_page3.png&quot;,
+              &quot;url&quot;: &quot;https://example.com/documento3_page3.png&quot;
+            }
+          ],
+          &quot;archivo_agrupado&quot;: {
+            &quot;encoding&quot;: &quot;&quot;,
+            &quot;file_name&quot;: &quot;DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;,
+            &quot;url&quot;: &quot;https://example.com/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;
+          },
+          &quot;documento_ilegible&quot;: false
+        }
+      ]
+    }
+  ]
+}
+ 
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">print jsonBodyResponse</span>
+
+  <span class="lead-duration duration">0.001</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-4">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-4" class="collapse collapsable-details">
+        <pre>14:06:13.745 [print] {
+  &quot;data&quot;: {
+    &quot;process_type_id&quot;: &quot;#number&quot;,
+    &quot;process_id&quot;: &quot;#string&quot;,
+    &quot;tramites&quot;: [
+      {
+        &quot;numero_tramite&quot;: &quot;#number&quot;,
+        &quot;tipo_tramite&quot;: &quot;#string&quot;,
+        &quot;estado_tramite&quot;: &quot;#string&quot;,
+        &quot;documentos&quot;: [
+          {
+            &quot;tipo_documento&quot;: &quot;#string&quot;,
+            &quot;fecha_clasificacion&quot;: &quot;#string&quot;,
+            &quot;fecha_indexacion&quot;: &quot;#string&quot;,
+            &quot;datos&quot;: &quot;#[]&quot;,
+            &quot;posiciones&quot;: {
+              &quot;tipo_aportante&quot;: {
+              },
+              &quot;datos_empleador_position&quot;: {
+                &quot;representante_legal_position&quot;: {
+                },
+                &quot;persona_contacto_caja_position&quot;: {
+                }
+              },
+              &quot;responsable_portal_position&quot;: {
+              },
+              &quot;firmas_empleador_position&quot;: {
+              }
+            },
+            &quot;scoring&quot;: {
+              &quot;tiplogia_scoring&quot;: &quot;#number&quot;,
+              &quot;tipo_aportante_scoring&quot;: {
+              },
+              &quot;datos_empleador_scoring&quot;: {
+                &quot;representante_legal_scoring&quot;: {
+                },
+                &quot;persona_contacto_caja_scoring&quot;: {
+                }
+              },
+              &quot;responsable_portal_scoring&quot;: {
+              },
+              &quot;firmas_empleador_scoring&quot;: {
+              }
+            },
+            &quot;paginas&quot;: [
+              {
+                &quot;page_number&quot;: &quot;#number&quot;,
+                &quot;file_name&quot;: &quot;#string&quot;,
+                &quot;url&quot;: &quot;#string&quot;
+              }
+            ],
+            &quot;archivo_agrupado&quot;: {
+              &quot;file_name&quot;: &quot;#string&quot;,
+              &quot;url&quot;: &quot;#string&quot;
+            },
+            &quot;documento_ilegible&quot;: &quot;#boolean&quot;
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">request jsonBodyRequest</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method post</span>
+
+  <span class="lead-duration duration">0.327</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-5">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-5" class="collapse collapsable-details">
+        <pre>14:06:13.750 request:
+1 &gt; POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/completados
+1 &gt; Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiZjg5MzE0ODctZjQzOS00MTJiLWFkNmQtY2YyODc0YTc4OTlkIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjIzNzU3MywiaXNzIjoiRWNhdGNoLUJQTSJ9.RAkSIXbIoN-boSz6JhQyNgiYgzxRS4l0XLU3S5TTQ_hyh-RwZwp_5zkGqvrQOvmIpBskRmdCIuH6tS5j5ohboxH6QD5QxkKl2vBXeAijDEJ2UyD-GgN5xvtbY0VkjRNo-yfa16zQmZDEnqb1IfVR93-15PI0KOWNc4C2FPVd4tY
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 1807
+1 &gt; Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;process_type_id&quot;:3,&quot;process_id&quot;:&quot;1abd76c2-7f09-4103-ba90-660417f00812&quot;,&quot;tramites&quot;:[{&quot;numero_tramite&quot;:1,&quot;tipo_tramite&quot;:&quot;Tramites de trabajadores -- uuid&quot;,&quot;estado_tramite&quot;:&quot;APROBADO&quot;,&quot;documentos&quot;:[{&quot;tipo_documento&quot;:&quot;Formulario de afiliaci&oacute;n y novedades de trabajadores-uuid&quot;,&quot;fecha_clasificacion&quot;:&quot;2024-10-01T10:00:00Z&quot;,&quot;fecha_indexacion&quot;:&quot;2024-10-01T10:00:00Z&quot;,&quot;datos&quot;:[{&quot;campos_ilegibles&quot;:[]}],&quot;posiciones&quot;:{},&quot;scoring&quot;:{&quot;tiplogia_scoring&quot;:95.8},&quot;paginas&quot;:[{&quot;page_number&quot;:1,&quot;encoding&quot;:&quot;&quot;,&quot;file_name&quot;:&quot;documento1_page1.png&quot;,&quot;url&quot;:&quot;\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba.png&quot;},{&quot;page_number&quot;:2,&quot;encoding&quot;:&quot;&quot;,&quot;file_name&quot;:&quot;documento1_page2.png&quot;,&quot;url&quot;:&quot;\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.png&quot;}],&quot;archivo_agrupado&quot;:{&quot;encoding&quot;:&quot;&quot;,&quot;file_name&quot;:&quot;DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;,&quot;url&quot;:&quot;FTP:RUTA\/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;},&quot;documento_ilegible&quot;:false},{&quot;tipo_documento&quot;:&quot;Documento de identidad - uuid&quot;,&quot;fecha_clasificacion&quot;:&quot;2024-10-01T10:00:00Z&quot;,&quot;fecha_indexacion&quot;:&quot;2024-10-01T10:00:00Z&quot;,&quot;datos&quot;:[{&quot;datos_identificacion&quot;:{&quot;di_primer_nombre&quot;:&quot;JUAN&quot;,&quot;segundo_nombre&quot;:&quot;CARLOS&quot;,&quot;primer_apellido&quot;:&quot;PEREZ&quot;,&quot;segundo_apellido&quot;:&quot;LOPEZ&quot;,&quot;tipo_identificacion&quot;:&quot;CC&quot;,&quot;di_numero_identificacion&quot;:&quot;1234567890&quot;,&quot;fecha_nacimiento&quot;:&quot;1995-08-12&quot;,&quot;nacionalidad&quot;:&quot;CO&quot;,&quot;genero&quot;:&quot;M&quot;,&quot;campos_ilegibles&quot;:[&quot;di_primer_nombre&quot;,&quot;di_numero_identificacion&quot;]}}],&quot;posiciones&quot;:{},&quot;scoring&quot;:{&quot;datos_identificacion_scoring&quot;:{&quot;tiplogia_scoring&quot;:98.2}},&quot;paginas&quot;:[{&quot;page_number&quot;:1,&quot;encoding&quot;:&quot;&quot;,&quot;file_name&quot;:&quot;documento3_page3.png&quot;,&quot;url&quot;:&quot;https:\/\/example.com\/documento3_page3.png&quot;}],&quot;archivo_agrupado&quot;:{&quot;encoding&quot;:&quot;&quot;,&quot;file_name&quot;:&quot;DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;,&quot;url&quot;:&quot;https:\/\/example.com\/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;},&quot;documento_ilegible&quot;:false}]}]}
+
+14:06:14.071 response time in milliseconds: 319
+1 &lt; 201
+1 &lt; Date: Fri, 31 Oct 2025 19:06:13 GMT
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Transfer-Encoding: chunked
+1 &lt; Connection: keep-alive
+{&quot;data&quot;:{&quot;process_type_id&quot;:3,&quot;process_id&quot;:&quot;1abd76c2-7f09-4103-ba90-660417f00812&quot;,&quot;tramites&quot;:[{&quot;numero_tramite&quot;:1,&quot;tipo_tramite&quot;:&quot;Tramites de trabajadores -- uuid&quot;,&quot;estado_tramite&quot;:&quot;APROBADO&quot;,&quot;documentos&quot;:[{&quot;tipo_documento&quot;:&quot;Formulario de afiliaci&oacute;n y novedades de trabajadores-uuid&quot;,&quot;fecha_clasificacion&quot;:&quot;2024-10-01T10:00:00Z&quot;,&quot;fecha_indexacion&quot;:&quot;2024-10-01T10:00:00Z&quot;,&quot;datos&quot;:[{}],&quot;posiciones&quot;:{&quot;tipo_aportante&quot;:{},&quot;datos_empleador_position&quot;:{&quot;representante_legal_position&quot;:{},&quot;persona_contacto_caja_position&quot;:{}},&quot;responsable_portal_position&quot;:{},&quot;firmas_empleador_position&quot;:{}},&quot;scoring&quot;:{&quot;tiplogia_scoring&quot;:95.8,&quot;tipo_aportante_scoring&quot;:{},&quot;datos_empleador_scoring&quot;:{&quot;representante_legal_scoring&quot;:{},&quot;persona_contacto_caja_scoring&quot;:{}},&quot;responsable_portal_scoring&quot;:{},&quot;firmas_empleador_scoring&quot;:{}},&quot;paginas&quot;:[{&quot;page_number&quot;:1,&quot;file_name&quot;:&quot;documento1_page1.png&quot;,&quot;url&quot;:&quot;/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba.png&quot;},{&quot;page_number&quot;:2,&quot;file_name&quot;:&quot;documento1_page2.png&quot;,&quot;url&quot;:&quot;/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba_2.png&quot;}],&quot;archivo_agrupado&quot;:{&quot;file_name&quot;:&quot;DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;,&quot;url&quot;:&quot;FTP:RUTA/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;},&quot;documento_ilegible&quot;:false},{&quot;tipo_documento&quot;:&quot;Documento de identidad - uuid&quot;,&quot;fecha_clasificacion&quot;:&quot;2024-10-01T10:00:00Z&quot;,&quot;fecha_indexacion&quot;:&quot;2024-10-01T10:00:00Z&quot;,&quot;datos&quot;:[{&quot;datos_identificacion&quot;:{&quot;segundo_nombre&quot;:&quot;CARLOS&quot;,&quot;primer_apellido&quot;:&quot;PEREZ&quot;,&quot;segundo_apellido&quot;:&quot;LOPEZ&quot;,&quot;tipo_identificacion&quot;:&quot;CC&quot;,&quot;fecha_nacimiento&quot;:&quot;1995-08-12&quot;,&quot;nacionalidad&quot;:&quot;CO&quot;,&quot;genero&quot;:&quot;M&quot;,&quot;campos_ilegibles&quot;:[&quot;di_primer_nombre&quot;,&quot;di_numero_identificacion&quot;]}}],&quot;posiciones&quot;:{&quot;tipo_aportante&quot;:{},&quot;datos_empleador_position&quot;:{&quot;representante_legal_position&quot;:{},&quot;persona_contacto_caja_position&quot;:{}},&quot;responsable_portal_position&quot;:{},&quot;firmas_empleador_position&quot;:{}},&quot;scoring&quot;:{&quot;datos_identificacion_scoring&quot;:{&quot;tiplogia_scoring&quot;:98.2},&quot;tipo_aportante_scoring&quot;:{},&quot;datos_empleador_scoring&quot;:{&quot;representante_legal_scoring&quot;:{},&quot;persona_contacto_caja_scoring&quot;:{}},&quot;responsable_portal_scoring&quot;:{},&quot;firmas_empleador_scoring&quot;:{}},&quot;paginas&quot;:[{&quot;page_number&quot;:1,&quot;file_name&quot;:&quot;documento3_page3.png&quot;,&quot;url&quot;:&quot;https://example.com/documento3_page3.png&quot;}],&quot;archivo_agrupado&quot;:{&quot;file_name&quot;:&quot;DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;,&quot;url&quot;:&quot;https://example.com/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;},&quot;documento_ilegible&quot;:false}]}]}}
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then passed">
+  <span class="keyword indention">Then</span>
+  <span class="name">status 201</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">print response</span>
+
+  <span class="lead-duration duration">0.002</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-6">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-6" class="collapse collapsable-details">
+        <pre>14:06:14.076 [print] {
+  &quot;data&quot;: {
+    &quot;process_type_id&quot;: 3,
+    &quot;process_id&quot;: &quot;1abd76c2-7f09-4103-ba90-660417f00812&quot;,
+    &quot;tramites&quot;: [
+      {
+        &quot;numero_tramite&quot;: 1,
+        &quot;tipo_tramite&quot;: &quot;Tramites de trabajadores -- uuid&quot;,
+        &quot;estado_tramite&quot;: &quot;APROBADO&quot;,
+        &quot;documentos&quot;: [
+          {
+            &quot;tipo_documento&quot;: &quot;Formulario de afiliaci&oacute;n y novedades de trabajadores-uuid&quot;,
+            &quot;fecha_clasificacion&quot;: &quot;2024-10-01T10:00:00Z&quot;,
+            &quot;fecha_indexacion&quot;: &quot;2024-10-01T10:00:00Z&quot;,
+            &quot;datos&quot;: [
+              {
+              }
+            ],
+            &quot;posiciones&quot;: {
+              &quot;tipo_aportante&quot;: {
+              },
+              &quot;datos_empleador_position&quot;: {
+                &quot;representante_legal_position&quot;: {
+                },
+                &quot;persona_contacto_caja_position&quot;: {
+                }
+              },
+              &quot;responsable_portal_position&quot;: {
+              },
+              &quot;firmas_empleador_position&quot;: {
+              }
+            },
+            &quot;scoring&quot;: {
+              &quot;tiplogia_scoring&quot;: 95.8,
+              &quot;tipo_aportante_scoring&quot;: {
+              },
+              &quot;datos_empleador_scoring&quot;: {
+                &quot;representante_legal_scoring&quot;: {
+                },
+                &quot;persona_contacto_caja_scoring&quot;: {
+                }
+              },
+              &quot;responsable_portal_scoring&quot;: {
+              },
+              &quot;firmas_empleador_scoring&quot;: {
+              }
+            },
+            &quot;paginas&quot;: [
+              {
+                &quot;page_number&quot;: 1,
+                &quot;file_name&quot;: &quot;documento1_page1.png&quot;,
+                &quot;url&quot;: &quot;/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba.png&quot;
+              },
+              {
+                &quot;page_number&quot;: 2,
+                &quot;file_name&quot;: &quot;documento1_page2.png&quot;,
+                &quot;url&quot;: &quot;/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba_2.png&quot;
+              }
+            ],
+            &quot;archivo_agrupado&quot;: {
+              &quot;file_name&quot;: &quot;DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;,
+              &quot;url&quot;: &quot;FTP:RUTA/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;
+            },
+            &quot;documento_ilegible&quot;: false
+          },
+          {
+            &quot;tipo_documento&quot;: &quot;Documento de identidad - uuid&quot;,
+            &quot;fecha_clasificacion&quot;: &quot;2024-10-01T10:00:00Z&quot;,
+            &quot;fecha_indexacion&quot;: &quot;2024-10-01T10:00:00Z&quot;,
+            &quot;datos&quot;: [
+              {
+                &quot;datos_identificacion&quot;: {
+                  &quot;segundo_nombre&quot;: &quot;CARLOS&quot;,
+                  &quot;primer_apellido&quot;: &quot;PEREZ&quot;,
+                  &quot;segundo_apellido&quot;: &quot;LOPEZ&quot;,
+                  &quot;tipo_identificacion&quot;: &quot;CC&quot;,
+                  &quot;fecha_nacimiento&quot;: &quot;1995-08-12&quot;,
+                  &quot;nacionalidad&quot;: &quot;CO&quot;,
+                  &quot;genero&quot;: &quot;M&quot;,
+                  &quot;campos_ilegibles&quot;: [
+                    &quot;di_primer_nombre&quot;,
+                    &quot;di_numero_identificacion&quot;
+                  ]
+                }
+              }
+            ],
+            &quot;posiciones&quot;: {
+              &quot;tipo_aportante&quot;: {
+              },
+              &quot;datos_empleador_position&quot;: {
+                &quot;representante_legal_position&quot;: {
+                },
+                &quot;persona_contacto_caja_position&quot;: {
+                }
+              },
+              &quot;responsable_portal_position&quot;: {
+              },
+              &quot;firmas_empleador_position&quot;: {
+              }
+            },
+            &quot;scoring&quot;: {
+              &quot;datos_identificacion_scoring&quot;: {
+                &quot;tiplogia_scoring&quot;: 98.2
+              },
+              &quot;tipo_aportante_scoring&quot;: {
+              },
+              &quot;datos_empleador_scoring&quot;: {
+                &quot;representante_legal_scoring&quot;: {
+                },
+                &quot;persona_contacto_caja_scoring&quot;: {
+                }
+              },
+              &quot;responsable_portal_scoring&quot;: {
+              },
+              &quot;firmas_empleador_scoring&quot;: {
+              }
+            },
+            &quot;paginas&quot;: [
+              {
+                &quot;page_number&quot;: 1,
+                &quot;file_name&quot;: &quot;documento3_page3.png&quot;,
+                &quot;url&quot;: &quot;https://example.com/documento3_page3.png&quot;
+              }
+            ],
+            &quot;archivo_agrupado&quot;: {
+              &quot;file_name&quot;: &quot;DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;,
+              &quot;url&quot;: &quot;https://example.com/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;
+            },
+            &quot;documento_ilegible&quot;: false
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">match response.data.process_type_id == '#number'</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">match response.data.process_id == '#string'</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">match each response.data.tramites contains</span>
+
+  <span class="lead-duration duration">0.001</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-7">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-7" class="collapse collapsable-details">
+        <pre>{
+numero_tramite: &quot;#number&quot;,
+tipo_tramite: &quot;#string&quot;,
+estado_tramite: &quot;#string&quot;
+}</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-md-1 col-md-offset-10">
+      <i class="fa fa-chevron-circle-down fa-2x collapsable-control"
+        onClick="javascript:$('#report .collapsable-details').collapse('show')"></i>
+      <i class="fa fa-chevron-circle-up fa-2x collapsable-control"
+        onClick="javascript:$('#report .collapsable-details').collapse('hide')"></i>
+    </div>
+  </div>
+</div>
+
+<br/>
+
+<nav class="navbar navbar-default" id="footer">
+  <div class="container-fluid">
+    <p class="navbar-text navbar-right">
+        <small>generate Cucumber HTML reports via:&nbsp;</small>
+        <a class="navbar-link" href="https://github.com/jenkinsci/cucumber-reports-plugin">Jenkins Plugin</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-reporting">Standalone</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-sandwich">Sandwich</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/maven-cucumber-reporting">Maven</a>
+        &nbsp;&nbsp;
+    </p>
+  </div>
+</nav>
+
+</body>
+</html>

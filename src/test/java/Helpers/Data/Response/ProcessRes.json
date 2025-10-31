@@ -1,0 +1,53 @@
+
+    {
+      "data": {
+        "process_type_id": "#number",
+        "process_id": "#string",
+        "tramites": [
+          {
+            "numero_tramite": "#number",
+            "tipo_tramite": "#string",
+            "estado_tramite": "#string",
+            "documentos": [
+              {
+                "tipo_documento": "#string",
+                "fecha_clasificacion": "#string",
+                "fecha_indexacion": "#string",
+                "datos": "#[]",
+                "posiciones": {
+                  "tipo_aportante": {},
+                  "datos_empleador_position": {
+                    "representante_legal_position": {},
+                    "persona_contacto_caja_position": {}
+                  },
+                  "responsable_portal_position": {},
+                  "firmas_empleador_position": {}
+                },
+                "scoring": {
+                  "tiplogia_scoring": "#number",
+                  "tipo_aportante_scoring": {},
+                  "datos_empleador_scoring": {
+                    "representante_legal_scoring": {},
+                    "persona_contacto_caja_scoring": {}
+                  },
+                  "responsable_portal_scoring": {},
+                  "firmas_empleador_scoring": {}
+                },
+                "paginas": [
+                  {
+                    "page_number": "#number",
+                    "file_name": "#string",
+                    "url": "#string"
+                  }
+                ],
+                "archivo_agrupado": {
+                  "file_name": "#string",
+                  "url": "#string"
+                },
+                "documento_ilegible": "#boolean"
+              }
+            ]
+          }
+        ]
+      }
+    }
