@@ -1,0 +1,5669 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+<script src="js/jquery.min.js"></script>
+<script src="js/jquery.tablesorter.min.js"></script>
+<script src="js/Chart.min.js"></script>
+<script src="js/moment.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+
+<link rel="stylesheet" href="css/bootstrap.min.css" type="text/css"/>
+<link rel="stylesheet" href="css/cucumber.css" type="text/css"/>
+<link rel="stylesheet" href="css/font-awesome.min.css"/>
+<link rel="shortcut icon" href="images/favicon.png"/>
+
+<script>
+$(document).ready(function() {
+    // this will tell tablesorter to try looking for the data-value attribute
+    // if present, it'll sort by that instead
+    // otherwise, it'll sort by the text content of the table cell
+    $("#tablesorter").tablesorter({
+        textAttribute: 'data-value',
+        // ignores the first row of the header, the 'scenario', 'steps', since
+        // sorting those doesn't make sense
+        selectorHeaders: '> thead tr:not(.dont-sort) th',
+        // use a stable sort
+        sortStable: true
+    });
+});
+</script>
+
+
+
+
+
+
+
+
+
+
+
+<title>Cucumber Reports  - Feature: conduitApp/feature/ProcesStared.feature</title>
+
+</head>
+<body>
+
+<nav class="navbar navbar-default navbar-fixed-top" id="navigation">
+  <div class="container-fluid">
+    <div class="collapse navbar-collapse">
+      <p class="navbar-text navbar-left">Cucumber Report</p>
+      <ul class="nav navbar-nav navbar-right">
+        <li role="presentation" ><a href="overview-features.html">Features</a></li>
+        <li role="presentation" ><a href="overview-tags.html">Tags</a></li>
+        <li role="presentation" ><a href="overview-steps.html">Steps</a></li>
+        <li role="presentation" ><a href="overview-failures.html">Failures</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<div class="container-fluid">
+  <div class="col-md-5 col-md-offset-1">
+
+<table class="table table-bordered" id="build-info">
+  <thead>
+    <tr>
+      <th>Project</th>
+      <th>Date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="info">
+      <td>conduitApp</td>
+      <td>04 Nov 2025, 18:58</td>
+    </tr>
+  </tbody>
+</table>
+
+  </div>
+  <div class="col-md-3 col-md-offset-2">
+  </div>
+</div>
+
+
+<div id="report-lead" class="container-fluid">
+  <div class="col-md-10 col-md-offset-1">
+    <h2>Feature Report</h2>
+  </div>
+</div>
+
+
+<div class="container-fluid" id="report">
+  <div class="row">
+    <div class="col-md-10 col-md-offset-1">
+      <table class="stats-table">
+
+
+<thead>
+  <tr class="header dont-sort">
+      <th></th>
+    <th colspan="6">Steps</th>
+    <th colspan="3">Scenarios</th>
+    <th colspan="2">Features</th>
+  </tr>
+  <tr>
+    <th>Feature</th>
+    <th class="passed">Passed</th>
+    <th class="failed">Failed</th>
+    <th class="skipped">Skipped</th>
+    <th class="pending">Pending</th>
+    <th class="undefined">Undefined</th>
+    <th class="total">Total</th>
+
+    <th class="passed">Passed</th>
+    <th class="failed">Failed</th>
+    <th class="total">Total</th>
+
+    <th>Duration</th>
+    <th>Status</th>
+  </tr>
+</thead>
+
+
+        <tbody>
+        <tr>
+          <td class="tagname">conduitApp/feature/ProcesStared.feature</td>
+          <td      class="passed"    >137</td>
+          <td >0</td>
+          <td >0</td>
+          <td >0</td>
+          <td >0</td>
+          <td class="total">137</td>
+
+          <td  class="passed"    >11</td>
+          <td >0</td>
+          <td class="total">11</td>
+
+          <td class="duration" data-value="4493351600">4.493</td>
+          <td class="passed">Passed</td>
+        </tr>
+        </tbody>
+
+      </table>
+    </div>
+  </div>
+</div>
+
+
+
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-md-1 col-md-offset-10">
+      <i class="fa fa-chevron-circle-down fa-2x collapsable-control"
+        onClick="javascript:$('#report .collapsable-details').collapse('show')"></i>
+      <i class="fa fa-chevron-circle-up fa-2x collapsable-control"
+        onClick="javascript:$('#report .collapsable-details').collapse('hide')"></i>
+    </div>
+  </div>
+</div>
+
+
+<div class="container-fluid" id="report">
+  <div class="row">
+    <div class="col-md-10 col-md-offset-1">
+      <div class="feature">
+
+<div class="tags indention">
+    <b>Tags:</b>
+       <a href="report-tag_2147547680.html">@P1</a>
+</div>
+
+
+<div class="brief passed">
+  <span class="keyword indention">Feature</span>
+  <span class="name">conduitApp/feature/ProcesStared.feature</span>
+
+
+</div>
+
+        <div class="description indention">Test para procesos iniciado de Tramites Recepcionados en Ecatch</div>
+
+        <div class="elements inner-level">
+
+<div class="element">
+
+
+<div class="tags indention">
+</div>
+
+
+  <span class="lead-duration duration">1.169</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-1">
+
+<div class="brief passed">
+  <span class="keyword indention">Background</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-1" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-2">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-2" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">url apiUrl_ia_Base</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-3">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-3" class="collapse collapsable-details">
+        <pre>18:58:07.074 karate.env system property was: null 
+18:58:07.075 UUID generado globalmente: 74efbcd9-d0f9-4976-87e1-a9cdd0d5316b 
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def uuidUsado = myId</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def authToken2 = callonce read('classpath:Helpers/Authentificacion.feature')</span>
+
+  <span class="lead-duration duration">0.586</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-4">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-4" class="collapse collapsable-details">
+        <pre>18:58:07.662 &lt;&lt; lock released, cached callonce: read('classpath:Helpers/Authentificacion.feature')
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name- passed">
+  <span class="keyword indention"></span>
+  <span class="name">Helpers/Authentificacion.feature</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-&amp;gt; Given passed">
+  <span class="keyword indention">&gt; Given</span>
+  <span class="name">url apiUrlEcatch</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-5">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-5" class="collapse collapsable-details">
+        <pre>18:58:07.077 &gt;&gt; lock acquired, begin callonce: read('classpath:Helpers/Authentificacion.feature')
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-&amp;gt; And passed">
+  <span class="keyword indention">&gt; And</span>
+  <span class="name">request</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-6">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-6" class="collapse collapsable-details">
+        <pre>{
+    &quot;id&quot;: &quot;#(id)&quot;,
+    &quot;password&quot;: &quot;#(password)&quot;,
+    &quot;client_id&quot;: 9926,
+    &quot;host_name&quot;: &quot;hostname&quot;,
+    &quot;domain&quot;: &quot;/tramites&quot;
+}</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-&amp;gt; When passed">
+  <span class="keyword indention">&gt; When</span>
+  <span class="name">method POST</span>
+
+  <span class="lead-duration duration">0.581</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-7">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-7" class="collapse collapsable-details">
+        <pre>18:58:07.081 request:
+1 &gt; POST https://ec-qa-colsubsidio-auth.ecatchbpm.com/api/v7/auth
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 433
+1 &gt; Host: ec-qa-colsubsidio-auth.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;id&quot;:&quot;bnUpHXfAL9O0Xrj50t624Lxgfm7UHDkRAe2EeB9kC2FwoW72jRjaZHVfmqwGtPgHE270eSdJYzYCT6kCUPfcwriVcPAUTpjDkg1SP7+ihZn9HdmeXoUyB\/pJIvheNiaRJ5R4xXM0s5NgzU48w6NmqkN6NtU+wGJB3Z\/vLkvN5fY=&quot;,&quot;password&quot;:&quot;iSafIfAUsLdIq2sgVik6dSh2WNkoCebPIJMi\/1TpLPqBkSpVbeQ3aWteBrGG9VUKcIAIi7tTpCAWzis1e+YMyQMf8NJhvn756M6Yod3Y1CBwGQc38lu11ZDpwXDdI6bMux6Hq\/fPq5qvtkigpBy4n3yRLjKndULqCO8mmiar6SU=&quot;,&quot;client_id&quot;:9926,&quot;host_name&quot;:&quot;hostname&quot;,&quot;domain&quot;:&quot;\/tramites&quot;}
+
+18:58:07.662 response time in milliseconds: 580
+1 &lt; 200
+1 &lt; Date: Tue, 04 Nov 2025 23:58:07 GMT
+1 &lt; Content-Type: application/json
+1 &lt; Content-Length: 1536
+1 &lt; Connection: keep-alive
+1 &lt; Vary: Origin
+1 &lt; Access-Control-Allow-Origin: 
+1 &lt; Access-Control-Allow-Credentials: true
+{&quot;error&quot;:false,&quot;data&quot;:{&quot;access_token&quot;:&quot;eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMTg5ZGUzZWItYmZiYy00MGQ0LWFlNjgtZmM5YzcwOTg5NTQzIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4NywiaXNzIjoiRWNhdGNoLUJQTSJ9.M-SMUVlJsuyr_4DupmLZOs4eqCJSndj_R8QAfuWXlZfTlT1iSo_vIx0q8kbGhEbZFN4eTUlIK21aLDJZGJv-zmP2CnrnM4qG127OlVflaPWSo_Uc_e4ResV8yI3MEk18UbS4qcUe6rtlkcB8mQ4BEgU6dfBWfxkNwPTG4C9v64A&quot;,&quot;refresh_token&quot;:&quot;eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiY2xpZW50X2lkIjo5OTI2LCJyZWFsX2lwIjoiMjAuMC4zLjE0IiwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImRvbWFpbiI6Ii90cmFtaXRlcyIsImV4cCI6MTc2MjM3MjY4NywiaXNzIjoiRWNhdGNoLUJQTSJ9.oPMb-LEDcQNxKWewa-DTkVLQam9t_Xb4bBg8aehX3_j4gHB4bbj4bgisvqYmE0cejsmqnAK92gqhnSf7VLcrZSRy4vcz10u-pPxTi7dznOjNmaocrCsm3HCIAVA7zd3XQAOlsoFSpuLUfWnvPgI0t7IfZuspSPKBlAOpf_AeesQ&quot;},&quot;code&quot;:29,&quot;type&quot;:&quot;1&quot;,&quot;msg&quot;:&quot;Procesado correctamente&quot;}
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-&amp;gt; Then passed">
+  <span class="keyword indention">&gt; Then</span>
+  <span class="name">status 200</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-&amp;gt; * passed">
+  <span class="keyword indention">&gt; *</span>
+  <span class="name">def authToken = response.data.access_token</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def accessToken = authToken2.authToken</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">header Authorization = 'Bearer ' + accessToken</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def requestBody = read('classpath:Helpers/Data/Request/processStared.json')</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+
+
+<div class="tags indention">
+    <b>Tags:</b>
+       <a href="report-tag_2147547680.html">@P1</a>
+</div>
+
+
+  <span class="lead-duration duration">0.312</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-8">
+
+<div class="brief passed">
+  <span class="keyword indention">Scenario</span>
+  <span class="name">P-04 Enviar Recepcion de tramites (esenario Valido)</span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-8" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-9">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-9" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/api/v1/cols/tramites/reception'</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">set requestBody.process_id = uuidUsado</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">request requestBody</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method post</span>
+
+  <span class="lead-duration duration">0.312</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-10">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-10" class="collapse collapsable-details">
+        <pre>18:58:07.665 request:
+1 &gt; POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 &gt; Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMTg5ZGUzZWItYmZiYy00MGQ0LWFlNjgtZmM5YzcwOTg5NTQzIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4NywiaXNzIjoiRWNhdGNoLUJQTSJ9.M-SMUVlJsuyr_4DupmLZOs4eqCJSndj_R8QAfuWXlZfTlT1iSo_vIx0q8kbGhEbZFN4eTUlIK21aLDJZGJv-zmP2CnrnM4qG127OlVflaPWSo_Uc_e4ResV8yI3MEk18UbS4qcUe6rtlkcB8mQ4BEgU6dfBWfxkNwPTG4C9v64A
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 372
+1 &gt; Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;process_id&quot;:&quot;74efbcd9-d0f9-4976-87e1-a9cdd0d5316b&quot;,&quot;remitente&quot;:&quot;jonhjar.guerrero@e-capture.io&quot;,&quot;email_asunto&quot;:&quot;&quot;,&quot;email_cuerpo&quot;:&quot;&quot;,&quot;fecha_recepcion&quot;:&quot;2025-10-09T14:04:05Z&quot;,&quot;process_type_id&quot;:3,&quot;archivos_originales&quot;:[{&quot;tipo_documental&quot;:&quot;UUID&quot;,&quot;nombre_archivo&quot;:&quot;Image_prueba_3.png&quot;,&quot;url_archivo&quot;:&quot;\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf&quot;}]}
+
+18:58:07.975 response time in milliseconds: 310
+1 &lt; 201
+1 &lt; Date: Tue, 04 Nov 2025 23:58:08 GMT
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Content-Length: 161
+1 &lt; Connection: keep-alive
+{&quot;data&quot;:{&quot;id&quot;:205,&quot;process_id&quot;:&quot;74efbcd9-d0f9-4976-87e1-a9cdd0d5316b&quot;,&quot;created_at&quot;:&quot;2025-11-04T23:58:08.04043547Z&quot;,&quot;updated_at&quot;:&quot;2025-11-04T23:58:08.04043547Z&quot;}}
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">status 201</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then passed">
+  <span class="keyword indention">Then</span>
+  <span class="name">match response contains</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-11">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-11" class="collapse collapsable-details">
+        <pre>{
+data: {
+id: '#number',
+process_id: '#string',
+created_at: '#string',
+updated_at: '#string'
+}
+}</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+
+
+<div class="tags indention">
+</div>
+
+
+  <span class="lead-duration duration">0.001</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-12">
+
+<div class="brief passed">
+  <span class="keyword indention">Background</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-12" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-13">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-13" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">url apiUrl_ia_Base</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-14">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-14" class="collapse collapsable-details">
+        <pre>18:58:07.978 karate.env system property was: null 
+18:58:07.979 UUID generado globalmente: 3dd2016e-6469-4c8e-aa9e-93e46c0b3be5 
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def uuidUsado = myId</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def authToken2 = callonce read('classpath:Helpers/Authentificacion.feature')</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def accessToken = authToken2.authToken</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">header Authorization = 'Bearer ' + accessToken</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def requestBody = read('classpath:Helpers/Data/Request/processStared.json')</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+
+
+<div class="tags indention">
+    <b>Tags:</b>
+       <a href="report-tag_2147547680.html">@P1</a>
+</div>
+
+
+  <span class="lead-duration duration">0.292</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-15">
+
+<div class="brief passed">
+  <span class="keyword indention">Scenario</span>
+  <span class="name">P-06 Enviar Recepcion de tramites (esenario Invalido atributo process_id vacio)</span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-15" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-16">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-16" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/api/v1/cols/tramites/reception'</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">eval karate.set('requestBody', '$.process_id', '')</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">request requestBody</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method post</span>
+
+  <span class="lead-duration duration">0.291</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-17">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-17" class="collapse collapsable-details">
+        <pre>18:58:07.983 request:
+1 &gt; POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 &gt; Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMTg5ZGUzZWItYmZiYy00MGQ0LWFlNjgtZmM5YzcwOTg5NTQzIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4NywiaXNzIjoiRWNhdGNoLUJQTSJ9.M-SMUVlJsuyr_4DupmLZOs4eqCJSndj_R8QAfuWXlZfTlT1iSo_vIx0q8kbGhEbZFN4eTUlIK21aLDJZGJv-zmP2CnrnM4qG127OlVflaPWSo_Uc_e4ResV8yI3MEk18UbS4qcUe6rtlkcB8mQ4BEgU6dfBWfxkNwPTG4C9v64A
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 336
+1 &gt; Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;process_id&quot;:&quot;&quot;,&quot;remitente&quot;:&quot;jonhjar.guerrero@e-capture.io&quot;,&quot;email_asunto&quot;:&quot;&quot;,&quot;email_cuerpo&quot;:&quot;&quot;,&quot;fecha_recepcion&quot;:&quot;2025-10-09T14:04:05Z&quot;,&quot;process_type_id&quot;:3,&quot;archivos_originales&quot;:[{&quot;tipo_documental&quot;:&quot;UUID&quot;,&quot;nombre_archivo&quot;:&quot;Image_prueba_3.png&quot;,&quot;url_archivo&quot;:&quot;\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf&quot;}]}
+
+18:58:08.273 response time in milliseconds: 290
+1 &lt; 400
+1 &lt; Date: Tue, 04 Nov 2025 23:58:08 GMT
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Content-Length: 63
+1 &lt; Connection: keep-alive
+{&quot;detail&quot;:&quot;invalid UUID length: 0&quot;,&quot;error&quot;:&quot;payload inv&aacute;lido&quot;}
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">status 400</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then passed">
+  <span class="keyword indention">Then</span>
+  <span class="name">match response contains { detail: '#string', error: '#string' }</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+
+
+<div class="tags indention">
+</div>
+
+
+  <span class="lead-duration duration">0.001</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-18">
+
+<div class="brief passed">
+  <span class="keyword indention">Background</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-18" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-19">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-19" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">url apiUrl_ia_Base</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-20">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-20" class="collapse collapsable-details">
+        <pre>18:58:08.276 karate.env system property was: null 
+18:58:08.277 UUID generado globalmente: 4fca9c22-7bdc-431c-82ce-a2a3c37413ed 
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def uuidUsado = myId</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def authToken2 = callonce read('classpath:Helpers/Authentificacion.feature')</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def accessToken = authToken2.authToken</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">header Authorization = 'Bearer ' + accessToken</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def requestBody = read('classpath:Helpers/Data/Request/processStared.json')</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+
+
+<div class="tags indention">
+    <b>Tags:</b>
+       <a href="report-tag_2147547680.html">@P1</a>
+</div>
+
+
+  <span class="lead-duration duration">0.306</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-21">
+
+<div class="brief passed">
+  <span class="keyword indention">Scenario</span>
+  <span class="name">P-05 Enviar Recepcion de tramites (esenario Invalido atributo process_id duplicado)</span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-21" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-22">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-22" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/api/v1/cols/tramites/reception'</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">request requestBody</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method post</span>
+
+  <span class="lead-duration duration">0.306</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-23">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-23" class="collapse collapsable-details">
+        <pre>18:58:08.280 request:
+1 &gt; POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 &gt; Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMTg5ZGUzZWItYmZiYy00MGQ0LWFlNjgtZmM5YzcwOTg5NTQzIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4NywiaXNzIjoiRWNhdGNoLUJQTSJ9.M-SMUVlJsuyr_4DupmLZOs4eqCJSndj_R8QAfuWXlZfTlT1iSo_vIx0q8kbGhEbZFN4eTUlIK21aLDJZGJv-zmP2CnrnM4qG127OlVflaPWSo_Uc_e4ResV8yI3MEk18UbS4qcUe6rtlkcB8mQ4BEgU6dfBWfxkNwPTG4C9v64A
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 372
+1 &gt; Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;process_id&quot;:&quot;d922b551-0c0a-443f-8853-3cd9e980eec7&quot;,&quot;remitente&quot;:&quot;jonhjar.guerrero@e-capture.io&quot;,&quot;email_asunto&quot;:&quot;&quot;,&quot;email_cuerpo&quot;:&quot;&quot;,&quot;fecha_recepcion&quot;:&quot;2025-10-09T14:04:05Z&quot;,&quot;process_type_id&quot;:3,&quot;archivos_originales&quot;:[{&quot;tipo_documental&quot;:&quot;UUID&quot;,&quot;nombre_archivo&quot;:&quot;Image_prueba_3.png&quot;,&quot;url_archivo&quot;:&quot;\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf&quot;}]}
+
+18:58:08.585 response time in milliseconds: 304
+1 &lt; 409
+1 &lt; Date: Tue, 04 Nov 2025 23:58:08 GMT
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Content-Length: 171
+1 &lt; Connection: keep-alive
+{&quot;detail&quot;:&quot;process_id duplicado: ERROR: duplicate key value violates unique constraint \&quot;process_started_process_id_key\&quot; (SQLSTATE 23505)&quot;,&quot;error&quot;:&quot;process_id ya existe&quot;}
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">status 409</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then passed">
+  <span class="keyword indention">Then</span>
+  <span class="name">match response contains { detail: '#string', error: '#string' }</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+
+
+<div class="tags indention">
+</div>
+
+
+  <span class="lead-duration duration">0.001</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-24">
+
+<div class="brief passed">
+  <span class="keyword indention">Background</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-24" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-25">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-25" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">url apiUrl_ia_Base</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-26">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-26" class="collapse collapsable-details">
+        <pre>18:58:08.587 karate.env system property was: null 
+18:58:08.588 UUID generado globalmente: dd734c41-67fd-4a0e-8241-d15279c933a8 
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def uuidUsado = myId</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def authToken2 = callonce read('classpath:Helpers/Authentificacion.feature')</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def accessToken = authToken2.authToken</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">header Authorization = 'Bearer ' + accessToken</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def requestBody = read('classpath:Helpers/Data/Request/processStared.json')</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+
+
+<div class="tags indention">
+    <b>Tags:</b>
+       <a href="report-tag_2147547680.html">@P1</a>
+</div>
+
+
+  <span class="lead-duration duration">0.302</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-27">
+
+<div class="brief passed">
+  <span class="keyword indention">Scenario</span>
+  <span class="name">P-07 Enviar Recepcion de tramites (esenario Invalido atributo remitente formato incorrecto)</span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-27" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-28">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-28" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/api/v1/cols/tramites/reception'</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">eval karate.set('requestBody', '$.remitente', 'jonhjar.guerreroe-capture.io&quot;')</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">request requestBody</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method post</span>
+
+  <span class="lead-duration duration">0.301</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-29">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-29" class="collapse collapsable-details">
+        <pre>18:58:08.591 request:
+1 &gt; POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 &gt; Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMTg5ZGUzZWItYmZiYy00MGQ0LWFlNjgtZmM5YzcwOTg5NTQzIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4NywiaXNzIjoiRWNhdGNoLUJQTSJ9.M-SMUVlJsuyr_4DupmLZOs4eqCJSndj_R8QAfuWXlZfTlT1iSo_vIx0q8kbGhEbZFN4eTUlIK21aLDJZGJv-zmP2CnrnM4qG127OlVflaPWSo_Uc_e4ResV8yI3MEk18UbS4qcUe6rtlkcB8mQ4BEgU6dfBWfxkNwPTG4C9v64A
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 373
+1 &gt; Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;process_id&quot;:&quot;d922b551-0c0a-443f-8853-3cd9e980eec7&quot;,&quot;remitente&quot;:&quot;jonhjar.guerreroe-capture.io\&quot;&quot;,&quot;email_asunto&quot;:&quot;&quot;,&quot;email_cuerpo&quot;:&quot;&quot;,&quot;fecha_recepcion&quot;:&quot;2025-10-09T14:04:05Z&quot;,&quot;process_type_id&quot;:3,&quot;archivos_originales&quot;:[{&quot;tipo_documental&quot;:&quot;UUID&quot;,&quot;nombre_archivo&quot;:&quot;Image_prueba_3.png&quot;,&quot;url_archivo&quot;:&quot;\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf&quot;}]}
+
+18:58:08.891 response time in milliseconds: 300
+1 &lt; 400
+1 &lt; Date: Tue, 04 Nov 2025 23:58:08 GMT
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Content-Length: 148
+1 &lt; Connection: keep-alive
+{&quot;detail&quot;:&quot;Key: 'CreateProcessStartRequest.Remitente' Error:Field validation for 'Remitente' failed on the 'email' tag&quot;,&quot;error&quot;:&quot;payload inv&aacute;lido&quot;}
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">status 400</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then passed">
+  <span class="keyword indention">Then</span>
+  <span class="name">match response contains { detail: '#string', error: '#string' }</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+
+
+<div class="tags indention">
+</div>
+
+
+  <span class="lead-duration duration">0.001</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-30">
+
+<div class="brief passed">
+  <span class="keyword indention">Background</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-30" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-31">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-31" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">url apiUrl_ia_Base</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-32">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-32" class="collapse collapsable-details">
+        <pre>18:58:08.895 karate.env system property was: null 
+18:58:08.895 UUID generado globalmente: 3a5f6f3f-7509-4dec-a695-0f1dd4f1e279 
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def uuidUsado = myId</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def authToken2 = callonce read('classpath:Helpers/Authentificacion.feature')</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def accessToken = authToken2.authToken</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">header Authorization = 'Bearer ' + accessToken</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def requestBody = read('classpath:Helpers/Data/Request/processStared.json')</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+
+
+<div class="tags indention">
+    <b>Tags:</b>
+       <a href="report-tag_2147547680.html">@P1</a>
+</div>
+
+
+  <span class="lead-duration duration">0.289</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-33">
+
+<div class="brief passed">
+  <span class="keyword indention">Scenario</span>
+  <span class="name">P-08 Enviar Recepcion de tramites (esenario Invalido atributo remitente vacio)</span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-33" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-34">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-34" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/api/v1/cols/tramites/reception'</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">eval karate.set('requestBody', '$.remitente', '')</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">request requestBody</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method post</span>
+
+  <span class="lead-duration duration">0.289</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-35">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-35" class="collapse collapsable-details">
+        <pre>18:58:08.898 request:
+1 &gt; POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 &gt; Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMTg5ZGUzZWItYmZiYy00MGQ0LWFlNjgtZmM5YzcwOTg5NTQzIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4NywiaXNzIjoiRWNhdGNoLUJQTSJ9.M-SMUVlJsuyr_4DupmLZOs4eqCJSndj_R8QAfuWXlZfTlT1iSo_vIx0q8kbGhEbZFN4eTUlIK21aLDJZGJv-zmP2CnrnM4qG127OlVflaPWSo_Uc_e4ResV8yI3MEk18UbS4qcUe6rtlkcB8mQ4BEgU6dfBWfxkNwPTG4C9v64A
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 343
+1 &gt; Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;process_id&quot;:&quot;d922b551-0c0a-443f-8853-3cd9e980eec7&quot;,&quot;remitente&quot;:&quot;&quot;,&quot;email_asunto&quot;:&quot;&quot;,&quot;email_cuerpo&quot;:&quot;&quot;,&quot;fecha_recepcion&quot;:&quot;2025-10-09T14:04:05Z&quot;,&quot;process_type_id&quot;:3,&quot;archivos_originales&quot;:[{&quot;tipo_documental&quot;:&quot;UUID&quot;,&quot;nombre_archivo&quot;:&quot;Image_prueba_3.png&quot;,&quot;url_archivo&quot;:&quot;\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf&quot;}]}
+
+18:58:09.187 response time in milliseconds: 288
+1 &lt; 400
+1 &lt; Date: Tue, 04 Nov 2025 23:58:09 GMT
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Content-Length: 148
+1 &lt; Connection: keep-alive
+{&quot;detail&quot;:&quot;Key: 'CreateProcessStartRequest.Remitente' Error:Field validation for 'Remitente' failed on the 'email' tag&quot;,&quot;error&quot;:&quot;payload inv&aacute;lido&quot;}
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">status 400</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then passed">
+  <span class="keyword indention">Then</span>
+  <span class="name">match response contains { detail: '#string', error: '#string' }</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+
+
+<div class="tags indention">
+</div>
+
+
+  <span class="lead-duration duration">0.002</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-36">
+
+<div class="brief passed">
+  <span class="keyword indention">Background</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-36" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-37">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-37" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">url apiUrl_ia_Base</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-38">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-38" class="collapse collapsable-details">
+        <pre>18:58:09.189 karate.env system property was: null 
+18:58:09.190 UUID generado globalmente: 795bf1a7-9a79-4af5-92e4-21e2569b69f4 
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def uuidUsado = myId</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def authToken2 = callonce read('classpath:Helpers/Authentificacion.feature')</span>
+
+  <span class="lead-duration duration">0.001</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def accessToken = authToken2.authToken</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">header Authorization = 'Bearer ' + accessToken</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def requestBody = read('classpath:Helpers/Data/Request/processStared.json')</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+
+
+<div class="tags indention">
+    <b>Tags:</b>
+       <a href="report-tag_2147547680.html">@P1</a>
+</div>
+
+
+  <span class="lead-duration duration">0.301</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-39">
+
+<div class="brief passed">
+  <span class="keyword indention">Scenario</span>
+  <span class="name">p-09 Enviar Recepcion de tramites (esenario Invalido atributo fecha_recepcion formato incorrecto)</span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-39" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-40">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-40" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/api/v1/cols/tramites/reception'</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">eval karate.set('requestBody', '$.fecha_recepcion', '209202...-21')</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">request requestBody</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method post</span>
+
+  <span class="lead-duration duration">0.301</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-41">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-41" class="collapse collapsable-details">
+        <pre>18:58:09.194 request:
+1 &gt; POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 &gt; Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMTg5ZGUzZWItYmZiYy00MGQ0LWFlNjgtZmM5YzcwOTg5NTQzIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4NywiaXNzIjoiRWNhdGNoLUJQTSJ9.M-SMUVlJsuyr_4DupmLZOs4eqCJSndj_R8QAfuWXlZfTlT1iSo_vIx0q8kbGhEbZFN4eTUlIK21aLDJZGJv-zmP2CnrnM4qG127OlVflaPWSo_Uc_e4ResV8yI3MEk18UbS4qcUe6rtlkcB8mQ4BEgU6dfBWfxkNwPTG4C9v64A
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 364
+1 &gt; Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;process_id&quot;:&quot;d922b551-0c0a-443f-8853-3cd9e980eec7&quot;,&quot;remitente&quot;:&quot;jonhjar.guerrero@e-capture.io&quot;,&quot;email_asunto&quot;:&quot;&quot;,&quot;email_cuerpo&quot;:&quot;&quot;,&quot;fecha_recepcion&quot;:&quot;209202...-21&quot;,&quot;process_type_id&quot;:3,&quot;archivos_originales&quot;:[{&quot;tipo_documental&quot;:&quot;UUID&quot;,&quot;nombre_archivo&quot;:&quot;Image_prueba_3.png&quot;,&quot;url_archivo&quot;:&quot;\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf&quot;}]}
+
+18:58:09.494 response time in milliseconds: 300
+1 &lt; 400
+1 &lt; Date: Tue, 04 Nov 2025 23:58:09 GMT
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Content-Length: 139
+1 &lt; Connection: keep-alive
+{&quot;detail&quot;:&quot;parsing time \&quot;209202...-21\&quot; as \&quot;2006-01-02T15:04:05Z07:00\&quot;: cannot parse \&quot;02...-21\&quot; as \&quot;-\&quot;&quot;,&quot;error&quot;:&quot;payload inv&aacute;lido&quot;}
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then passed">
+  <span class="keyword indention">Then</span>
+  <span class="name">status 400</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">match response contains { detail: '#string', error: '#string' }</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+
+
+<div class="tags indention">
+</div>
+
+
+  <span class="lead-duration duration">0.003</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-42">
+
+<div class="brief passed">
+  <span class="keyword indention">Background</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-42" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-43">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-43" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">url apiUrl_ia_Base</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-44">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-44" class="collapse collapsable-details">
+        <pre>18:58:09.497 karate.env system property was: null 
+18:58:09.497 UUID generado globalmente: 82c5289a-bd54-4a0d-8af5-fdb719228199 
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def uuidUsado = myId</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def authToken2 = callonce read('classpath:Helpers/Authentificacion.feature')</span>
+
+  <span class="lead-duration duration">0.001</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def accessToken = authToken2.authToken</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">header Authorization = 'Bearer ' + accessToken</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def requestBody = read('classpath:Helpers/Data/Request/processStared.json')</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+
+
+<div class="tags indention">
+    <b>Tags:</b>
+       <a href="report-tag_2147547680.html">@P1</a>
+</div>
+
+
+  <span class="lead-duration duration">0.299</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-45">
+
+<div class="brief passed">
+  <span class="keyword indention">Scenario</span>
+  <span class="name">P-10 Enviar Recepcion de tramites (esenario Invalido atributo fecha_recepcion vacio)</span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-45" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-46">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-46" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/api/v1/cols/tramites/reception'</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">eval karate.set('requestBody', '$.fecha_recepcion', '')</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">request requestBody</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method post</span>
+
+  <span class="lead-duration duration">0.298</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-47">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-47" class="collapse collapsable-details">
+        <pre>18:58:09.504 request:
+1 &gt; POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 &gt; Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMTg5ZGUzZWItYmZiYy00MGQ0LWFlNjgtZmM5YzcwOTg5NTQzIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4NywiaXNzIjoiRWNhdGNoLUJQTSJ9.M-SMUVlJsuyr_4DupmLZOs4eqCJSndj_R8QAfuWXlZfTlT1iSo_vIx0q8kbGhEbZFN4eTUlIK21aLDJZGJv-zmP2CnrnM4qG127OlVflaPWSo_Uc_e4ResV8yI3MEk18UbS4qcUe6rtlkcB8mQ4BEgU6dfBWfxkNwPTG4C9v64A
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 352
+1 &gt; Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;process_id&quot;:&quot;d922b551-0c0a-443f-8853-3cd9e980eec7&quot;,&quot;remitente&quot;:&quot;jonhjar.guerrero@e-capture.io&quot;,&quot;email_asunto&quot;:&quot;&quot;,&quot;email_cuerpo&quot;:&quot;&quot;,&quot;fecha_recepcion&quot;:&quot;&quot;,&quot;process_type_id&quot;:3,&quot;archivos_originales&quot;:[{&quot;tipo_documental&quot;:&quot;UUID&quot;,&quot;nombre_archivo&quot;:&quot;Image_prueba_3.png&quot;,&quot;url_archivo&quot;:&quot;\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf&quot;}]}
+
+18:58:09.801 response time in milliseconds: 295
+1 &lt; 400
+1 &lt; Date: Tue, 04 Nov 2025 23:58:09 GMT
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Content-Length: 122
+1 &lt; Connection: keep-alive
+{&quot;detail&quot;:&quot;parsing time \&quot;\&quot; as \&quot;2006-01-02T15:04:05Z07:00\&quot;: cannot parse \&quot;\&quot; as \&quot;2006\&quot;&quot;,&quot;error&quot;:&quot;payload inv&aacute;lido&quot;}
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then passed">
+  <span class="keyword indention">Then</span>
+  <span class="name">status 400</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">match response contains { detail: '#string', error: '#string' }</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+
+
+<div class="tags indention">
+</div>
+
+
+  <span class="lead-duration duration">0.001</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-48">
+
+<div class="brief passed">
+  <span class="keyword indention">Background</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-48" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-49">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-49" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">url apiUrl_ia_Base</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-50">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-50" class="collapse collapsable-details">
+        <pre>18:58:09.804 karate.env system property was: null 
+18:58:09.805 UUID generado globalmente: bc18e6c5-6faf-47de-b609-94f2e735b4a5 
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def uuidUsado = myId</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def authToken2 = callonce read('classpath:Helpers/Authentificacion.feature')</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def accessToken = authToken2.authToken</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">header Authorization = 'Bearer ' + accessToken</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def requestBody = read('classpath:Helpers/Data/Request/processStared.json')</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+
+
+<div class="tags indention">
+    <b>Tags:</b>
+       <a href="report-tag_2147547680.html">@P1</a>
+</div>
+
+
+  <span class="lead-duration duration">0.299</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-51">
+
+<div class="brief passed">
+  <span class="keyword indention">Scenario</span>
+  <span class="name">p-11 Enviar Recepcion de tramites (esenario Invalido atributo process_type_id formato incorrecto)</span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-51" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-52">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-52" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/api/v1/cols/tramites/reception'</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">eval karate.set('requestBody', '$.process_type_id', 'ABC')</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">request requestBody</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method post</span>
+
+  <span class="lead-duration duration">0.299</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-53">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-53" class="collapse collapsable-details">
+        <pre>18:58:09.808 request:
+1 &gt; POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 &gt; Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMTg5ZGUzZWItYmZiYy00MGQ0LWFlNjgtZmM5YzcwOTg5NTQzIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4NywiaXNzIjoiRWNhdGNoLUJQTSJ9.M-SMUVlJsuyr_4DupmLZOs4eqCJSndj_R8QAfuWXlZfTlT1iSo_vIx0q8kbGhEbZFN4eTUlIK21aLDJZGJv-zmP2CnrnM4qG127OlVflaPWSo_Uc_e4ResV8yI3MEk18UbS4qcUe6rtlkcB8mQ4BEgU6dfBWfxkNwPTG4C9v64A
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 376
+1 &gt; Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;process_id&quot;:&quot;d922b551-0c0a-443f-8853-3cd9e980eec7&quot;,&quot;remitente&quot;:&quot;jonhjar.guerrero@e-capture.io&quot;,&quot;email_asunto&quot;:&quot;&quot;,&quot;email_cuerpo&quot;:&quot;&quot;,&quot;fecha_recepcion&quot;:&quot;2025-10-09T14:04:05Z&quot;,&quot;process_type_id&quot;:&quot;ABC&quot;,&quot;archivos_originales&quot;:[{&quot;tipo_documental&quot;:&quot;UUID&quot;,&quot;nombre_archivo&quot;:&quot;Image_prueba_3.png&quot;,&quot;url_archivo&quot;:&quot;\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf&quot;}]}
+
+18:58:10.107 response time in milliseconds: 298
+1 &lt; 400
+1 &lt; Date: Tue, 04 Nov 2025 23:58:10 GMT
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Content-Length: 147
+1 &lt; Connection: keep-alive
+{&quot;detail&quot;:&quot;json: cannot unmarshal string into Go struct field CreateProcessStartRequest.process_type_id of type int16&quot;,&quot;error&quot;:&quot;payload inv&aacute;lido&quot;}
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then passed">
+  <span class="keyword indention">Then</span>
+  <span class="name">status 400</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">match response contains { detail: '#string', error: '#string' }</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+
+
+<div class="tags indention">
+</div>
+
+
+  <span class="lead-duration duration">0.001</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-54">
+
+<div class="brief passed">
+  <span class="keyword indention">Background</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-54" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-55">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-55" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">url apiUrl_ia_Base</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-56">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-56" class="collapse collapsable-details">
+        <pre>18:58:10.109 karate.env system property was: null 
+18:58:10.110 UUID generado globalmente: 124e730c-a020-4f7d-80e0-987deec793ce 
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def uuidUsado = myId</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def authToken2 = callonce read('classpath:Helpers/Authentificacion.feature')</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def accessToken = authToken2.authToken</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">header Authorization = 'Bearer ' + accessToken</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def requestBody = read('classpath:Helpers/Data/Request/processStared.json')</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+
+
+<div class="tags indention">
+    <b>Tags:</b>
+       <a href="report-tag_2147547680.html">@P1</a>
+</div>
+
+
+  <span class="lead-duration duration">0.301</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-57">
+
+<div class="brief passed">
+  <span class="keyword indention">Scenario</span>
+  <span class="name">P-12 Enviar Recepcion de tramites (esenario Invalido atributo process_type_id vacio)</span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-57" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-58">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-58" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/api/v1/cols/tramites/reception'</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">eval karate.set('requestBody', '$.process_type_id', )</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">request requestBody</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method post</span>
+
+  <span class="lead-duration duration">0.301</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-59">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-59" class="collapse collapsable-details">
+        <pre>18:58:10.113 request:
+1 &gt; POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 &gt; Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMTg5ZGUzZWItYmZiYy00MGQ0LWFlNjgtZmM5YzcwOTg5NTQzIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4NywiaXNzIjoiRWNhdGNoLUJQTSJ9.M-SMUVlJsuyr_4DupmLZOs4eqCJSndj_R8QAfuWXlZfTlT1iSo_vIx0q8kbGhEbZFN4eTUlIK21aLDJZGJv-zmP2CnrnM4qG127OlVflaPWSo_Uc_e4ResV8yI3MEk18UbS4qcUe6rtlkcB8mQ4BEgU6dfBWfxkNwPTG4C9v64A
+1 &gt; Content-Type: text/plain; charset=UTF-8
+1 &gt; Content-Length: 17
+1 &gt; Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+$.process_type_id
+
+18:58:10.413 response time in milliseconds: 299
+1 &lt; 400
+1 &lt; Date: Tue, 04 Nov 2025 23:58:10 GMT
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Content-Length: 93
+1 &lt; Connection: keep-alive
+{&quot;detail&quot;:&quot;invalid character '$' looking for beginning of value&quot;,&quot;error&quot;:&quot;payload inv&aacute;lido&quot;}
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then passed">
+  <span class="keyword indention">Then</span>
+  <span class="name">status 400</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">match response contains { detail: '#string', error: '#string' }</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+
+
+<div class="tags indention">
+</div>
+
+
+  <span class="lead-duration duration">0.001</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-60">
+
+<div class="brief passed">
+  <span class="keyword indention">Background</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-60" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-61">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-61" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">url apiUrl_ia_Base</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-62">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-62" class="collapse collapsable-details">
+        <pre>18:58:10.416 karate.env system property was: null 
+18:58:10.418 UUID generado globalmente: 4a32fe00-aaa9-4c84-b890-10a41e87e142 
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def uuidUsado = myId</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def authToken2 = callonce read('classpath:Helpers/Authentificacion.feature')</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def accessToken = authToken2.authToken</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">header Authorization = 'Bearer ' + accessToken</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def requestBody = read('classpath:Helpers/Data/Request/processStared.json')</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+
+
+<div class="tags indention">
+    <b>Tags:</b>
+       <a href="report-tag_2147547680.html">@P1</a>
+</div>
+
+
+  <span class="lead-duration duration">0.297</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-63">
+
+<div class="brief passed">
+  <span class="keyword indention">Scenario</span>
+  <span class="name">P-23 Validar Token formato incorrecto</span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-63" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-64">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-64" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/api/v1/cols/tramites/reception'</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">header Authorization = 'Bearer ' + 'eyJc2ssss'</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">request requestBody</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method post</span>
+
+  <span class="lead-duration duration">0.297</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-65">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-65" class="collapse collapsable-details">
+        <pre>18:58:10.421 request:
+1 &gt; POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 &gt; Authorization: Bearer eyJc2ssss
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 372
+1 &gt; Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;process_id&quot;:&quot;d922b551-0c0a-443f-8853-3cd9e980eec7&quot;,&quot;remitente&quot;:&quot;jonhjar.guerrero@e-capture.io&quot;,&quot;email_asunto&quot;:&quot;&quot;,&quot;email_cuerpo&quot;:&quot;&quot;,&quot;fecha_recepcion&quot;:&quot;2025-10-09T14:04:05Z&quot;,&quot;process_type_id&quot;:3,&quot;archivos_originales&quot;:[{&quot;tipo_documental&quot;:&quot;UUID&quot;,&quot;nombre_archivo&quot;:&quot;Image_prueba_3.png&quot;,&quot;url_archivo&quot;:&quot;\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf&quot;}]}
+
+18:58:10.718 response time in milliseconds: 296
+1 &lt; 401
+1 &lt; Date: Tue, 04 Nov 2025 23:58:10 GMT
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Content-Length: 129
+1 &lt; Connection: keep-alive
+1 &lt; Www-Authenticate: Bearer realm=&quot;api&quot;, error=&quot;invalid_token&quot;, error_description=&quot;Token inv&Atilde;&iexcl;lido: token is malformed: token contains an invalid number of segments&quot;
+{&quot;error&quot;:&quot;invalid_token&quot;,&quot;error_description&quot;:&quot;Token inv&aacute;lido: token is malformed: token contains an invalid number of segments&quot;}
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then passed">
+  <span class="keyword indention">Then</span>
+  <span class="name">status 401</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">match response contains  {error: '#string', error_description: '#string'}</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+
+
+<div class="tags indention">
+</div>
+
+
+  <span class="lead-duration duration">0.001</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-66">
+
+<div class="brief passed">
+  <span class="keyword indention">Background</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-66" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-67">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-67" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">url apiUrl_ia_Base</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-68">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-68" class="collapse collapsable-details">
+        <pre>18:58:10.721 karate.env system property was: null 
+18:58:10.721 UUID generado globalmente: a3a4a63c-574e-4426-a4be-5abe700a870e 
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def uuidUsado = myId</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def authToken2 = callonce read('classpath:Helpers/Authentificacion.feature')</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def accessToken = authToken2.authToken</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">header Authorization = 'Bearer ' + accessToken</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def requestBody = read('classpath:Helpers/Data/Request/processStared.json')</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+
+
+<div class="tags indention">
+    <b>Tags:</b>
+       <a href="report-tag_2147547680.html">@P1</a>
+</div>
+
+
+  <span class="lead-duration duration">0.301</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-69">
+
+<div class="brief passed">
+  <span class="keyword indention">Scenario</span>
+  <span class="name">P-24 Validar Token vac&iacute;o</span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-69" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-70">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-70" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/api/v1/cols/tramites/reception'</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">header Authorization = 'Bearer ' + ''</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">request requestBody</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method post</span>
+
+  <span class="lead-duration duration">0.300</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-71">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-71" class="collapse collapsable-details">
+        <pre>18:58:10.724 request:
+1 &gt; POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 &gt; Authorization: Bearer 
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 372
+1 &gt; Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;process_id&quot;:&quot;d922b551-0c0a-443f-8853-3cd9e980eec7&quot;,&quot;remitente&quot;:&quot;jonhjar.guerrero@e-capture.io&quot;,&quot;email_asunto&quot;:&quot;&quot;,&quot;email_cuerpo&quot;:&quot;&quot;,&quot;fecha_recepcion&quot;:&quot;2025-10-09T14:04:05Z&quot;,&quot;process_type_id&quot;:3,&quot;archivos_originales&quot;:[{&quot;tipo_documental&quot;:&quot;UUID&quot;,&quot;nombre_archivo&quot;:&quot;Image_prueba_3.png&quot;,&quot;url_archivo&quot;:&quot;\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf&quot;}]}
+
+18:58:11.024 response time in milliseconds: 299
+1 &lt; 401
+1 &lt; Date: Tue, 04 Nov 2025 23:58:11 GMT
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Content-Length: 68
+1 &lt; Connection: keep-alive
+1 &lt; Www-Authenticate: Bearer realm=&quot;api&quot;, error=&quot;invalid_request&quot;, error_description=&quot;Falta token Bearer&quot;
+{&quot;error&quot;:&quot;invalid_request&quot;,&quot;error_description&quot;:&quot;Falta token Bearer&quot;}
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then passed">
+  <span class="keyword indention">Then</span>
+  <span class="name">status 401</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">match response contains  {error: '#string', error_description: '#string'}</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-md-1 col-md-offset-10">
+      <i class="fa fa-chevron-circle-down fa-2x collapsable-control"
+        onClick="javascript:$('#report .collapsable-details').collapse('show')"></i>
+      <i class="fa fa-chevron-circle-up fa-2x collapsable-control"
+        onClick="javascript:$('#report .collapsable-details').collapse('hide')"></i>
+    </div>
+  </div>
+</div>
+
+<br/>
+
+<nav class="navbar navbar-default" id="footer">
+  <div class="container-fluid">
+    <p class="navbar-text navbar-right">
+        <small>generate Cucumber HTML reports via:&nbsp;</small>
+        <a class="navbar-link" href="https://github.com/jenkinsci/cucumber-reports-plugin">Jenkins Plugin</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-reporting">Standalone</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-sandwich">Sandwich</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/maven-cucumber-reporting">Maven</a>
+        &nbsp;&nbsp;
+    </p>
+  </div>
+</nav>
+
+</body>
+</html>

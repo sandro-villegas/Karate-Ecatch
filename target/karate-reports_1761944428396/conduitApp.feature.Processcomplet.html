@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/>
+    <link rel="stylesheet" href="res/bootstrap.min.css" type="text/css"/>
+    <link rel="stylesheet" href="res/karate-report.css" type="text/css"/>
+    <link rel="shortcut icon" href="favicon.ico"/>
+    <script type="text/javascript" src="res/jquery.min.js"></script>
+    <script type="text/javascript" src="res/jquery.tablesorter.min.js"></script>
+    <script type="text/javascript" src="res/jquery-ui.min.js"></script>
+    <script type="text/javascript" src="res/bootstrap.min.js"></script>
+    <script type="text/javascript" src="res/karate-report.js"></script>
+    <script type="text/javascript" src="res/Resemble.js"></script>
+    <script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.async=!0,p.src=s.api_host+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
+  api_host:'https://app.posthog.com',
+  persistence:'localStorage',
+  autocapture:false,
+  capture_pageview:false,
+  api_transport:'sendBeacon',
+  loaded: function(posthog) { 
+    posthog.capture("report_feature",{distinct_id:"60c1b4cd-7c70-469d-b7e3-1172fc473588",karate_version:"1.5.0",karate_meta:null});
+  }
+});
+</script>
+
+    <title>conduitApp.feature.Processcomplet</title>
+  </head>
+  <body>
+    <div id="root-container">
+      <div id="leftnav">
+        
+        <div>
+  <div class="nav-logo">
+    <a href="https://karatelabs.io">
+      <img src="karate-labs-logo-ring.svg" alt="Karate Labs"/>
+    </a>
+    <div class="nav-count">
+      <div id="nav-pass" class="bg-success">1</div>
+      <div id="nav-fail" class="bg-danger">1</div>
+    </div>
+  </div>
+  <div id="nav-env">
+    <div></div>
+  </div>
+  <div id="nav-type">
+    <div>Scenarios</div>
+  </div>
+  <div id="nav-date">
+    <div>2025-10-31 04:00:26 p. m.</div>
+  </div>
+</div>
+
+        <div class="nav-container">
+          <div class="nav-item passed">
+            <a href="#[1:10]"><span>[1:10]</span> <span>Proceso completado</span></a>
+          </div>
+          <div class="nav-item failed">
+            <a href="#[2:24]"><span>[2:24]</span> <span>Proceso con error de solicitud (Bad Request)</span></a>
+          </div>
+        </div>
+      </div>
+      <div id="content">
+        <div class="page-heading alert alert-primary">
+          <a href="karate-summary.html">Summary</a><span class="feature-label">|</span>
+          <a href="karate-tags.html">Tags</a><span class="feature-label">|</span>
+          <span class="feature-label">Feature:</span>
+          <span class="feature-path">conduitApp/feature/Processcomplet.feature</span><span class="feature-label">|</span>
+          <span class="feature-name">Test para procesos completado de documento</span>
+          <span class="feature-description"></span>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[1:10]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                <a class="badge badge-primary" href="karate-tags.html">P1</a>
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[1:10]</span>
+                <span class="scenario-name">Proceso completado</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>1957</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[1:10]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[1:10]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.4">
+      <div class="step-ref bg-step">4</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url apiUrl_ia_tramites</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.4">16:00:24.013 karate.env system property was: null 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:10]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def authToken2 = callonce read(&#39;classpath:Helpers/Authentificacion.feature&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1449</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.5">16:00:25.524 &lt;&lt; lock released, cached callonce: read(&#39;classpath:Helpers/Authentificacion.feature&#39;)
+</div>   
+
+  <div>
+        
+    <div class="step-row">
+      <div class="step-container" id="0.5.0.call">
+        <div class="step-ref bg-step">&gt;&gt;</div>
+        <div class="step-indent"></div>
+        <div class="step-cell passed">Helpers.Authentificacion</div>
+      </div>
+      <div class="time-cell passed">1423</div>
+    </div>
+    <div>
+      <div><div>
+  
+
+  
+
+  <div class="step-row" data-parent="0.5.0.call">
+    <div class="step-container" id="0.5.0.call.0.4">
+      <div class="step-ref bg-step">4</div>
+      <div class="step-indent"></div>
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>url apiUrlEcatch</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.5.0.call.0.4">16:00:24.085 &gt;&gt; lock acquired, begin callonce: read(&#39;classpath:Helpers/Authentificacion.feature&#39;)
+</div>   
+
+  
+
+</div>
+</div>
+      <div><div>
+  
+
+  
+
+  <div class="step-row" data-parent="0.5.0.call">
+    <div class="step-container" id="0.5.0.call.0.5">
+      <div class="step-ref bg-step">5</div>
+      <div class="step-indent"></div>
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>request</span>
+      </div>
+    </div>
+    <div class="time-cell passed">65</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.5.0.call.0.5">{
+    &quot;id&quot;: &quot;#(id)&quot;,
+    &quot;password&quot;: &quot;#(password)&quot;,
+    &quot;client_id&quot;: 9926,
+    &quot;host_name&quot;: &quot;hostname&quot;,
+    &quot;domain&quot;: &quot;/tramites&quot;
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+      <div><div>
+  
+
+  
+
+  <div class="step-row" data-parent="0.5.0.call">
+    <div class="step-container" id="0.5.0.call.0.15">
+      <div class="step-ref bg-step">15</div>
+      <div class="step-indent"></div>
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method POST</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1352</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.5.0.call.0.15">16:00:24.620 request:
+1 &gt; POST https://ec-qa-colsubsidio-auth.ecatchbpm.com/api/v7/auth
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 433
+1 &gt; Host: ec-qa-colsubsidio-auth.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;id&quot;:&quot;bnUpHXfAL9O0Xrj50t624Lxgfm7UHDkRAe2EeB9kC2FwoW72jRjaZHVfmqwGtPgHE270eSdJYzYCT6kCUPfcwriVcPAUTpjDkg1SP7+ihZn9HdmeXoUyB\/pJIvheNiaRJ5R4xXM0s5NgzU48w6NmqkN6NtU+wGJB3Z\/vLkvN5fY=&quot;,&quot;password&quot;:&quot;iSafIfAUsLdIq2sgVik6dSh2WNkoCebPIJMi\/1TpLPqBkSpVbeQ3aWteBrGG9VUKcIAIi7tTpCAWzis1e+YMyQMf8NJhvn756M6Yod3Y1CBwGQc38lu11ZDpwXDdI6bMux6Hq\/fPq5qvtkigpBy4n3yRLjKndULqCO8mmiar6SU=&quot;,&quot;client_id&quot;:9926,&quot;host_name&quot;:&quot;hostname&quot;,&quot;domain&quot;:&quot;\/tramites&quot;}
+
+16:00:25.516 response time in milliseconds: 889
+1 &lt; 200
+1 &lt; Date: Fri, 31 Oct 2025 21:00:25 GMT
+1 &lt; Content-Type: application/json
+1 &lt; Content-Length: 1536
+1 &lt; Connection: keep-alive
+1 &lt; Vary: Origin
+1 &lt; Access-Control-Allow-Origin: 
+1 &lt; Access-Control-Allow-Credentials: true
+{&quot;error&quot;:false,&quot;data&quot;:{&quot;access_token&quot;:&quot;eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiNmRmNjNmYzgtMDY0MC00MTlkLWI3ODctMzQ5MDg4MmZmZWYxIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjI0NDQyNSwiaXNzIjoiRWNhdGNoLUJQTSJ9.Zg7DZoUH5bAdgoiu2qk-zj0qAxvISFDicW0hzoEwp6NIsh5ppbfI3cw4ZlMPj0DY6dc2IXbbh4g6qLHduNp9AW4MJtzSOc13hu6iwHJIOLzcRcAVpK5FjxPscXzqoZK9wV7SYbuXTCQAo-lhFOdIIuIzWUk3GnjGsIAjUeHweBs&quot;,&quot;refresh_token&quot;:&quot;eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiY2xpZW50X2lkIjo5OTI2LCJyZWFsX2lwIjoiMjAuMC4zLjE0IiwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImRvbWFpbiI6Ii90cmFtaXRlcyIsImV4cCI6MTc2MjAxNjQyNSwiaXNzIjoiRWNhdGNoLUJQTSJ9.PHjq2KVGMBq-wHIyCncWDQwOb57yNghwX8l5FXbrHHHMrnOB9rIIZB0bd9uVaglKcWLzyGdMQ75JugZsuEjz6t3URM27IxLj4-m6ZulJHWrVhnH6FQnGncjWB8YqNds9wwHxl90TRqJD8jL0VhK0KhLOuHwI7Qo89xmOUifIIB8&quot;},&quot;code&quot;:29,&quot;type&quot;:&quot;1&quot;,&quot;msg&quot;:&quot;Procesado correctamente&quot;}
+
+</div>   
+
+  
+
+</div>
+</div>
+      <div><div>
+  
+
+  
+
+  <div class="step-row" data-parent="0.5.0.call">
+    <div class="step-container" id="0.5.0.call.0.16">
+      <div class="step-ref bg-step">16</div>
+      <div class="step-indent"></div>
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+      <div><div>
+  
+
+  
+
+  <div class="step-row" data-parent="0.5.0.call">
+    <div class="step-container" id="0.5.0.call.0.17">
+      <div class="step-ref bg-step">17</div>
+      <div class="step-indent"></div>
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def authToken = response.data.access_token</span>
+      </div>
+    </div>
+    <div class="time-cell passed">4</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+    </div>    
+  </div>
+
+</div>
+</div>
+          <div data-parent="[1:10]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def accessToken = authToken2.authToken</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:10]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.7">
+      <div class="step-ref bg-step">7</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>header Authorization = &#39;Bearer &#39; + accessToken</span>
+      </div>
+    </div>
+    <div class="time-cell passed">12</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:10]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.8">
+      <div class="step-ref bg-step">8</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def jsonBodyRequest = read(&#39;classpath:Helpers/Data/Request/Process.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">6</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:10]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.9">
+      <div class="step-ref bg-step">9</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def jsonBodyResponse = read(&#39;classpath:Helpers/Data/Response/ProcessRes.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">7</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.11">
+      <div class="step-ref passed">11</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>request jsonBodyRequest</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.12">
+      <div class="step-ref passed">12</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method post</span>
+      </div>
+    </div>
+    <div class="time-cell passed">461</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.12">16:00:25.555 request:
+1 &gt; POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/completados
+1 &gt; Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiNmRmNjNmYzgtMDY0MC00MTlkLWI3ODctMzQ5MDg4MmZmZWYxIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjI0NDQyNSwiaXNzIjoiRWNhdGNoLUJQTSJ9.Zg7DZoUH5bAdgoiu2qk-zj0qAxvISFDicW0hzoEwp6NIsh5ppbfI3cw4ZlMPj0DY6dc2IXbbh4g6qLHduNp9AW4MJtzSOc13hu6iwHJIOLzcRcAVpK5FjxPscXzqoZK9wV7SYbuXTCQAo-lhFOdIIuIzWUk3GnjGsIAjUeHweBs
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 1807
+1 &gt; Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;process_type_id&quot;:3,&quot;process_id&quot;:&quot;1abd76c2-7f09-4103-ba90-660417f00812&quot;,&quot;tramites&quot;:[{&quot;numero_tramite&quot;:1,&quot;tipo_tramite&quot;:&quot;Tramites de trabajadores -- uuid&quot;,&quot;estado_tramite&quot;:&quot;APROBADO&quot;,&quot;documentos&quot;:[{&quot;tipo_documento&quot;:&quot;Formulario de afiliación y novedades de trabajadores-uuid&quot;,&quot;fecha_clasificacion&quot;:&quot;2024-10-01T10:00:00Z&quot;,&quot;fecha_indexacion&quot;:&quot;2024-10-01T10:00:00Z&quot;,&quot;datos&quot;:[{&quot;campos_ilegibles&quot;:[]}],&quot;posiciones&quot;:{},&quot;scoring&quot;:{&quot;tiplogia_scoring&quot;:95.8},&quot;paginas&quot;:[{&quot;page_number&quot;:1,&quot;encoding&quot;:&quot;&quot;,&quot;file_name&quot;:&quot;documento1_page1.png&quot;,&quot;url&quot;:&quot;\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba.png&quot;},{&quot;page_number&quot;:2,&quot;encoding&quot;:&quot;&quot;,&quot;file_name&quot;:&quot;documento1_page2.png&quot;,&quot;url&quot;:&quot;\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.png&quot;}],&quot;archivo_agrupado&quot;:{&quot;encoding&quot;:&quot;&quot;,&quot;file_name&quot;:&quot;DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;,&quot;url&quot;:&quot;FTP:RUTA\/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;},&quot;documento_ilegible&quot;:false},{&quot;tipo_documento&quot;:&quot;Documento de identidad - uuid&quot;,&quot;fecha_clasificacion&quot;:&quot;2024-10-01T10:00:00Z&quot;,&quot;fecha_indexacion&quot;:&quot;2024-10-01T10:00:00Z&quot;,&quot;datos&quot;:[{&quot;datos_identificacion&quot;:{&quot;di_primer_nombre&quot;:&quot;JUAN&quot;,&quot;segundo_nombre&quot;:&quot;CARLOS&quot;,&quot;primer_apellido&quot;:&quot;PEREZ&quot;,&quot;segundo_apellido&quot;:&quot;LOPEZ&quot;,&quot;tipo_identificacion&quot;:&quot;CC&quot;,&quot;di_numero_identificacion&quot;:&quot;1234567890&quot;,&quot;fecha_nacimiento&quot;:&quot;1995-08-12&quot;,&quot;nacionalidad&quot;:&quot;CO&quot;,&quot;genero&quot;:&quot;M&quot;,&quot;campos_ilegibles&quot;:[&quot;di_primer_nombre&quot;,&quot;di_numero_identificacion&quot;]}}],&quot;posiciones&quot;:{},&quot;scoring&quot;:{&quot;datos_identificacion_scoring&quot;:{&quot;tiplogia_scoring&quot;:98.2}},&quot;paginas&quot;:[{&quot;page_number&quot;:1,&quot;encoding&quot;:&quot;&quot;,&quot;file_name&quot;:&quot;documento3_page3.png&quot;,&quot;url&quot;:&quot;https:\/\/example.com\/documento3_page3.png&quot;}],&quot;archivo_agrupado&quot;:{&quot;encoding&quot;:&quot;&quot;,&quot;file_name&quot;:&quot;DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;,&quot;url&quot;:&quot;https:\/\/example.com\/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;},&quot;documento_ilegible&quot;:false}]}]}
+
+16:00:26.011 response time in milliseconds: 455
+1 &lt; 201
+1 &lt; Date: Fri, 31 Oct 2025 21:00:25 GMT
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Transfer-Encoding: chunked
+1 &lt; Connection: keep-alive
+{&quot;data&quot;:{&quot;process_type_id&quot;:3,&quot;process_id&quot;:&quot;1abd76c2-7f09-4103-ba90-660417f00812&quot;,&quot;tramites&quot;:[{&quot;numero_tramite&quot;:1,&quot;tipo_tramite&quot;:&quot;Tramites de trabajadores -- uuid&quot;,&quot;estado_tramite&quot;:&quot;APROBADO&quot;,&quot;documentos&quot;:[{&quot;tipo_documento&quot;:&quot;Formulario de afiliación y novedades de trabajadores-uuid&quot;,&quot;fecha_clasificacion&quot;:&quot;2024-10-01T10:00:00Z&quot;,&quot;fecha_indexacion&quot;:&quot;2024-10-01T10:00:00Z&quot;,&quot;datos&quot;:[{}],&quot;posiciones&quot;:{&quot;tipo_aportante&quot;:{},&quot;datos_empleador_position&quot;:{&quot;representante_legal_position&quot;:{},&quot;persona_contacto_caja_position&quot;:{}},&quot;responsable_portal_position&quot;:{},&quot;firmas_empleador_position&quot;:{}},&quot;scoring&quot;:{&quot;tiplogia_scoring&quot;:95.8,&quot;tipo_aportante_scoring&quot;:{},&quot;datos_empleador_scoring&quot;:{&quot;representante_legal_scoring&quot;:{},&quot;persona_contacto_caja_scoring&quot;:{}},&quot;responsable_portal_scoring&quot;:{},&quot;firmas_empleador_scoring&quot;:{}},&quot;paginas&quot;:[{&quot;page_number&quot;:1,&quot;file_name&quot;:&quot;documento1_page1.png&quot;,&quot;url&quot;:&quot;/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba.png&quot;},{&quot;page_number&quot;:2,&quot;file_name&quot;:&quot;documento1_page2.png&quot;,&quot;url&quot;:&quot;/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba_2.png&quot;}],&quot;archivo_agrupado&quot;:{&quot;file_name&quot;:&quot;DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;,&quot;url&quot;:&quot;FTP:RUTA/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;},&quot;documento_ilegible&quot;:false},{&quot;tipo_documento&quot;:&quot;Documento de identidad - uuid&quot;,&quot;fecha_clasificacion&quot;:&quot;2024-10-01T10:00:00Z&quot;,&quot;fecha_indexacion&quot;:&quot;2024-10-01T10:00:00Z&quot;,&quot;datos&quot;:[{&quot;datos_identificacion&quot;:{&quot;segundo_nombre&quot;:&quot;CARLOS&quot;,&quot;primer_apellido&quot;:&quot;PEREZ&quot;,&quot;segundo_apellido&quot;:&quot;LOPEZ&quot;,&quot;tipo_identificacion&quot;:&quot;CC&quot;,&quot;fecha_nacimiento&quot;:&quot;1995-08-12&quot;,&quot;nacionalidad&quot;:&quot;CO&quot;,&quot;genero&quot;:&quot;M&quot;,&quot;campos_ilegibles&quot;:[&quot;di_primer_nombre&quot;,&quot;di_numero_identificacion&quot;]}}],&quot;posiciones&quot;:{&quot;tipo_aportante&quot;:{},&quot;datos_empleador_position&quot;:{&quot;representante_legal_position&quot;:{},&quot;persona_contacto_caja_position&quot;:{}},&quot;responsable_portal_position&quot;:{},&quot;firmas_empleador_position&quot;:{}},&quot;scoring&quot;:{&quot;datos_identificacion_scoring&quot;:{&quot;tiplogia_scoring&quot;:98.2},&quot;tipo_aportante_scoring&quot;:{},&quot;datos_empleador_scoring&quot;:{&quot;representante_legal_scoring&quot;:{},&quot;persona_contacto_caja_scoring&quot;:{}},&quot;responsable_portal_scoring&quot;:{},&quot;firmas_empleador_scoring&quot;:{}},&quot;paginas&quot;:[{&quot;page_number&quot;:1,&quot;file_name&quot;:&quot;documento3_page3.png&quot;,&quot;url&quot;:&quot;https://example.com/documento3_page3.png&quot;}],&quot;archivo_agrupado&quot;:{&quot;file_name&quot;:&quot;DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;,&quot;url&quot;:&quot;https://example.com/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;},&quot;documento_ilegible&quot;:false}]}]}}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.13">
+      <div class="step-ref passed">13</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 201</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.14">
+      <div class="step-ref passed">14</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>match response.data.process_type_id == &#39;#number&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">14</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.15">
+      <div class="step-ref passed">15</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>match response.data.process_id == &#39;#string&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.16">
+      <div class="step-ref passed">16</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>match each response.data.tramites contains</span>
+      </div>
+    </div>
+    <div class="time-cell passed">4</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.16">{
+numero_tramite: &quot;#number&quot;,
+tipo_tramite: &quot;#string&quot;,
+estado_tramite: &quot;#string&quot;
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[2:24]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                <a class="badge badge-primary" href="karate-tags.html">P1</a>
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[2:24]</span>
+                <span class="scenario-name">Proceso con error de solicitud (Bad Request)</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time failed">
+              <span>ms:</span>&nbsp;<span>348</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[2:24]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[2:24]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.4">
+      <div class="step-ref bg-step">4</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url apiUrl_ia_tramites</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.4">16:00:26.059 karate.env system property was: null 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[2:24]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def authToken2 = callonce read(&#39;classpath:Helpers/Authentificacion.feature&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">5</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[2:24]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def accessToken = authToken2.authToken</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[2:24]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.7">
+      <div class="step-ref bg-step">7</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>header Authorization = &#39;Bearer &#39; + accessToken</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[2:24]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.8">
+      <div class="step-ref bg-step">8</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def jsonBodyRequest = read(&#39;classpath:Helpers/Data/Request/Process.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[2:24]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.9">
+      <div class="step-ref bg-step">9</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def jsonBodyResponse = read(&#39;classpath:Helpers/Data/Response/ProcessRes.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.25">
+      <div class="step-ref passed">25</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def invalidRequest2 = read(&#39;classpath:Helpers/Data/Request/Process.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.26">
+      <div class="step-ref passed">26</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>eval karate.set(&#39;invalidRequest2&#39;, &#39;$.process_id&#39;, &#39;&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">7</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.27">
+      <div class="step-ref passed">27</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>print &#39;Valor después del cambio:&#39;, invalidRequest2.process_id</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.27">16:00:26.087 [print] Valor después del cambio:  
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.28">
+      <div class="step-ref passed">28</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>print invalidRequest2</span>
+      </div>
+    </div>
+    <div class="time-cell passed">4</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.28">16:00:26.091 [print] {
+  &quot;process_type_id&quot;: 3,
+  &quot;process_id&quot;: &quot;&quot;,
+  &quot;tramites&quot;: [
+    {
+      &quot;numero_tramite&quot;: 1,
+      &quot;tipo_tramite&quot;: &quot;Tramites de trabajadores -- uuid&quot;,
+      &quot;estado_tramite&quot;: &quot;APROBADO&quot;,
+      &quot;documentos&quot;: [
+        {
+          &quot;tipo_documento&quot;: &quot;Formulario de afiliación y novedades de trabajadores-uuid&quot;,
+          &quot;fecha_clasificacion&quot;: &quot;2024-10-01T10:00:00Z&quot;,
+          &quot;fecha_indexacion&quot;: &quot;2024-10-01T10:00:00Z&quot;,
+          &quot;datos&quot;: [
+            {
+              &quot;campos_ilegibles&quot;: [
+              ]
+            }
+          ],
+          &quot;posiciones&quot;: {
+          },
+          &quot;scoring&quot;: {
+            &quot;tiplogia_scoring&quot;: 95.8
+          },
+          &quot;paginas&quot;: [
+            {
+              &quot;page_number&quot;: 1,
+              &quot;encoding&quot;: &quot;&quot;,
+              &quot;file_name&quot;: &quot;documento1_page1.png&quot;,
+              &quot;url&quot;: &quot;/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba.png&quot;
+            },
+            {
+              &quot;page_number&quot;: 2,
+              &quot;encoding&quot;: &quot;&quot;,
+              &quot;file_name&quot;: &quot;documento1_page2.png&quot;,
+              &quot;url&quot;: &quot;/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba_2.png&quot;
+            }
+          ],
+          &quot;archivo_agrupado&quot;: {
+            &quot;encoding&quot;: &quot;&quot;,
+            &quot;file_name&quot;: &quot;DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;,
+            &quot;url&quot;: &quot;FTP:RUTA/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;
+          },
+          &quot;documento_ilegible&quot;: false
+        },
+        {
+          &quot;tipo_documento&quot;: &quot;Documento de identidad - uuid&quot;,
+          &quot;fecha_clasificacion&quot;: &quot;2024-10-01T10:00:00Z&quot;,
+          &quot;fecha_indexacion&quot;: &quot;2024-10-01T10:00:00Z&quot;,
+          &quot;datos&quot;: [
+            {
+              &quot;datos_identificacion&quot;: {
+                &quot;di_primer_nombre&quot;: &quot;JUAN&quot;,
+                &quot;segundo_nombre&quot;: &quot;CARLOS&quot;,
+                &quot;primer_apellido&quot;: &quot;PEREZ&quot;,
+                &quot;segundo_apellido&quot;: &quot;LOPEZ&quot;,
+                &quot;tipo_identificacion&quot;: &quot;CC&quot;,
+                &quot;di_numero_identificacion&quot;: &quot;1234567890&quot;,
+                &quot;fecha_nacimiento&quot;: &quot;1995-08-12&quot;,
+                &quot;nacionalidad&quot;: &quot;CO&quot;,
+                &quot;genero&quot;: &quot;M&quot;,
+                &quot;campos_ilegibles&quot;: [
+                  &quot;di_primer_nombre&quot;,
+                  &quot;di_numero_identificacion&quot;
+                ]
+              }
+            }
+          ],
+          &quot;posiciones&quot;: {
+          },
+          &quot;scoring&quot;: {
+            &quot;datos_identificacion_scoring&quot;: {
+              &quot;tiplogia_scoring&quot;: 98.2
+            }
+          },
+          &quot;paginas&quot;: [
+            {
+              &quot;page_number&quot;: 1,
+              &quot;encoding&quot;: &quot;&quot;,
+              &quot;file_name&quot;: &quot;documento3_page3.png&quot;,
+              &quot;url&quot;: &quot;https://example.com/documento3_page3.png&quot;
+            }
+          ],
+          &quot;archivo_agrupado&quot;: {
+            &quot;encoding&quot;: &quot;&quot;,
+            &quot;file_name&quot;: &quot;DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;,
+            &quot;url&quot;: &quot;https://example.com/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;
+          },
+          &quot;documento_ilegible&quot;: false
+        }
+      ]
+    }
+  ]
+}
+ 
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.29">
+      <div class="step-ref passed">29</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>request invalidRequest2</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.30">
+      <div class="step-ref passed">30</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method post</span>
+      </div>
+    </div>
+    <div class="time-cell passed">320</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.30">16:00:26.094 request:
+1 &gt; POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/completados
+1 &gt; Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiNmRmNjNmYzgtMDY0MC00MTlkLWI3ODctMzQ5MDg4MmZmZWYxIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjI0NDQyNSwiaXNzIjoiRWNhdGNoLUJQTSJ9.Zg7DZoUH5bAdgoiu2qk-zj0qAxvISFDicW0hzoEwp6NIsh5ppbfI3cw4ZlMPj0DY6dc2IXbbh4g6qLHduNp9AW4MJtzSOc13hu6iwHJIOLzcRcAVpK5FjxPscXzqoZK9wV7SYbuXTCQAo-lhFOdIIuIzWUk3GnjGsIAjUeHweBs
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 1771
+1 &gt; Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;process_type_id&quot;:3,&quot;process_id&quot;:&quot;&quot;,&quot;tramites&quot;:[{&quot;numero_tramite&quot;:1,&quot;tipo_tramite&quot;:&quot;Tramites de trabajadores -- uuid&quot;,&quot;estado_tramite&quot;:&quot;APROBADO&quot;,&quot;documentos&quot;:[{&quot;tipo_documento&quot;:&quot;Formulario de afiliación y novedades de trabajadores-uuid&quot;,&quot;fecha_clasificacion&quot;:&quot;2024-10-01T10:00:00Z&quot;,&quot;fecha_indexacion&quot;:&quot;2024-10-01T10:00:00Z&quot;,&quot;datos&quot;:[{&quot;campos_ilegibles&quot;:[]}],&quot;posiciones&quot;:{},&quot;scoring&quot;:{&quot;tiplogia_scoring&quot;:95.8},&quot;paginas&quot;:[{&quot;page_number&quot;:1,&quot;encoding&quot;:&quot;&quot;,&quot;file_name&quot;:&quot;documento1_page1.png&quot;,&quot;url&quot;:&quot;\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba.png&quot;},{&quot;page_number&quot;:2,&quot;encoding&quot;:&quot;&quot;,&quot;file_name&quot;:&quot;documento1_page2.png&quot;,&quot;url&quot;:&quot;\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.png&quot;}],&quot;archivo_agrupado&quot;:{&quot;encoding&quot;:&quot;&quot;,&quot;file_name&quot;:&quot;DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;,&quot;url&quot;:&quot;FTP:RUTA\/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;},&quot;documento_ilegible&quot;:false},{&quot;tipo_documento&quot;:&quot;Documento de identidad - uuid&quot;,&quot;fecha_clasificacion&quot;:&quot;2024-10-01T10:00:00Z&quot;,&quot;fecha_indexacion&quot;:&quot;2024-10-01T10:00:00Z&quot;,&quot;datos&quot;:[{&quot;datos_identificacion&quot;:{&quot;di_primer_nombre&quot;:&quot;JUAN&quot;,&quot;segundo_nombre&quot;:&quot;CARLOS&quot;,&quot;primer_apellido&quot;:&quot;PEREZ&quot;,&quot;segundo_apellido&quot;:&quot;LOPEZ&quot;,&quot;tipo_identificacion&quot;:&quot;CC&quot;,&quot;di_numero_identificacion&quot;:&quot;1234567890&quot;,&quot;fecha_nacimiento&quot;:&quot;1995-08-12&quot;,&quot;nacionalidad&quot;:&quot;CO&quot;,&quot;genero&quot;:&quot;M&quot;,&quot;campos_ilegibles&quot;:[&quot;di_primer_nombre&quot;,&quot;di_numero_identificacion&quot;]}}],&quot;posiciones&quot;:{},&quot;scoring&quot;:{&quot;datos_identificacion_scoring&quot;:{&quot;tiplogia_scoring&quot;:98.2}},&quot;paginas&quot;:[{&quot;page_number&quot;:1,&quot;encoding&quot;:&quot;&quot;,&quot;file_name&quot;:&quot;documento3_page3.png&quot;,&quot;url&quot;:&quot;https:\/\/example.com\/documento3_page3.png&quot;}],&quot;archivo_agrupado&quot;:{&quot;encoding&quot;:&quot;&quot;,&quot;file_name&quot;:&quot;DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;,&quot;url&quot;:&quot;https:\/\/example.com\/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf&quot;},&quot;documento_ilegible&quot;:false}]}]}
+
+16:00:26.409 response time in milliseconds: 313
+1 &lt; 400
+1 &lt; Date: Fri, 31 Oct 2025 21:00:26 GMT
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Content-Length: 63
+1 &lt; Connection: keep-alive
+{&quot;detail&quot;:&quot;invalid UUID length: 0&quot;,&quot;error&quot;:&quot;payload inválido&quot;}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.31">
+      <div class="step-ref passed">31</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 400</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.32">
+      <div class="step-ref failed">32</div>
+      
+      <div class="step-cell failed">
+        <span>*</span>&nbsp;<span>match response contains { message: &#39;#string&#39; }</span>
+      </div>
+    </div>
+    <div class="time-cell failed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.32">16:00:26.418 classpath:conduitApp/feature/Processcomplet.feature:32
+* match response contains { message: &#39;#string&#39; }
+match failed: CONTAINS
+  $ | actual does not contain expected | actual does not contain key - &#39;message&#39; (MAP:MAP)
+  {&quot;detail&quot;:&quot;invalid UUID length: 0&quot;,&quot;error&quot;:&quot;payload inválido&quot;}
+  {&quot;message&quot;:&quot;#string&quot;}
+
+
+classpath:conduitApp/feature/Processcomplet.feature:32
+</div>   
+
+  
+
+</div>
+</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+

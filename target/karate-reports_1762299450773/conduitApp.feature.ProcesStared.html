@@ -1,0 +1,3688 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/>
+    <link rel="stylesheet" href="res/bootstrap.min.css" type="text/css"/>
+    <link rel="stylesheet" href="res/karate-report.css" type="text/css"/>
+    <link rel="shortcut icon" href="favicon.ico"/>
+    <script type="text/javascript" src="res/jquery.min.js"></script>
+    <script type="text/javascript" src="res/jquery.tablesorter.min.js"></script>
+    <script type="text/javascript" src="res/jquery-ui.min.js"></script>
+    <script type="text/javascript" src="res/bootstrap.min.js"></script>
+    <script type="text/javascript" src="res/karate-report.js"></script>
+    <script type="text/javascript" src="res/Resemble.js"></script>
+    <script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.async=!0,p.src=s.api_host+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
+  api_host:'https://app.posthog.com',
+  persistence:'localStorage',
+  autocapture:false,
+  capture_pageview:false,
+  api_transport:'sendBeacon',
+  loaded: function(posthog) { 
+    posthog.capture("report_feature",{distinct_id:"60c1b4cd-7c70-469d-b7e3-1172fc473588",karate_version:"1.5.0",karate_meta:null});
+  }
+});
+</script>
+
+    <title>conduitApp.feature.ProcesStared</title>
+  </head>
+  <body>
+    <div id="root-container">
+      <div id="leftnav">
+        
+        <div>
+  <div class="nav-logo">
+    <a href="https://karatelabs.io">
+      <img src="karate-labs-logo-ring.svg" alt="Karate Labs"/>
+    </a>
+    <div class="nav-count">
+      <div id="nav-pass" class="bg-success">9</div>
+      <div id="nav-fail" class="bg-danger">0</div>
+    </div>
+  </div>
+  <div id="nav-env">
+    <div></div>
+  </div>
+  <div id="nav-type">
+    <div>Scenarios</div>
+  </div>
+  <div id="nav-date">
+    <div>2025-11-04 06:37:29 p. m.</div>
+  </div>
+</div>
+
+        <div class="nav-container">
+          <div class="nav-item passed">
+            <a href="#[1:10]"><span>[1:10]</span> <span>P-04 Enviar Recepcion de tramites (esenario Valido)</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[2:27]"><span>[2:27]</span> <span>P-06 Enviar Recepcion de tramites (esenario Invalido atributo process_id vacio)</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[3:34]"><span>[3:34]</span> <span>P-05 Enviar Recepcion de tramites (esenario Invalido atributo process_id duplicado)</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[4:40]"><span>[4:40]</span> <span>P-07 Enviar Recepcion de tramites (esenario Invalido atributo remitente formato incorrecto)</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[5:47]"><span>[5:47]</span> <span>P-08 Enviar Recepcion de tramites (esenario Invalido atributo remitente vacio)</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[6:54]"><span>[6:54]</span> <span>p-09 Enviar Recepcion de tramites (esenario Invalido atributo fecha_recepcion formato incorrecto)</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[7:61]"><span>[7:61]</span> <span>P-10 Enviar Recepcion de tramites (esenario Invalido atributo fecha_recepcion vacio)</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[8:68]"><span>[8:68]</span> <span>p-11 Enviar Recepcion de tramites (esenario Invalido atributo process_type_id formato incorrecto)</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[9:75]"><span>[9:75]</span> <span>P-12 Enviar Recepcion de tramites (esenario Invalido atributo process_type_id vacio)</span></a>
+          </div>
+        </div>
+      </div>
+      <div id="content">
+        <div class="page-heading alert alert-primary">
+          <a href="karate-summary.html">Summary</a><span class="feature-label">|</span>
+          <a href="karate-tags.html">Tags</a><span class="feature-label">|</span>
+          <span class="feature-label">Feature:</span>
+          <span class="feature-path">conduitApp/feature/ProcesStared.feature</span><span class="feature-label">|</span>
+          <span class="feature-name">Test para procesos iniciado de Tramites Recepcionados en Ecatch</span>
+          <span class="feature-description"></span>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[1:10]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                <a class="badge badge-primary" href="karate-tags.html">P1</a>
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[1:10]</span>
+                <span class="scenario-name">P-04 Enviar Recepcion de tramites (esenario Valido)</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>1578</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[1:10]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[1:10]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.4">
+      <div class="step-ref bg-step">4</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url apiUrl_ia_Base</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.4">18:37:25.301 karate.env system property was: null 
+18:37:25.402 UUID generado globalmente: f5b12f8c-4978-430a-8b5a-5830b220c553 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:10]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def uuidUsado = myId</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:10]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def authToken2 = callonce read(&#39;classpath:Helpers/Authentificacion.feature&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1131</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.6">18:37:26.572 &lt;&lt; lock released, cached callonce: read(&#39;classpath:Helpers/Authentificacion.feature&#39;)
+</div>   
+
+  <div>
+        
+    <div class="step-row">
+      <div class="step-container" id="0.6.0.call">
+        <div class="step-ref bg-step">&gt;&gt;</div>
+        <div class="step-indent"></div>
+        <div class="step-cell passed">Helpers.Authentificacion</div>
+      </div>
+      <div class="time-cell passed">1116</div>
+    </div>
+    <div>
+      <div><div>
+  
+
+  
+
+  <div class="step-row" data-parent="0.6.0.call">
+    <div class="step-container" id="0.6.0.call.0.4">
+      <div class="step-ref bg-step">4</div>
+      <div class="step-indent"></div>
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>url apiUrlEcatch</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.6.0.call.0.4">18:37:25.448 &gt;&gt; lock acquired, begin callonce: read(&#39;classpath:Helpers/Authentificacion.feature&#39;)
+</div>   
+
+  
+
+</div>
+</div>
+      <div><div>
+  
+
+  
+
+  <div class="step-row" data-parent="0.6.0.call">
+    <div class="step-container" id="0.6.0.call.0.5">
+      <div class="step-ref bg-step">5</div>
+      <div class="step-indent"></div>
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>request</span>
+      </div>
+    </div>
+    <div class="time-cell passed">50</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.6.0.call.0.5">{
+    &quot;id&quot;: &quot;#(id)&quot;,
+    &quot;password&quot;: &quot;#(password)&quot;,
+    &quot;client_id&quot;: 9926,
+    &quot;host_name&quot;: &quot;hostname&quot;,
+    &quot;domain&quot;: &quot;/tramites&quot;
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+      <div><div>
+  
+
+  
+
+  <div class="step-row" data-parent="0.6.0.call">
+    <div class="step-container" id="0.6.0.call.0.15">
+      <div class="step-ref bg-step">15</div>
+      <div class="step-indent"></div>
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method POST</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1063</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.6.0.call.0.15">18:37:25.717 request:
+1 &gt; POST https://ec-qa-colsubsidio-auth.ecatchbpm.com/api/v7/auth
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 433
+1 &gt; Host: ec-qa-colsubsidio-auth.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;id&quot;:&quot;bnUpHXfAL9O0Xrj50t624Lxgfm7UHDkRAe2EeB9kC2FwoW72jRjaZHVfmqwGtPgHE270eSdJYzYCT6kCUPfcwriVcPAUTpjDkg1SP7+ihZn9HdmeXoUyB\/pJIvheNiaRJ5R4xXM0s5NgzU48w6NmqkN6NtU+wGJB3Z\/vLkvN5fY=&quot;,&quot;password&quot;:&quot;iSafIfAUsLdIq2sgVik6dSh2WNkoCebPIJMi\/1TpLPqBkSpVbeQ3aWteBrGG9VUKcIAIi7tTpCAWzis1e+YMyQMf8NJhvn756M6Yod3Y1CBwGQc38lu11ZDpwXDdI6bMux6Hq\/fPq5qvtkigpBy4n3yRLjKndULqCO8mmiar6SU=&quot;,&quot;client_id&quot;:9926,&quot;host_name&quot;:&quot;hostname&quot;,&quot;domain&quot;:&quot;\/tramites&quot;}
+
+18:37:26.566 response time in milliseconds: 843
+1 &lt; 200
+1 &lt; Date: Tue, 04 Nov 2025 23:37:26 GMT
+1 &lt; Content-Type: application/json
+1 &lt; Content-Length: 1536
+1 &lt; Connection: keep-alive
+1 &lt; Vary: Origin
+1 &lt; Access-Control-Allow-Origin: 
+1 &lt; Access-Control-Allow-Credentials: true
+{&quot;error&quot;:false,&quot;data&quot;:{&quot;access_token&quot;:&quot;eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjIuNjQiLCJzZXNzaW9uX2lkIjoiYWU0YjcxYTAtODQ3Zi00YjEyLWJiYzUtYTBjMWFhZjgwZjc5Iiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMi42NCIsImV4cCI6MTc2MjU5OTQ0NiwiaXNzIjoiRWNhdGNoLUJQTSJ9.kFuEX4-SgnQb9S6vycymKExmlzQasIc7Yuq6YZ2etrqPSHXNAuMqS5IXmFTgHtyJ3POtyVKA8Fra1U8396Oc__4HAoRR_yZBzzvPlRyXIwPaEYZnvVNy7CH1fgbgvoofx3ayEss8ysGGMH6ByHCinANPNO1lcsX3SmH8ktMMuB4&quot;,&quot;refresh_token&quot;:&quot;eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiY2xpZW50X2lkIjo5OTI2LCJyZWFsX2lwIjoiMjAuMC4yLjY0IiwiaXBfYWRkcmVzcyI6IjIwLjAuMi42NCIsImRvbWFpbiI6Ii90cmFtaXRlcyIsImV4cCI6MTc2MjM3MTQ0NiwiaXNzIjoiRWNhdGNoLUJQTSJ9.ZezMajKNpozD5xfquSnvLJfDT3jvelBqp_Ztl7COus1xpUepm1zG2Jaxe1P17uTwJ-Aje_nAbRcCAmR7QiRai-n6R2Zai1R8raBwdJJ2IbDeVKysmH08ex_76jVFUaK3G6aT3WNCICLiSDDjeL19ddZQgt-MYmdvmlfavF1S45g&quot;},&quot;code&quot;:29,&quot;type&quot;:&quot;1&quot;,&quot;msg&quot;:&quot;Procesado correctamente&quot;}
+
+</div>   
+
+  
+
+</div>
+</div>
+      <div><div>
+  
+
+  
+
+  <div class="step-row" data-parent="0.6.0.call">
+    <div class="step-container" id="0.6.0.call.0.16">
+      <div class="step-ref bg-step">16</div>
+      <div class="step-indent"></div>
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+      <div><div>
+  
+
+  
+
+  <div class="step-row" data-parent="0.6.0.call">
+    <div class="step-container" id="0.6.0.call.0.17">
+      <div class="step-ref bg-step">17</div>
+      <div class="step-indent"></div>
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def authToken = response.data.access_token</span>
+      </div>
+    </div>
+    <div class="time-cell passed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+    </div>    
+  </div>
+
+</div>
+</div>
+          <div data-parent="[1:10]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.7">
+      <div class="step-ref bg-step">7</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def accessToken = authToken2.authToken</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:10]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.8">
+      <div class="step-ref bg-step">8</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>header Authorization = &#39;Bearer &#39; + accessToken</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:10]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.9">
+      <div class="step-ref bg-step">9</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def requestBody = read(&#39;classpath:Helpers/Data/Request/processStared.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">4</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.11">
+      <div class="step-ref passed">11</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;/api/v1/cols/tramites/reception&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.12">
+      <div class="step-ref passed">12</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>set requestBody.process_id = uuidUsado</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.13">
+      <div class="step-ref passed">13</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>request requestBody</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.14">
+      <div class="step-ref passed">14</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method post</span>
+      </div>
+    </div>
+    <div class="time-cell passed">430</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.14">18:37:26.583 request:
+1 &gt; POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 &gt; Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjIuNjQiLCJzZXNzaW9uX2lkIjoiYWU0YjcxYTAtODQ3Zi00YjEyLWJiYzUtYTBjMWFhZjgwZjc5Iiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMi42NCIsImV4cCI6MTc2MjU5OTQ0NiwiaXNzIjoiRWNhdGNoLUJQTSJ9.kFuEX4-SgnQb9S6vycymKExmlzQasIc7Yuq6YZ2etrqPSHXNAuMqS5IXmFTgHtyJ3POtyVKA8Fra1U8396Oc__4HAoRR_yZBzzvPlRyXIwPaEYZnvVNy7CH1fgbgvoofx3ayEss8ysGGMH6ByHCinANPNO1lcsX3SmH8ktMMuB4
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 372
+1 &gt; Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;process_id&quot;:&quot;f5b12f8c-4978-430a-8b5a-5830b220c553&quot;,&quot;remitente&quot;:&quot;jonhjar.guerrero@e-capture.io&quot;,&quot;email_asunto&quot;:&quot;&quot;,&quot;email_cuerpo&quot;:&quot;&quot;,&quot;fecha_recepcion&quot;:&quot;2025-10-09T14:04:05Z&quot;,&quot;process_type_id&quot;:3,&quot;archivos_originales&quot;:[{&quot;tipo_documental&quot;:&quot;UUID&quot;,&quot;nombre_archivo&quot;:&quot;Image_prueba_3.png&quot;,&quot;url_archivo&quot;:&quot;\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf&quot;}]}
+
+18:37:27.009 response time in milliseconds: 426
+1 &lt; 201
+1 &lt; Date: Tue, 04 Nov 2025 23:37:27 GMT
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Content-Length: 163
+1 &lt; Connection: keep-alive
+{&quot;data&quot;:{&quot;id&quot;:169,&quot;process_id&quot;:&quot;f5b12f8c-4978-430a-8b5a-5830b220c553&quot;,&quot;created_at&quot;:&quot;2025-11-04T23:37:27.083415994Z&quot;,&quot;updated_at&quot;:&quot;2025-11-04T23:37:27.083415994Z&quot;}}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.15">
+      <div class="step-ref passed">15</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>status 201</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.16">
+      <div class="step-ref passed">16</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>match response contains</span>
+      </div>
+    </div>
+    <div class="time-cell passed">7</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.16">{
+data: {
+id: &#39;#number&#39;,
+process_id: &#39;#string&#39;,
+created_at: &#39;#string&#39;,
+updated_at: &#39;#string&#39;
+}
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[2:27]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                <a class="badge badge-primary" href="karate-tags.html">P1</a>
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[2:27]</span>
+                <span class="scenario-name">P-06 Enviar Recepcion de tramites (esenario Invalido atributo process_id vacio)</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>301</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[2:27]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[2:27]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.4">
+      <div class="step-ref bg-step">4</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url apiUrl_ia_Base</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.4">18:37:27.035 karate.env system property was: null 
+18:37:27.037 UUID generado globalmente: 6ab67f20-d566-4b8d-baa7-e70a6e1826d3 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[2:27]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def uuidUsado = myId</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[2:27]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def authToken2 = callonce read(&#39;classpath:Helpers/Authentificacion.feature&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[2:27]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.7">
+      <div class="step-ref bg-step">7</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def accessToken = authToken2.authToken</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[2:27]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.8">
+      <div class="step-ref bg-step">8</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>header Authorization = &#39;Bearer &#39; + accessToken</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[2:27]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.9">
+      <div class="step-ref bg-step">9</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def requestBody = read(&#39;classpath:Helpers/Data/Request/processStared.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.28">
+      <div class="step-ref passed">28</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;/api/v1/cols/tramites/reception&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.29">
+      <div class="step-ref passed">29</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>eval karate.set(&#39;requestBody&#39;, &#39;$.process_id&#39;, &#39;&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.30">
+      <div class="step-ref passed">30</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>request requestBody</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.31">
+      <div class="step-ref passed">31</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method post</span>
+      </div>
+    </div>
+    <div class="time-cell passed">291</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.31">18:37:27.050 request:
+1 &gt; POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 &gt; Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjIuNjQiLCJzZXNzaW9uX2lkIjoiYWU0YjcxYTAtODQ3Zi00YjEyLWJiYzUtYTBjMWFhZjgwZjc5Iiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMi42NCIsImV4cCI6MTc2MjU5OTQ0NiwiaXNzIjoiRWNhdGNoLUJQTSJ9.kFuEX4-SgnQb9S6vycymKExmlzQasIc7Yuq6YZ2etrqPSHXNAuMqS5IXmFTgHtyJ3POtyVKA8Fra1U8396Oc__4HAoRR_yZBzzvPlRyXIwPaEYZnvVNy7CH1fgbgvoofx3ayEss8ysGGMH6ByHCinANPNO1lcsX3SmH8ktMMuB4
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 336
+1 &gt; Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;process_id&quot;:&quot;&quot;,&quot;remitente&quot;:&quot;jonhjar.guerrero@e-capture.io&quot;,&quot;email_asunto&quot;:&quot;&quot;,&quot;email_cuerpo&quot;:&quot;&quot;,&quot;fecha_recepcion&quot;:&quot;2025-10-09T14:04:05Z&quot;,&quot;process_type_id&quot;:3,&quot;archivos_originales&quot;:[{&quot;tipo_documental&quot;:&quot;UUID&quot;,&quot;nombre_archivo&quot;:&quot;Image_prueba_3.png&quot;,&quot;url_archivo&quot;:&quot;\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf&quot;}]}
+
+18:37:27.339 response time in milliseconds: 288
+1 &lt; 400
+1 &lt; Date: Tue, 04 Nov 2025 23:37:27 GMT
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Content-Length: 63
+1 &lt; Connection: keep-alive
+{&quot;detail&quot;:&quot;invalid UUID length: 0&quot;,&quot;error&quot;:&quot;payload inválido&quot;}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.32">
+      <div class="step-ref passed">32</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>status 400</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.33">
+      <div class="step-ref passed">33</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>match response contains { detail: &#39;#string&#39;, error: &#39;#string&#39; }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[3:34]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                <a class="badge badge-primary" href="karate-tags.html">P1</a>
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[3:34]</span>
+                <span class="scenario-name">P-05 Enviar Recepcion de tramites (esenario Invalido atributo process_id duplicado)</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>311</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[3:34]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[3:34]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.4">
+      <div class="step-ref bg-step">4</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url apiUrl_ia_Base</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.4">18:37:27.353 karate.env system property was: null 
+18:37:27.354 UUID generado globalmente: b67a289d-bd47-4774-86d7-b91b021519d3 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[3:34]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def uuidUsado = myId</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[3:34]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def authToken2 = callonce read(&#39;classpath:Helpers/Authentificacion.feature&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[3:34]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.7">
+      <div class="step-ref bg-step">7</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def accessToken = authToken2.authToken</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[3:34]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.8">
+      <div class="step-ref bg-step">8</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>header Authorization = &#39;Bearer &#39; + accessToken</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[3:34]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.9">
+      <div class="step-ref bg-step">9</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def requestBody = read(&#39;classpath:Helpers/Data/Request/processStared.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.35">
+      <div class="step-ref passed">35</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;/api/v1/cols/tramites/reception&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.36">
+      <div class="step-ref passed">36</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>request requestBody</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.37">
+      <div class="step-ref passed">37</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method post</span>
+      </div>
+    </div>
+    <div class="time-cell passed">307</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.37">18:37:27.363 request:
+1 &gt; POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 &gt; Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjIuNjQiLCJzZXNzaW9uX2lkIjoiYWU0YjcxYTAtODQ3Zi00YjEyLWJiYzUtYTBjMWFhZjgwZjc5Iiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMi42NCIsImV4cCI6MTc2MjU5OTQ0NiwiaXNzIjoiRWNhdGNoLUJQTSJ9.kFuEX4-SgnQb9S6vycymKExmlzQasIc7Yuq6YZ2etrqPSHXNAuMqS5IXmFTgHtyJ3POtyVKA8Fra1U8396Oc__4HAoRR_yZBzzvPlRyXIwPaEYZnvVNy7CH1fgbgvoofx3ayEss8ysGGMH6ByHCinANPNO1lcsX3SmH8ktMMuB4
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 372
+1 &gt; Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;process_id&quot;:&quot;d922b551-0c0a-443f-8853-3cd9e980eec7&quot;,&quot;remitente&quot;:&quot;jonhjar.guerrero@e-capture.io&quot;,&quot;email_asunto&quot;:&quot;&quot;,&quot;email_cuerpo&quot;:&quot;&quot;,&quot;fecha_recepcion&quot;:&quot;2025-10-09T14:04:05Z&quot;,&quot;process_type_id&quot;:3,&quot;archivos_originales&quot;:[{&quot;tipo_documental&quot;:&quot;UUID&quot;,&quot;nombre_archivo&quot;:&quot;Image_prueba_3.png&quot;,&quot;url_archivo&quot;:&quot;\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf&quot;}]}
+
+18:37:27.665 response time in milliseconds: 300
+1 &lt; 409
+1 &lt; Date: Tue, 04 Nov 2025 23:37:27 GMT
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Content-Length: 171
+1 &lt; Connection: keep-alive
+{&quot;detail&quot;:&quot;process_id duplicado: ERROR: duplicate key value violates unique constraint \&quot;process_started_process_id_key\&quot; (SQLSTATE 23505)&quot;,&quot;error&quot;:&quot;process_id ya existe&quot;}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.38">
+      <div class="step-ref passed">38</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>status 409</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.39">
+      <div class="step-ref passed">39</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>match response contains { detail: &#39;#string&#39;, error: &#39;#string&#39; }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[4:40]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                <a class="badge badge-primary" href="karate-tags.html">P1</a>
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[4:40]</span>
+                <span class="scenario-name">P-07 Enviar Recepcion de tramites (esenario Invalido atributo remitente formato incorrecto)</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>307</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[4:40]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[4:40]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.4">
+      <div class="step-ref bg-step">4</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url apiUrl_ia_Base</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.4">18:37:27.672 karate.env system property was: null 
+18:37:27.673 UUID generado globalmente: 9b3852e2-9489-486b-9de3-76ccfc967d92 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[4:40]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def uuidUsado = myId</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[4:40]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def authToken2 = callonce read(&#39;classpath:Helpers/Authentificacion.feature&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[4:40]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.7">
+      <div class="step-ref bg-step">7</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def accessToken = authToken2.authToken</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[4:40]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.8">
+      <div class="step-ref bg-step">8</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>header Authorization = &#39;Bearer &#39; + accessToken</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[4:40]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.9">
+      <div class="step-ref bg-step">9</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def requestBody = read(&#39;classpath:Helpers/Data/Request/processStared.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.41">
+      <div class="step-ref passed">41</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;/api/v1/cols/tramites/reception&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.42">
+      <div class="step-ref passed">42</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>eval karate.set(&#39;requestBody&#39;, &#39;$.remitente&#39;, &#39;jonhjar.guerreroe-capture.io&quot;&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.43">
+      <div class="step-ref passed">43</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>request requestBody</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.44">
+      <div class="step-ref passed">44</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method post</span>
+      </div>
+    </div>
+    <div class="time-cell passed">300</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.44">18:37:27.684 request:
+1 &gt; POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 &gt; Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjIuNjQiLCJzZXNzaW9uX2lkIjoiYWU0YjcxYTAtODQ3Zi00YjEyLWJiYzUtYTBjMWFhZjgwZjc5Iiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMi42NCIsImV4cCI6MTc2MjU5OTQ0NiwiaXNzIjoiRWNhdGNoLUJQTSJ9.kFuEX4-SgnQb9S6vycymKExmlzQasIc7Yuq6YZ2etrqPSHXNAuMqS5IXmFTgHtyJ3POtyVKA8Fra1U8396Oc__4HAoRR_yZBzzvPlRyXIwPaEYZnvVNy7CH1fgbgvoofx3ayEss8ysGGMH6ByHCinANPNO1lcsX3SmH8ktMMuB4
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 373
+1 &gt; Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;process_id&quot;:&quot;d922b551-0c0a-443f-8853-3cd9e980eec7&quot;,&quot;remitente&quot;:&quot;jonhjar.guerreroe-capture.io\&quot;&quot;,&quot;email_asunto&quot;:&quot;&quot;,&quot;email_cuerpo&quot;:&quot;&quot;,&quot;fecha_recepcion&quot;:&quot;2025-10-09T14:04:05Z&quot;,&quot;process_type_id&quot;:3,&quot;archivos_originales&quot;:[{&quot;tipo_documental&quot;:&quot;UUID&quot;,&quot;nombre_archivo&quot;:&quot;Image_prueba_3.png&quot;,&quot;url_archivo&quot;:&quot;\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf&quot;}]}
+
+18:37:27.981 response time in milliseconds: 296
+1 &lt; 400
+1 &lt; Date: Tue, 04 Nov 2025 23:37:28 GMT
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Content-Length: 148
+1 &lt; Connection: keep-alive
+{&quot;detail&quot;:&quot;Key: &#39;CreateProcessStartRequest.Remitente&#39; Error:Field validation for &#39;Remitente&#39; failed on the &#39;email&#39; tag&quot;,&quot;error&quot;:&quot;payload inválido&quot;}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.45">
+      <div class="step-ref passed">45</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>status 400</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.46">
+      <div class="step-ref passed">46</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>match response contains { detail: &#39;#string&#39;, error: &#39;#string&#39; }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[5:47]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                <a class="badge badge-primary" href="karate-tags.html">P1</a>
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[5:47]</span>
+                <span class="scenario-name">P-08 Enviar Recepcion de tramites (esenario Invalido atributo remitente vacio)</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>316</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[5:47]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[5:47]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.4">
+      <div class="step-ref bg-step">4</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url apiUrl_ia_Base</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.4">18:37:27.988 karate.env system property was: null 
+18:37:27.989 UUID generado globalmente: e2ea042c-bc7a-4ddc-8552-db6c24f0e4e3 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[5:47]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def uuidUsado = myId</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[5:47]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def authToken2 = callonce read(&#39;classpath:Helpers/Authentificacion.feature&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[5:47]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.7">
+      <div class="step-ref bg-step">7</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def accessToken = authToken2.authToken</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[5:47]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.8">
+      <div class="step-ref bg-step">8</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>header Authorization = &#39;Bearer &#39; + accessToken</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[5:47]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.9">
+      <div class="step-ref bg-step">9</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def requestBody = read(&#39;classpath:Helpers/Data/Request/processStared.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.48">
+      <div class="step-ref passed">48</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;/api/v1/cols/tramites/reception&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.49">
+      <div class="step-ref passed">49</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>eval karate.set(&#39;requestBody&#39;, &#39;$.remitente&#39;, &#39;&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.50">
+      <div class="step-ref passed">50</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>request requestBody</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.51">
+      <div class="step-ref passed">51</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method post</span>
+      </div>
+    </div>
+    <div class="time-cell passed">309</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.51">18:37:28.000 request:
+1 &gt; POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 &gt; Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjIuNjQiLCJzZXNzaW9uX2lkIjoiYWU0YjcxYTAtODQ3Zi00YjEyLWJiYzUtYTBjMWFhZjgwZjc5Iiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMi42NCIsImV4cCI6MTc2MjU5OTQ0NiwiaXNzIjoiRWNhdGNoLUJQTSJ9.kFuEX4-SgnQb9S6vycymKExmlzQasIc7Yuq6YZ2etrqPSHXNAuMqS5IXmFTgHtyJ3POtyVKA8Fra1U8396Oc__4HAoRR_yZBzzvPlRyXIwPaEYZnvVNy7CH1fgbgvoofx3ayEss8ysGGMH6ByHCinANPNO1lcsX3SmH8ktMMuB4
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 343
+1 &gt; Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;process_id&quot;:&quot;d922b551-0c0a-443f-8853-3cd9e980eec7&quot;,&quot;remitente&quot;:&quot;&quot;,&quot;email_asunto&quot;:&quot;&quot;,&quot;email_cuerpo&quot;:&quot;&quot;,&quot;fecha_recepcion&quot;:&quot;2025-10-09T14:04:05Z&quot;,&quot;process_type_id&quot;:3,&quot;archivos_originales&quot;:[{&quot;tipo_documental&quot;:&quot;UUID&quot;,&quot;nombre_archivo&quot;:&quot;Image_prueba_3.png&quot;,&quot;url_archivo&quot;:&quot;\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf&quot;}]}
+
+18:37:28.306 response time in milliseconds: 306
+1 &lt; 400
+1 &lt; Date: Tue, 04 Nov 2025 23:37:28 GMT
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Content-Length: 148
+1 &lt; Connection: keep-alive
+{&quot;detail&quot;:&quot;Key: &#39;CreateProcessStartRequest.Remitente&#39; Error:Field validation for &#39;Remitente&#39; failed on the &#39;email&#39; tag&quot;,&quot;error&quot;:&quot;payload inválido&quot;}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.52">
+      <div class="step-ref passed">52</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>status 400</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.53">
+      <div class="step-ref passed">53</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>match response contains { detail: &#39;#string&#39;, error: &#39;#string&#39; }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[6:54]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                <a class="badge badge-primary" href="karate-tags.html">P1</a>
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[6:54]</span>
+                <span class="scenario-name">p-09 Enviar Recepcion de tramites (esenario Invalido atributo fecha_recepcion formato incorrecto)</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>306</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[6:54]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[6:54]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.4">
+      <div class="step-ref bg-step">4</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url apiUrl_ia_Base</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.4">18:37:28.314 karate.env system property was: null 
+18:37:28.315 UUID generado globalmente: 36d73f9f-4dfb-4b70-9686-83e1fd9cff67 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[6:54]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def uuidUsado = myId</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[6:54]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def authToken2 = callonce read(&#39;classpath:Helpers/Authentificacion.feature&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[6:54]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.7">
+      <div class="step-ref bg-step">7</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def accessToken = authToken2.authToken</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[6:54]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.8">
+      <div class="step-ref bg-step">8</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>header Authorization = &#39;Bearer &#39; + accessToken</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[6:54]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.9">
+      <div class="step-ref bg-step">9</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def requestBody = read(&#39;classpath:Helpers/Data/Request/processStared.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.55">
+      <div class="step-ref passed">55</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;/api/v1/cols/tramites/reception&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.56">
+      <div class="step-ref passed">56</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>eval karate.set(&#39;requestBody&#39;, &#39;$.fecha_recepcion&#39;, &#39;209202...-21&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.57">
+      <div class="step-ref passed">57</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>request requestBody</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.58">
+      <div class="step-ref passed">58</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method post</span>
+      </div>
+    </div>
+    <div class="time-cell passed">302</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.58">18:37:28.321 request:
+1 &gt; POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 &gt; Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjIuNjQiLCJzZXNzaW9uX2lkIjoiYWU0YjcxYTAtODQ3Zi00YjEyLWJiYzUtYTBjMWFhZjgwZjc5Iiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMi42NCIsImV4cCI6MTc2MjU5OTQ0NiwiaXNzIjoiRWNhdGNoLUJQTSJ9.kFuEX4-SgnQb9S6vycymKExmlzQasIc7Yuq6YZ2etrqPSHXNAuMqS5IXmFTgHtyJ3POtyVKA8Fra1U8396Oc__4HAoRR_yZBzzvPlRyXIwPaEYZnvVNy7CH1fgbgvoofx3ayEss8ysGGMH6ByHCinANPNO1lcsX3SmH8ktMMuB4
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 364
+1 &gt; Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;process_id&quot;:&quot;d922b551-0c0a-443f-8853-3cd9e980eec7&quot;,&quot;remitente&quot;:&quot;jonhjar.guerrero@e-capture.io&quot;,&quot;email_asunto&quot;:&quot;&quot;,&quot;email_cuerpo&quot;:&quot;&quot;,&quot;fecha_recepcion&quot;:&quot;209202...-21&quot;,&quot;process_type_id&quot;:3,&quot;archivos_originales&quot;:[{&quot;tipo_documental&quot;:&quot;UUID&quot;,&quot;nombre_archivo&quot;:&quot;Image_prueba_3.png&quot;,&quot;url_archivo&quot;:&quot;\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf&quot;}]}
+
+18:37:28.621 response time in milliseconds: 300
+1 &lt; 400
+1 &lt; Date: Tue, 04 Nov 2025 23:37:28 GMT
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Content-Length: 139
+1 &lt; Connection: keep-alive
+{&quot;detail&quot;:&quot;parsing time \&quot;209202...-21\&quot; as \&quot;2006-01-02T15:04:05Z07:00\&quot;: cannot parse \&quot;02...-21\&quot; as \&quot;-\&quot;&quot;,&quot;error&quot;:&quot;payload inválido&quot;}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.59">
+      <div class="step-ref passed">59</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 400</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.60">
+      <div class="step-ref passed">60</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>match response contains { detail: &#39;#string&#39;, error: &#39;#string&#39; }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[7:61]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                <a class="badge badge-primary" href="karate-tags.html">P1</a>
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[7:61]</span>
+                <span class="scenario-name">P-10 Enviar Recepcion de tramites (esenario Invalido atributo fecha_recepcion vacio)</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>297</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[7:61]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[7:61]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.4">
+      <div class="step-ref bg-step">4</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url apiUrl_ia_Base</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.4">18:37:28.630 karate.env system property was: null 
+18:37:28.631 UUID generado globalmente: 43b5f088-af28-48f8-8aa6-9eeffff255b3 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[7:61]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def uuidUsado = myId</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[7:61]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def authToken2 = callonce read(&#39;classpath:Helpers/Authentificacion.feature&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[7:61]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.7">
+      <div class="step-ref bg-step">7</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def accessToken = authToken2.authToken</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[7:61]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.8">
+      <div class="step-ref bg-step">8</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>header Authorization = &#39;Bearer &#39; + accessToken</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[7:61]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.9">
+      <div class="step-ref bg-step">9</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def requestBody = read(&#39;classpath:Helpers/Data/Request/processStared.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.62">
+      <div class="step-ref passed">62</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;/api/v1/cols/tramites/reception&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.63">
+      <div class="step-ref passed">63</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>eval karate.set(&#39;requestBody&#39;, &#39;$.fecha_recepcion&#39;, &#39;&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.64">
+      <div class="step-ref passed">64</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>request requestBody</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.65">
+      <div class="step-ref passed">65</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method post</span>
+      </div>
+    </div>
+    <div class="time-cell passed">293</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.65">18:37:28.638 request:
+1 &gt; POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 &gt; Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjIuNjQiLCJzZXNzaW9uX2lkIjoiYWU0YjcxYTAtODQ3Zi00YjEyLWJiYzUtYTBjMWFhZjgwZjc5Iiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMi42NCIsImV4cCI6MTc2MjU5OTQ0NiwiaXNzIjoiRWNhdGNoLUJQTSJ9.kFuEX4-SgnQb9S6vycymKExmlzQasIc7Yuq6YZ2etrqPSHXNAuMqS5IXmFTgHtyJ3POtyVKA8Fra1U8396Oc__4HAoRR_yZBzzvPlRyXIwPaEYZnvVNy7CH1fgbgvoofx3ayEss8ysGGMH6ByHCinANPNO1lcsX3SmH8ktMMuB4
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 352
+1 &gt; Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;process_id&quot;:&quot;d922b551-0c0a-443f-8853-3cd9e980eec7&quot;,&quot;remitente&quot;:&quot;jonhjar.guerrero@e-capture.io&quot;,&quot;email_asunto&quot;:&quot;&quot;,&quot;email_cuerpo&quot;:&quot;&quot;,&quot;fecha_recepcion&quot;:&quot;&quot;,&quot;process_type_id&quot;:3,&quot;archivos_originales&quot;:[{&quot;tipo_documental&quot;:&quot;UUID&quot;,&quot;nombre_archivo&quot;:&quot;Image_prueba_3.png&quot;,&quot;url_archivo&quot;:&quot;\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf&quot;}]}
+
+18:37:28.929 response time in milliseconds: 290
+1 &lt; 400
+1 &lt; Date: Tue, 04 Nov 2025 23:37:29 GMT
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Content-Length: 122
+1 &lt; Connection: keep-alive
+{&quot;detail&quot;:&quot;parsing time \&quot;\&quot; as \&quot;2006-01-02T15:04:05Z07:00\&quot;: cannot parse \&quot;\&quot; as \&quot;2006\&quot;&quot;,&quot;error&quot;:&quot;payload inválido&quot;}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.66">
+      <div class="step-ref passed">66</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 400</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.67">
+      <div class="step-ref passed">67</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>match response contains { detail: &#39;#string&#39;, error: &#39;#string&#39; }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[8:68]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                <a class="badge badge-primary" href="karate-tags.html">P1</a>
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[8:68]</span>
+                <span class="scenario-name">p-11 Enviar Recepcion de tramites (esenario Invalido atributo process_type_id formato incorrecto)</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>297</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[8:68]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[8:68]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.4">
+      <div class="step-ref bg-step">4</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url apiUrl_ia_Base</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.4">18:37:28.935 karate.env system property was: null 
+18:37:28.936 UUID generado globalmente: 202be9df-329e-4ce1-a06d-eb6908596bb4 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[8:68]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def uuidUsado = myId</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[8:68]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def authToken2 = callonce read(&#39;classpath:Helpers/Authentificacion.feature&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[8:68]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.7">
+      <div class="step-ref bg-step">7</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def accessToken = authToken2.authToken</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[8:68]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.8">
+      <div class="step-ref bg-step">8</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>header Authorization = &#39;Bearer &#39; + accessToken</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[8:68]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.9">
+      <div class="step-ref bg-step">9</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def requestBody = read(&#39;classpath:Helpers/Data/Request/processStared.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.69">
+      <div class="step-ref passed">69</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;/api/v1/cols/tramites/reception&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.70">
+      <div class="step-ref passed">70</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>eval karate.set(&#39;requestBody&#39;, &#39;$.process_type_id&#39;, &#39;ABC&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.71">
+      <div class="step-ref passed">71</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>request requestBody</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.72">
+      <div class="step-ref passed">72</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method post</span>
+      </div>
+    </div>
+    <div class="time-cell passed">293</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.72">18:37:28.941 request:
+1 &gt; POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 &gt; Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjIuNjQiLCJzZXNzaW9uX2lkIjoiYWU0YjcxYTAtODQ3Zi00YjEyLWJiYzUtYTBjMWFhZjgwZjc5Iiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMi42NCIsImV4cCI6MTc2MjU5OTQ0NiwiaXNzIjoiRWNhdGNoLUJQTSJ9.kFuEX4-SgnQb9S6vycymKExmlzQasIc7Yuq6YZ2etrqPSHXNAuMqS5IXmFTgHtyJ3POtyVKA8Fra1U8396Oc__4HAoRR_yZBzzvPlRyXIwPaEYZnvVNy7CH1fgbgvoofx3ayEss8ysGGMH6ByHCinANPNO1lcsX3SmH8ktMMuB4
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 376
+1 &gt; Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;process_id&quot;:&quot;d922b551-0c0a-443f-8853-3cd9e980eec7&quot;,&quot;remitente&quot;:&quot;jonhjar.guerrero@e-capture.io&quot;,&quot;email_asunto&quot;:&quot;&quot;,&quot;email_cuerpo&quot;:&quot;&quot;,&quot;fecha_recepcion&quot;:&quot;2025-10-09T14:04:05Z&quot;,&quot;process_type_id&quot;:&quot;ABC&quot;,&quot;archivos_originales&quot;:[{&quot;tipo_documental&quot;:&quot;UUID&quot;,&quot;nombre_archivo&quot;:&quot;Image_prueba_3.png&quot;,&quot;url_archivo&quot;:&quot;\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf&quot;}]}
+
+18:37:29.233 response time in milliseconds: 291
+1 &lt; 400
+1 &lt; Date: Tue, 04 Nov 2025 23:37:29 GMT
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Content-Length: 147
+1 &lt; Connection: keep-alive
+{&quot;detail&quot;:&quot;json: cannot unmarshal string into Go struct field CreateProcessStartRequest.process_type_id of type int16&quot;,&quot;error&quot;:&quot;payload inválido&quot;}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.73">
+      <div class="step-ref passed">73</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 400</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.74">
+      <div class="step-ref passed">74</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>match response contains { detail: &#39;#string&#39;, error: &#39;#string&#39; }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[9:75]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                <a class="badge badge-primary" href="karate-tags.html">P1</a>
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[9:75]</span>
+                <span class="scenario-name">P-12 Enviar Recepcion de tramites (esenario Invalido atributo process_type_id vacio)</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>305</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[9:75]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[9:75]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.4">
+      <div class="step-ref bg-step">4</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url apiUrl_ia_Base</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.4">18:37:29.238 karate.env system property was: null 
+18:37:29.239 UUID generado globalmente: 9bc017a3-5c04-4e4c-9e55-c32de2a1d7df 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[9:75]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def uuidUsado = myId</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[9:75]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def authToken2 = callonce read(&#39;classpath:Helpers/Authentificacion.feature&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[9:75]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.7">
+      <div class="step-ref bg-step">7</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def accessToken = authToken2.authToken</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[9:75]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.8">
+      <div class="step-ref bg-step">8</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>header Authorization = &#39;Bearer &#39; + accessToken</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[9:75]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.9">
+      <div class="step-ref bg-step">9</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def requestBody = read(&#39;classpath:Helpers/Data/Request/processStared.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.76">
+      <div class="step-ref passed">76</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;/api/v1/cols/tramites/reception&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.77">
+      <div class="step-ref passed">77</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>eval karate.set(&#39;requestBody&#39;, &#39;$.process_type_id&#39;, )</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.78">
+      <div class="step-ref passed">78</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>request requestBody</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.79">
+      <div class="step-ref passed">79</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method post</span>
+      </div>
+    </div>
+    <div class="time-cell passed">296</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.79">18:37:29.250 request:
+1 &gt; POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 &gt; Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjIuNjQiLCJzZXNzaW9uX2lkIjoiYWU0YjcxYTAtODQ3Zi00YjEyLWJiYzUtYTBjMWFhZjgwZjc5Iiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMi42NCIsImV4cCI6MTc2MjU5OTQ0NiwiaXNzIjoiRWNhdGNoLUJQTSJ9.kFuEX4-SgnQb9S6vycymKExmlzQasIc7Yuq6YZ2etrqPSHXNAuMqS5IXmFTgHtyJ3POtyVKA8Fra1U8396Oc__4HAoRR_yZBzzvPlRyXIwPaEYZnvVNy7CH1fgbgvoofx3ayEss8ysGGMH6ByHCinANPNO1lcsX3SmH8ktMMuB4
+1 &gt; Content-Type: text/plain; charset=UTF-8
+1 &gt; Content-Length: 17
+1 &gt; Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+$.process_type_id
+
+18:37:29.544 response time in milliseconds: 293
+1 &lt; 400
+1 &lt; Date: Tue, 04 Nov 2025 23:37:29 GMT
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Content-Length: 93
+1 &lt; Connection: keep-alive
+{&quot;detail&quot;:&quot;invalid character &#39;$&#39; looking for beginning of value&quot;,&quot;error&quot;:&quot;payload inválido&quot;}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.80">
+      <div class="step-ref passed">80</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 400</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.81">
+      <div class="step-ref passed">81</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>match response contains { detail: &#39;#string&#39;, error: &#39;#string&#39; }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+

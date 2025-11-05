@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/>
+    <link rel="stylesheet" href="res/bootstrap.min.css" type="text/css"/>
+    <link rel="stylesheet" href="res/karate-report.css" type="text/css"/>
+    <link rel="shortcut icon" href="favicon.ico"/>
+    <script type="text/javascript" src="res/jquery.min.js"></script>
+    <script type="text/javascript" src="res/jquery.tablesorter.min.js"></script>
+    <script type="text/javascript" src="res/jquery-ui.min.js"></script>
+    <script type="text/javascript" src="res/bootstrap.min.js"></script>
+    <script type="text/javascript" src="res/karate-report.js"></script>
+    <script type="text/javascript" src="res/Resemble.js"></script>
+    <script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.async=!0,p.src=s.api_host+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
+  api_host:'https://app.posthog.com',
+  persistence:'localStorage',
+  autocapture:false,
+  capture_pageview:false,
+  api_transport:'sendBeacon',
+  loaded: function(posthog) { 
+    posthog.capture("report_feature",{distinct_id:"60c1b4cd-7c70-469d-b7e3-1172fc473588",karate_version:"1.5.0",karate_meta:null});
+  }
+});
+</script>
+
+    <title>conduitApp.feature.ProcesStared</title>
+  </head>
+  <body>
+    <div id="root-container">
+      <div id="leftnav">
+        
+        <div>
+  <div class="nav-logo">
+    <a href="https://karatelabs.io">
+      <img src="karate-labs-logo-ring.svg" alt="Karate Labs"/>
+    </a>
+    <div class="nav-count">
+      <div id="nav-pass" class="bg-success">1</div>
+      <div id="nav-fail" class="bg-danger">0</div>
+    </div>
+  </div>
+  <div id="nav-env">
+    <div></div>
+  </div>
+  <div id="nav-type">
+    <div>Scenarios</div>
+  </div>
+  <div id="nav-date">
+    <div>2025-11-01 10:15:43 a. m.</div>
+  </div>
+</div>
+
+        <div class="nav-container">
+          <div class="nav-item passed">
+            <a href="#[1:34]"><span>[1:34]</span> <span>Enviar request con process_id dinámico</span></a>
+          </div>
+        </div>
+      </div>
+      <div id="content">
+        <div class="page-heading alert alert-primary">
+          <a href="karate-summary.html">Summary</a><span class="feature-label">|</span>
+          <a href="karate-tags.html">Tags</a><span class="feature-label">|</span>
+          <span class="feature-label">Feature:</span>
+          <span class="feature-path">conduitApp/feature/ProcesStared.feature</span><span class="feature-label">|</span>
+          <span class="feature-name">Test para procesos iniciado de recepción de documento</span>
+          <span class="feature-description"></span>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[1:34]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                <a class="badge badge-primary" href="karate-tags.html">P1</a>
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[1:34]</span>
+                <span class="scenario-name">Enviar request con process_id dinámico</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>958</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[1:34]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[1:34]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def uuid = function(){ return java.util.UUID.randomUUID() + &#39;&#39; }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.5">10:15:42.265 karate.env system property was: null 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:34]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def myId = uuid()</span>
+      </div>
+    </div>
+    <div class="time-cell passed">47</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:34]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.7">
+      <div class="step-ref bg-step">7</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>print &#39;Generated UUID:&#39;, myId</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.7">10:15:42.320 [print] Generated UUID: 9990708e-81e8-49e7-a37b-7a3b8a6ba029 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:34]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.8">
+      <div class="step-ref bg-step">8</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def authToken2 = callonce read(&#39;classpath:Helpers/Authentificacion.feature&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">576</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.8">10:15:42.895 &lt;&lt; lock released, cached callonce: read(&#39;classpath:Helpers/Authentificacion.feature&#39;)
+</div>   
+
+  <div>
+        
+    <div class="step-row">
+      <div class="step-container" id="0.8.0.call">
+        <div class="step-ref bg-step">&gt;&gt;</div>
+        <div class="step-indent"></div>
+        <div class="step-cell passed">Helpers.Authentificacion</div>
+      </div>
+      <div class="time-cell passed">557</div>
+    </div>
+    <div>
+      <div><div>
+  
+
+  
+
+  <div class="step-row" data-parent="0.8.0.call">
+    <div class="step-container" id="0.8.0.call.0.4">
+      <div class="step-ref bg-step">4</div>
+      <div class="step-indent"></div>
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>url apiUrlEcatch</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.8.0.call.0.4">10:15:42.325 &gt;&gt; lock acquired, begin callonce: read(&#39;classpath:Helpers/Authentificacion.feature&#39;)
+</div>   
+
+  
+
+</div>
+</div>
+      <div><div>
+  
+
+  
+
+  <div class="step-row" data-parent="0.8.0.call">
+    <div class="step-container" id="0.8.0.call.0.5">
+      <div class="step-ref bg-step">5</div>
+      <div class="step-indent"></div>
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>request</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.8.0.call.0.5">{
+    &quot;id&quot;: &quot;#(id)&quot;,
+    &quot;password&quot;: &quot;#(password)&quot;,
+    &quot;client_id&quot;: 9926,
+    &quot;host_name&quot;: &quot;hostname&quot;,
+    &quot;domain&quot;: &quot;/tramites&quot;
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+      <div><div>
+  
+
+  
+
+  <div class="step-row" data-parent="0.8.0.call">
+    <div class="step-container" id="0.8.0.call.0.15">
+      <div class="step-ref bg-step">15</div>
+      <div class="step-indent"></div>
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method POST</span>
+      </div>
+    </div>
+    <div class="time-cell passed">552</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.8.0.call.0.15">10:15:42.342 request:
+1 &gt; POST https://ec-qa-colsubsidio-auth.ecatchbpm.com/api/v7/auth
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 433
+1 &gt; Host: ec-qa-colsubsidio-auth.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;id&quot;:&quot;bnUpHXfAL9O0Xrj50t624Lxgfm7UHDkRAe2EeB9kC2FwoW72jRjaZHVfmqwGtPgHE270eSdJYzYCT6kCUPfcwriVcPAUTpjDkg1SP7+ihZn9HdmeXoUyB\/pJIvheNiaRJ5R4xXM0s5NgzU48w6NmqkN6NtU+wGJB3Z\/vLkvN5fY=&quot;,&quot;password&quot;:&quot;iSafIfAUsLdIq2sgVik6dSh2WNkoCebPIJMi\/1TpLPqBkSpVbeQ3aWteBrGG9VUKcIAIi7tTpCAWzis1e+YMyQMf8NJhvn756M6Yod3Y1CBwGQc38lu11ZDpwXDdI6bMux6Hq\/fPq5qvtkigpBy4n3yRLjKndULqCO8mmiar6SU=&quot;,&quot;client_id&quot;:9926,&quot;host_name&quot;:&quot;hostname&quot;,&quot;domain&quot;:&quot;\/tramites&quot;}
+
+10:15:42.889 response time in milliseconds: 546
+1 &lt; 200
+1 &lt; Date: Sat, 01 Nov 2025 15:15:42 GMT
+1 &lt; Content-Type: application/json
+1 &lt; Content-Length: 1536
+1 &lt; Connection: keep-alive
+1 &lt; Vary: Origin
+1 &lt; Access-Control-Allow-Origin: 
+1 &lt; Access-Control-Allow-Credentials: true
+{&quot;error&quot;:false,&quot;data&quot;:{&quot;access_token&quot;:&quot;eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjIuNjQiLCJzZXNzaW9uX2lkIjoiYzZlNjcxZWYtMDdiNS00MzAyLWIwMTUtNGM3YWRjNTMxYmU4Iiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMi42NCIsImV4cCI6MTc2MjMxMDE0MiwiaXNzIjoiRWNhdGNoLUJQTSJ9.mcr0hMHPUhRwR1MNZY6tf9reejVkITdW1YWrfIZuHbwMZpAf1QVITXCCZ6-LD6s2x2DTMqNsde-BJ4N8TFnIc-79C1DtbI-5XpN9h5ba5m8RkpPdjQdhoMyLK-5gQbtZBkm-WSAnWWNJi3rMGWSAGpuN65IlBKbFyTffSezuEeI&quot;,&quot;refresh_token&quot;:&quot;eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiY2xpZW50X2lkIjo5OTI2LCJyZWFsX2lwIjoiMjAuMC4yLjY0IiwiaXBfYWRkcmVzcyI6IjIwLjAuMi42NCIsImRvbWFpbiI6Ii90cmFtaXRlcyIsImV4cCI6MTc2MjA4MjE0MiwiaXNzIjoiRWNhdGNoLUJQTSJ9.eFLLUd_7HUAFCauFhi1WC2R7NOI9ibmPu1LelXuKG4Vjw-43atTWx29m72y4SjZ5GZf_CPKKbojcvc1EC14pRx8lauCOnrp7y7R3M3IwFEGi4vcZb7zglnXTgIF9QVPNVOgerGJEziQPXneA8iBNeqXXrhzO60Lw207vbbrKN0I&quot;},&quot;code&quot;:29,&quot;type&quot;:&quot;1&quot;,&quot;msg&quot;:&quot;Procesado correctamente&quot;}
+
+</div>   
+
+  
+
+</div>
+</div>
+      <div><div>
+  
+
+  
+
+  <div class="step-row" data-parent="0.8.0.call">
+    <div class="step-container" id="0.8.0.call.0.16">
+      <div class="step-ref bg-step">16</div>
+      <div class="step-indent"></div>
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+      <div><div>
+  
+
+  
+
+  <div class="step-row" data-parent="0.8.0.call">
+    <div class="step-container" id="0.8.0.call.0.17">
+      <div class="step-ref bg-step">17</div>
+      <div class="step-indent"></div>
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def authToken = response.data.access_token</span>
+      </div>
+    </div>
+    <div class="time-cell passed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+    </div>    
+  </div>
+
+</div>
+</div>
+          <div data-parent="[1:34]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.9">
+      <div class="step-ref bg-step">9</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def accessToken = authToken2.authToken</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:34]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.10">
+      <div class="step-ref bg-step">10</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>header Authorization = &#39;Bearer &#39; + accessToken</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:34]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.11">
+      <div class="step-ref bg-step">11</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def requestBody =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.11">{
+    &quot;process_id&quot;: &quot;d922b551-0c0a-443f-8853-3cd9e980eec7&quot;,
+    &quot;remitente&quot;: &quot;jonhjar.guerrero@e-capture.io&quot;,
+    &quot;email_asunto&quot;: &quot;&quot;,
+    &quot;email_cuerpo&quot;: &quot;&quot;,
+    &quot;fecha_recepcion&quot;: &quot;2025-10-09T14:04:05Z&quot;,
+    &quot;process_type_id&quot;: 3,
+    &quot;archivos_originales&quot;: [
+        {
+            &quot;tipo_documental&quot;: &quot;UUID&quot;,
+            &quot;nombre_archivo&quot;: &quot;Image_prueba_3.png&quot;,
+            &quot;url_archivo&quot;: &quot;/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba_2.pdf&quot;
+        }
+    ]
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:34]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Reemplazamos el process_id con el UUID generado</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.31">
+      <div class="step-ref bg-step">31</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>set requestBody.process_id = myId</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:34]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.32">
+      <div class="step-ref bg-step">32</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>print &#39;Nuevo JSON con process_id actualizado:&#39;, requestBody</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.32">10:15:42.901 [print] Nuevo JSON con process_id actualizado: {
+  &quot;process_id&quot;: &quot;9990708e-81e8-49e7-a37b-7a3b8a6ba029&quot;,
+  &quot;remitente&quot;: &quot;jonhjar.guerrero@e-capture.io&quot;,
+  &quot;email_asunto&quot;: &quot;&quot;,
+  &quot;email_cuerpo&quot;: &quot;&quot;,
+  &quot;fecha_recepcion&quot;: &quot;2025-10-09T14:04:05Z&quot;,
+  &quot;process_type_id&quot;: 3,
+  &quot;archivos_originales&quot;: [
+    {
+      &quot;tipo_documental&quot;: &quot;UUID&quot;,
+      &quot;nombre_archivo&quot;: &quot;Image_prueba_3.png&quot;,
+      &quot;url_archivo&quot;: &quot;/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba_2.pdf&quot;
+    }
+  ]
+}
+ 
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.35">
+      <div class="step-ref passed">35</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>url &#39;https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.36">
+      <div class="step-ref passed">36</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>request requestBody</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.37">
+      <div class="step-ref passed">37</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method post</span>
+      </div>
+    </div>
+    <div class="time-cell passed">326</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.37">10:15:42.903 request:
+1 &gt; POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 &gt; Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjIuNjQiLCJzZXNzaW9uX2lkIjoiYzZlNjcxZWYtMDdiNS00MzAyLWIwMTUtNGM3YWRjNTMxYmU4Iiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMi42NCIsImV4cCI6MTc2MjMxMDE0MiwiaXNzIjoiRWNhdGNoLUJQTSJ9.mcr0hMHPUhRwR1MNZY6tf9reejVkITdW1YWrfIZuHbwMZpAf1QVITXCCZ6-LD6s2x2DTMqNsde-BJ4N8TFnIc-79C1DtbI-5XpN9h5ba5m8RkpPdjQdhoMyLK-5gQbtZBkm-WSAnWWNJi3rMGWSAGpuN65IlBKbFyTffSezuEeI
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 372
+1 &gt; Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;process_id&quot;:&quot;9990708e-81e8-49e7-a37b-7a3b8a6ba029&quot;,&quot;remitente&quot;:&quot;jonhjar.guerrero@e-capture.io&quot;,&quot;email_asunto&quot;:&quot;&quot;,&quot;email_cuerpo&quot;:&quot;&quot;,&quot;fecha_recepcion&quot;:&quot;2025-10-09T14:04:05Z&quot;,&quot;process_type_id&quot;:3,&quot;archivos_originales&quot;:[{&quot;tipo_documental&quot;:&quot;UUID&quot;,&quot;nombre_archivo&quot;:&quot;Image_prueba_3.png&quot;,&quot;url_archivo&quot;:&quot;\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf&quot;}]}
+
+10:15:43.227 response time in milliseconds: 323
+1 &lt; 201
+1 &lt; Date: Sat, 01 Nov 2025 15:15:43 GMT
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Content-Length: 162
+1 &lt; Connection: keep-alive
+{&quot;data&quot;:{&quot;id&quot;:70,&quot;process_id&quot;:&quot;9990708e-81e8-49e7-a37b-7a3b8a6ba029&quot;,&quot;created_at&quot;:&quot;2025-11-01T15:15:43.079423282Z&quot;,&quot;updated_at&quot;:&quot;2025-11-01T15:15:43.079423282Z&quot;}}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.38">
+      <div class="step-ref passed">38</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 201</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+

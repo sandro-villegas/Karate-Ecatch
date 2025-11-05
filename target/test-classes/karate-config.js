@@ -10,7 +10,7 @@ function fn() {
    
 	  apiUrl: 'https://conduit-api.bondaracademy.com/api/',
     apiUrlEcatch: 'https://ec-qa-colsubsidio-auth.ecatchbpm.com/api/v7/auth',
-    apiUrl_ia_tramites:'https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/completados',
+    apiUrl_ia_Base:'https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com',
     ApiPrueba: ''
   }
 
@@ -30,6 +30,9 @@ if (env == 'dev') {
     config.userPassword = 'Karate456'
   }
 
+// ✅ Generar un UUID global disponible en todos los features
+  config.myId = java.util.UUID.randomUUID() + '';
 
+  karate.log('UUID generado globalmente:', config.myId);
   return config;
 }

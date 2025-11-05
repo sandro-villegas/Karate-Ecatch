@@ -1,7 +1,6 @@
 
 Feature: Create Token
-
-    Scenario: Autenticación Ecatch
+    Scenario: Autenticación Ecatch p-01
         Given url apiUrlEcatch
         And request
             """
@@ -16,4 +15,3 @@ Feature: Create Token
         When method POST
         Then status 200
         * def authToken = response.data.access_token
-        * print 'Token generado:', authToken

@@ -1,0 +1,32 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <title>Karate Timeline</title>
+    <style>
+      body, html { font-family: arial, sans-serif; font-size: 11pt; }
+      #visualization { box-sizing: border-box; width: 100%; height: 300px; }
+      .vis-item.failed { background-color: #F2928C; }
+      .page-heading { padding: 0.5em; margin-bottom: 0.5em; background-color: lightcyan; border: 1px solid gray; }
+    </style>
+    <script src="res/vis.min.js"></script>
+    <link href="res/vis.min.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <div class="page-heading">
+      <a href="karate-summary.html">Summary</a>
+    </div>     
+    <div id="visualization"></div>
+    <script>
+var groups = [{"content":"main","id":1}];
+var items = [{"id":1,"group":1,"content":"conduitApp\/feature\/Processcomplet[1:10]","start":1762300623305,"end":1762300628162,"title":"conduitApp\/feature\/Processcomplet[1:10] 18:57:03.305-18:57:08.162 Proceso completado"},{"id":2,"group":1,"content":"conduitApp\/feature\/Processcomplet[2:26]","start":1762300628164,"end":1762300628476,"title":"conduitApp\/feature\/Processcomplet[2:26] 18:57:08.164-18:57:08.476 Proceso con error de solicitud (Bad Request)"},{"id":3,"group":1,"content":"conduitApp\/feature\/ProcesStared[1:10]","start":1762300628838,"end":1762300629699,"title":"conduitApp\/feature\/ProcesStared[1:10] 18:57:08.838-18:57:09.699 P-04 Enviar Recepcion de tramites (esenario Valido)"},{"id":4,"group":1,"content":"conduitApp\/feature\/ProcesStared[2:27]","start":1762300629701,"end":1762300630009,"title":"conduitApp\/feature\/ProcesStared[2:27] 18:57:09.701-18:57:10.009 P-06 Enviar Recepcion de tramites (esenario Invalido atributo process_id vacio)"},{"id":5,"group":1,"content":"conduitApp\/feature\/ProcesStared[3:34]","start":1762300630012,"end":1762300630312,"title":"conduitApp\/feature\/ProcesStared[3:34] 18:57:10.012-18:57:10.312 P-05 Enviar Recepcion de tramites (esenario Invalido atributo process_id duplicado)"},{"id":6,"group":1,"content":"conduitApp\/feature\/ProcesStared[4:40]","start":1762300630315,"end":1762300630627,"title":"conduitApp\/feature\/ProcesStared[4:40] 18:57:10.315-18:57:10.627 P-07 Enviar Recepcion de tramites (esenario Invalido atributo remitente formato incorrecto)"},{"id":7,"group":1,"content":"conduitApp\/feature\/ProcesStared[5:47]","start":1762300630629,"end":1762300630932,"title":"conduitApp\/feature\/ProcesStared[5:47] 18:57:10.629-18:57:10.932 P-08 Enviar Recepcion de tramites (esenario Invalido atributo remitente vacio)"},{"id":8,"group":1,"content":"conduitApp\/feature\/ProcesStared[6:54]","start":1762300630934,"end":1762300631243,"title":"conduitApp\/feature\/ProcesStared[6:54] 18:57:10.934-18:57:11.243 p-09 Enviar Recepcion de tramites (esenario Invalido atributo fecha_recepcion formato incorrecto)"},{"id":9,"group":1,"content":"conduitApp\/feature\/ProcesStared[7:61]","start":1762300631245,"end":1762300631542,"title":"conduitApp\/feature\/ProcesStared[7:61] 18:57:11.245-18:57:11.542 P-10 Enviar Recepcion de tramites (esenario Invalido atributo fecha_recepcion vacio)"},{"id":10,"group":1,"content":"conduitApp\/feature\/ProcesStared[8:68]","start":1762300631544,"end":1762300631849,"title":"conduitApp\/feature\/ProcesStared[8:68] 18:57:11.544-18:57:11.849 p-11 Enviar Recepcion de tramites (esenario Invalido atributo process_type_id formato incorrecto)"},{"id":11,"group":1,"content":"conduitApp\/feature\/ProcesStared[9:75]","start":1762300631851,"end":1762300632193,"title":"conduitApp\/feature\/ProcesStared[9:75] 18:57:11.851-18:57:12.193 P-12 Enviar Recepcion de tramites (esenario Invalido atributo process_type_id vacio)"},{"id":12,"group":1,"content":"conduitApp\/feature\/ProcesStared[10:89]","start":1762300632196,"end":1762300632510,"title":"conduitApp\/feature\/ProcesStared[10:89] 18:57:12.196-18:57:12.510 P-23 Validar Token formato incorrecto"},{"id":13,"group":1,"content":"conduitApp\/feature\/ProcesStared[11:96]","start":1762300632512,"end":1762300632858,"title":"conduitApp\/feature\/ProcesStared[11:96] 18:57:12.512-18:57:12.858 P-24 Validar Token vacío"}];
+</script>
+    <script>
+      var container = document.getElementById('visualization');
+      var timeline = new vis.Timeline(container);
+      timeline.setOptions({groupOrder: 'content'});
+      timeline.setGroups(new vis.DataSet(groups));
+      timeline.setItems(new vis.DataSet(items));
+    </script>
+  </body>
+</html>

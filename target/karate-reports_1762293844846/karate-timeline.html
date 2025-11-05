@@ -1,0 +1,32 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <title>Karate Timeline</title>
+    <style>
+      body, html { font-family: arial, sans-serif; font-size: 11pt; }
+      #visualization { box-sizing: border-box; width: 100%; height: 300px; }
+      .vis-item.failed { background-color: #F2928C; }
+      .page-heading { padding: 0.5em; margin-bottom: 0.5em; background-color: lightcyan; border: 1px solid gray; }
+    </style>
+    <script src="res/vis.min.js"></script>
+    <link href="res/vis.min.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <div class="page-heading">
+      <a href="karate-summary.html">Summary</a>
+    </div>     
+    <div id="visualization"></div>
+    <script>
+var groups = [{"content":"main","id":1}];
+var items = [{"id":1,"group":1,"content":"conduitApp\/feature\/Processcomplet[1:10]","start":1762293767580,"end":1762293770729,"title":"conduitApp\/feature\/Processcomplet[1:10] 17:02:47.580-17:02:50.729 Proceso completado","className":"failed"},{"id":2,"group":1,"content":"conduitApp\/feature\/Processcomplet[2:26]","start":1762293770731,"end":1762293773718,"title":"conduitApp\/feature\/Processcomplet[2:26] 17:02:50.731-17:02:53.718 Proceso con error de solicitud (Bad Request)","className":"failed"},{"id":3,"group":1,"content":"conduitApp\/feature\/ProcesStared[1:10]","start":1762293774142,"end":1762293775007,"title":"conduitApp\/feature\/ProcesStared[1:10] 17:02:54.142-17:02:55.007 P-04 Enviar Recepcion de tramites (esenario Valido)"},{"id":4,"group":1,"content":"conduitApp\/feature\/ProcesStared[2:27]","start":1762293775010,"end":1762293775333,"title":"conduitApp\/feature\/ProcesStared[2:27] 17:02:55.010-17:02:55.333 P-06 Enviar Recepcion de tramites (esenario Invalido atributo process_id vacio)"},{"id":5,"group":1,"content":"conduitApp\/feature\/ProcesStared[3:34]","start":1762293775337,"end":1762293775642,"title":"conduitApp\/feature\/ProcesStared[3:34] 17:02:55.337-17:02:55.642 P-05 Enviar Recepcion de tramites (esenario Invalido atributo process_id duplicado)"},{"id":6,"group":1,"content":"conduitApp\/feature\/ProcesStared[4:40]","start":1762293775644,"end":1762293775950,"title":"conduitApp\/feature\/ProcesStared[4:40] 17:02:55.644-17:02:55.950 P-07 Enviar Recepcion de tramites (esenario Invalido atributo remitente formato incorrecto)"},{"id":7,"group":1,"content":"conduitApp\/feature\/ProcesStared[5:47]","start":1762293775953,"end":1762293776247,"title":"conduitApp\/feature\/ProcesStared[5:47] 17:02:55.953-17:02:56.247 P-08 Enviar Recepcion de tramites (esenario Invalido atributo remitente vacio)"},{"id":8,"group":1,"content":"conduitApp\/feature\/ProcesStared[6:54]","start":1762293776250,"end":1762293776253,"title":"conduitApp\/feature\/ProcesStared[6:54] 17:02:56.250-17:02:56.253 p-09 Enviar Recepcion de tramites (esenario Invalido atributo fecha_recepcion formato incorrecto)","className":"failed"},{"id":9,"group":1,"content":"conduitApp\/feature\/ProcesStared[7:61]","start":1762293776255,"end":1762293776553,"title":"conduitApp\/feature\/ProcesStared[7:61] 17:02:56.255-17:02:56.553 P-10 Enviar Recepcion de tramites (esenario Invalido atributo fecha_recepcion vacio)"},{"id":10,"group":1,"content":"conduitApp\/feature\/ProcesStared[8:68]","start":1762293776556,"end":1762293776851,"title":"conduitApp\/feature\/ProcesStared[8:68] 17:02:56.556-17:02:56.851 p-11 Enviar Recepcion de tramites (esenario Invalido atributo process_type_id formato incorrecto)"},{"id":11,"group":1,"content":"conduitApp\/feature\/ProcesStared[9:74]","start":1762293776853,"end":1762293777153,"title":"conduitApp\/feature\/ProcesStared[9:74] 17:02:56.853-17:02:57.153 P-12 Enviar Recepcion de tramites (esenario Invalido atributo process_type_id vacio)"}];
+</script>
+    <script>
+      var container = document.getElementById('visualization');
+      var timeline = new vis.Timeline(container);
+      timeline.setOptions({groupOrder: 'content'});
+      timeline.setGroups(new vis.DataSet(groups));
+      timeline.setItems(new vis.DataSet(items));
+    </script>
+  </body>
+</html>

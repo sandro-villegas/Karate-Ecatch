@@ -1,0 +1,15 @@
+  {
+                "process_id": "d922b551-0c0a-443f-8853-3cd9e980eec7",
+                "remitente": "jonhjar.guerrero@e-capture.io",
+                "email_asunto": "",
+                "email_cuerpo": "",
+                "fecha_recepcion": "2025-10-09T14:04:05Z",
+                "process_type_id": 3,
+                "archivos_originales": [
+                    {
+                        "tipo_documental": "UUID",
+                        "nombre_archivo": "Image_prueba_3.png",
+                        "url_archivo": "/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba_2.pdf"
+                    }
+                ]
+            }

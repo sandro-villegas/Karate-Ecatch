@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="conduitApp.ConduitTest" time="11.961" tests="2" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="conduitApp.ConduitTest" time="20.003" tests="12" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="17"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -15,7 +15,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="US"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-17\bin"/>
-    <property name="sun.java.command" value="C:\Users\sandro v r\AppData\Local\Temp\surefire12701341885144557903\surefirebooter-20251031140603646_3.jar C:\Users\sandro v r\AppData\Local\Temp\surefire12701341885144557903 2025-10-31T14-06-03_332-jvmRun1 surefire-20251031140603646_1tmp surefire_0-20251031140603646_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\sandro v r\AppData\Local\Temp\surefire12986357946447362754\surefirebooter-20251104185751694_3.jar C:\Users\sandro v r\AppData\Local\Temp\surefire12986357946447362754 2025-11-04T18-57-51_465-jvmRun1 surefire-20251104185751694_1tmp surefire_0-20251104185751694_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Users\sandro v r\OneDrive - Universidad Nacional Agraria de la Selva\Desktop\selenium-eatch KARATE DSL\KARATE-ECATCH\target\test-classes;C:\Users\sandro v r\OneDrive - Universidad Nacional Agraria de la Selva\Desktop\selenium-eatch KARATE DSL\KARATE-ECATCH\target\classes;C:\Users\sandro v r\.m2\repository\io\karatelabs\karate-junit5\1.5.0\karate-junit5-1.5.0.jar;C:\Users\sandro v r\.m2\repository\io\karatelabs\karate-core\1.5.0\karate-core-1.5.0.jar;C:\Users\sandro v r\.m2\repository\org\graalvm\js\js-scriptengine\24.0.0\js-scriptengine-24.0.0.jar;C:\Users\sandro v r\.m2\repository\org\graalvm\polyglot\polyglot\24.0.0\polyglot-24.0.0.jar;C:\Users\sandro v r\.m2\repository\org\graalvm\sdk\collections\24.0.0\collections-24.0.0.jar;C:\Users\sandro v r\.m2\repository\org\graalvm\sdk\nativeimage\24.0.0\nativeimage-24.0.0.jar;C:\Users\sandro v r\.m2\repository\org\graalvm\sdk\word\24.0.0\word-24.0.0.jar;C:\Users\sandro v r\.m2\repository\org\graalvm\js\js-language\24.0.0\js-language-24.0.0.jar;C:\Users\sandro v r\.m2\repository\org\graalvm\regex\regex\24.0.0\regex-24.0.0.jar;C:\Users\sandro v r\.m2\repository\org\graalvm\truffle\truffle-api\24.0.0\truffle-api-24.0.0.jar;C:\Users\sandro v r\.m2\repository\org\graalvm\shadowed\icu4j\24.0.0\icu4j-24.0.0.jar;C:\Users\sandro v r\.m2\repository\org\thymeleaf\thymeleaf\3.1.2.RELEASE\thymeleaf-3.1.2.RELEASE.jar;C:\Users\sandro v r\.m2\repository\ognl\ognl\3.3.4\ognl-3.3.4.jar;C:\Users\sandro v r\.m2\repository\org\javassist\javassist\3.29.0-GA\javassist-3.29.0-GA.jar;C:\Users\sandro v r\.m2\repository\org\attoparser\attoparser\2.0.7.RELEASE\attoparser-2.0.7.RELEASE.jar;C:\Users\sandro v r\.m2\repository\org\unbescape\unbescape\1.1.6.RELEASE\unbescape-1.1.6.RELEASE.jar;C:\Users\sandro v r\.m2\repository\com\linecorp\armeria\armeria\1.29.2\armeria-1.29.2.jar;C:\Users\sandro v r\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.17.1\jackson-datatype-jdk8-2.17.1.jar;C:\Users\sandro v r\.m2\repository\io\micrometer\micrometer-core\1.13.0\micrometer-core-1.13.0.jar;C:\Users\sandro v r\.m2\repository\io\micrometer\micrometer-commons\1.13.0\micrometer-commons-1.13.0.jar;C:\Users\sandro v r\.m2\repository\io\micrometer\micrometer-observation\1.13.0\micrometer-observation-1.13.0.jar;C:\Users\sandro v r\.m2\repository\org\hdrhistogram\HdrHistogram\2.2.1\HdrHistogram-2.2.1.jar;C:\Users\sandro v r\.m2\repository\org\latencyutils\LatencyUtils\2.0.3\LatencyUtils-2.0.3.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-transport\4.1.110.Final\netty-transport-4.1.110.Final.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-common\4.1.110.Final\netty-common-4.1.110.Final.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-buffer\4.1.110.Final\netty-buffer-4.1.110.Final.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-resolver\4.1.110.Final\netty-resolver-4.1.110.Final.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-codec-haproxy\4.1.110.Final\netty-codec-haproxy-4.1.110.Final.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-codec\4.1.110.Final\netty-codec-4.1.110.Final.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-codec-http2\4.1.110.Final\netty-codec-http2-4.1.110.Final.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-handler\4.1.110.Final\netty-handler-4.1.110.Final.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-codec-http\4.1.110.Final\netty-codec-http-4.1.110.Final.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-resolver-dns\4.1.110.Final\netty-resolver-dns-4.1.110.Final.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-codec-dns\4.1.110.Final\netty-codec-dns-4.1.110.Final.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.110.Final\netty-transport-native-unix-common-4.1.110.Final-linux-x86_64.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.110.Final\netty-transport-native-unix-common-4.1.110.Final-linux-aarch_64.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.110.Final\netty-transport-native-unix-common-4.1.110.Final-osx-x86_64.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.110.Final\netty-transport-native-unix-common-4.1.110.Final-osx-aarch_64.jar;C:\Users\sandro v r\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-handler-proxy\4.1.110.Final\netty-handler-proxy-4.1.110.Final.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-codec-socks\4.1.110.Final\netty-codec-socks-4.1.110.Final.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-transport-native-epoll\4.1.110.Final\netty-transport-native-epoll-4.1.110.Final-linux-x86_64.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.110.Final\netty-transport-native-unix-common-4.1.110.Final.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-transport-classes-epoll\4.1.110.Final\netty-transport-classes-epoll-4.1.110.Final.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-transport-native-epoll\4.1.110.Final\netty-transport-native-epoll-4.1.110.Final-linux-aarch_64.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-transport-native-kqueue\4.1.110.Final\netty-transport-native-kqueue-4.1.110.Final-osx-x86_64.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-transport-classes-kqueue\4.1.110.Final\netty-transport-classes-kqueue-4.1.110.Final.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-resolver-dns-native-macos\4.1.110.Final\netty-resolver-dns-native-macos-4.1.110.Final-osx-x86_64.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-resolver-dns-classes-macos\4.1.110.Final\netty-resolver-dns-classes-macos-4.1.110.Final.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-transport-native-kqueue\4.1.110.Final\netty-transport-native-kqueue-4.1.110.Final-osx-aarch_64.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-resolver-dns-native-macos\4.1.110.Final\netty-resolver-dns-native-macos-4.1.110.Final-osx-aarch_64.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.65.Final\netty-tcnative-boringssl-static-2.0.65.Final-linux-x86_64.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-tcnative-classes\2.0.65.Final\netty-tcnative-classes-2.0.65.Final.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.65.Final\netty-tcnative-boringssl-static-2.0.65.Final-linux-aarch_64.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.65.Final\netty-tcnative-boringssl-static-2.0.65.Final-osx-x86_64.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.65.Final\netty-tcnative-boringssl-static-2.0.65.Final-osx-aarch_64.jar;C:\Users\sandro v r\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.65.Final\netty-tcnative-boringssl-static-2.0.65.Final-windows-x86_64.jar;C:\Users\sandro v r\.m2\repository\com\aayushatharva\brotli4j\brotli4j\1.16.0\brotli4j-1.16.0.jar;C:\Users\sandro v r\.m2\repository\com\aayushatharva\brotli4j\service\1.16.0\service-1.16.0.jar;C:\Users\sandro v r\.m2\repository\com\aayushatharva\brotli4j\native-windows-x86_64\1.16.0\native-windows-x86_64-1.16.0.jar;C:\Users\sandro v r\.m2\repository\org\apache\httpcomponents\httpclient\4.5.14\httpclient-4.5.14.jar;C:\Users\sandro v r\.m2\repository\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar;C:\Users\sandro v r\.m2\repository\commons-codec\commons-codec\1.16.1\commons-codec-1.16.1.jar;C:\Users\sandro v r\.m2\repository\ch\qos\logback\logback-classic\1.5.4\logback-classic-1.5.4.jar;C:\Users\sandro v r\.m2\repository\ch\qos\logback\logback-core\1.5.4\logback-core-1.5.4.jar;C:\Users\sandro v r\.m2\repository\org\slf4j\jcl-over-slf4j\2.0.12\jcl-over-slf4j-2.0.12.jar;C:\Users\sandro v r\.m2\repository\org\slf4j\slf4j-api\2.0.12\slf4j-api-2.0.12.jar;C:\Users\sandro v r\.m2\repository\org\antlr\antlr4-runtime\4.13.1\antlr4-runtime-4.13.1.jar;C:\Users\sandro v r\.m2\repository\com\jayway\jsonpath\json-path\2.9.0\json-path-2.9.0.jar;C:\Users\sandro v r\.m2\repository\net\minidev\json-smart\2.5.1\json-smart-2.5.1.jar;C:\Users\sandro v r\.m2\repository\net\minidev\accessors-smart\2.5.1\accessors-smart-2.5.1.jar;C:\Users\sandro v r\.m2\repository\org\ow2\asm\asm\9.6\asm-9.6.jar;C:\Users\sandro v r\.m2\repository\org\yaml\snakeyaml\2.2\snakeyaml-2.2.jar;C:\Users\sandro v r\.m2\repository\de\siegmar\fastcsv\3.1.0\fastcsv-3.1.0.jar;C:\Users\sandro v r\.m2\repository\info\picocli\picocli\4.7.5\picocli-4.7.5.jar;C:\Users\sandro v r\.m2\repository\io\github\classgraph\classgraph\4.8.170\classgraph-4.8.170.jar;C:\Users\sandro v r\.m2\repository\io\github\t12y\resemble\1.1.0\resemble-1.1.0.jar;C:\Users\sandro v r\.m2\repository\io\github\t12y\ssim\1.0.0\ssim-1.0.0.jar;C:\Users\sandro v r\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\sandro v r\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\sandro v r\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\sandro v r\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\sandro v r\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\sandro v r\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;C:\Users\sandro v r\.m2\repository\com\github\javafaker\javafaker\1.0.2\javafaker-1.0.2.jar;C:\Users\sandro v r\.m2\repository\org\apache\commons\commons-lang3\3.5\commons-lang3-3.5.jar;C:\Users\sandro v r\.m2\repository\org\yaml\snakeyaml\1.23\snakeyaml-1.23-android.jar;C:\Users\sandro v r\.m2\repository\com\github\mifmif\generex\1.0.2\generex-1.0.2.jar;C:\Users\sandro v r\.m2\repository\dk\brics\automaton\automaton\1.11-8\automaton-1.11-8.jar;C:\Users\sandro v r\.m2\repository\net\masterthought\cucumber-reporting\5.6.1\cucumber-reporting-5.6.1.jar;C:\Users\sandro v r\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.12.1\jackson-databind-2.12.1.jar;C:\Users\sandro v r\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.12.1\jackson-annotations-2.12.1.jar;C:\Users\sandro v r\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.12.1\jackson-core-2.12.1.jar;C:\Users\sandro v r\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.12.1\jackson-datatype-jsr310-2.12.1.jar;C:\Users\sandro v r\.m2\repository\org\apache\velocity\velocity-engine-core\2.3\velocity-engine-core-2.3.jar;C:\Users\sandro v r\.m2\repository\commons-collections\commons-collections\3.2.2\commons-collections-3.2.2.jar;C:\Users\sandro v r\.m2\repository\joda-time\joda-time\2.10.10\joda-time-2.10.10.jar;C:\Users\sandro v r\.m2\repository\commons-io\commons-io\2.7\commons-io-2.7.jar;C:\Users\sandro v r\.m2\repository\org\codehaus\plexus\plexus-utils\3.3.0\plexus-utils-3.3.0.jar;C:\Users\sandro v r\.m2\repository\org\jsoup\jsoup\1.14.2\jsoup-1.14.2.jar;C:\Users\sandro v r\.m2\repository\com\google\guava\guava\30.1.1-jre\guava-30.1.1-jre.jar;C:\Users\sandro v r\.m2\repository\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;C:\Users\sandro v r\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\sandro v r\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\sandro v r\.m2\repository\org\checkerframework\checker-qual\3.8.0\checker-qual-3.8.0.jar;C:\Users\sandro v r\.m2\repository\com\google\errorprone\error_prone_annotations\2.5.1\error_prone_annotations-2.5.1.jar;C:\Users\sandro v r\.m2\repository\com\google\j2objc\j2objc-annotations\1.3\j2objc-annotations-1.3.jar;C:\Users\sandro v r\.m2\repository\com\googlecode\owasp-java-html-sanitizer\owasp-java-html-sanitizer\20211018.2\owasp-java-html-sanitizer-20211018.2.jar;C:\Users\sandro v r\.m2\repository\commons-configuration\commons-configuration\1.10\commons-configuration-1.10.jar;C:\Users\sandro v r\.m2\repository\commons-lang\commons-lang\2.6\commons-lang-2.6.jar;C:\Users\sandro v r\.m2\repository\commons-logging\commons-logging\1.1.1\commons-logging-1.1.1.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -30,7 +30,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\sandro v r\AppData\Local\Temp\surefire12701341885144557903\surefirebooter-20251031140603646_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\sandro v r\AppData\Local\Temp\surefire12986357946447362754\surefirebooter-20251104185751694_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="17.0.10+11-LTS-240"/>
@@ -49,18 +49,19 @@
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
     <property name="sun.os.patch.level" value=""/>
     <property name="native.encoding" value="Cp1252"/>
-    <property name="java.library.path" value="C:\Program Files\Java\jdk-17\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\sandro v r\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\local\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\sandro v r\bin;C:\Program Files (x86)\VMware\VMware Player\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\Java\jdk-17\bin;C:\gradle-7.6.4\bin;C:\Program Files\Git\cmd;C:\Program Files\nodejs;C:\Program Files\Microsoft SQL Server\150\Tools\Binn;C:\Program Files\dotnet;C:\Users\sandro v r\OneDrive - Universidad Nacional Agraria de la Selva\Desktop\test-practicas\apache-maven-3.8.8\bin;C:\Ruby34-x64\bin;C:\Users\sandro v r\AppData\Local\Microsoft\WindowsApps;C:\Users\sandro v r\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\sandro v r\AppData\Roaming\npm;C:\Users\sandro v r\.dotnet\tools;C:\Program Files\Git\usr\bin\vendor_perl;C:\Program Files\Git\usr\bin\core_perl;c:\Users\sandro v r\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;."/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-17\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files (x86)\VMware\VMware Player\bin\;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Java\jdk-17\bin;C:\gradle-7.6.4\bin;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\dotnet\;C:\Users\sandro v r\OneDrive - Universidad Nacional Agraria de la Selva\Desktop\test-practicas\apache-maven-3.8.8\bin;C:\Ruby34-x64\bin;C:\Users\sandro v r\AppData\Local\Microsoft\WindowsApps;C:\Users\sandro v r\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\sandro v r\AppData\Roaming\npm;C:\Users\sandro v r\.dotnet\tools;c:\Users\sandro v r\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;."/>
     <property name="java.vm.info" value="mixed mode, sharing"/>
     <property name="java.vendor" value="Oracle Corporation"/>
     <property name="java.vm.version" value="17.0.10+11-LTS-240"/>
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="61.0"/>
   </properties>
-  <testcase name="[1:10] Proceso completado" classname="conduitApp/feature/Processcomplet" time="3.984">
-    <system-out><![CDATA[14:06:06.882 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
-14:06:08.703 [main] INFO  com.intuit.karate - karate.env system property was: null 
-14:06:08.793 [main] INFO  com.intuit.karate - >> lock acquired, begin callonce: read('classpath:Helpers/Authentificacion.feature')
-14:06:09.308 [main] DEBUG com.intuit.karate - request:
+  <testcase name="[1:10] P-04 Enviar Recepcion de tramites (esenario Valido)" classname="conduitApp/feature/ProcesStared" time="1.754">
+    <system-out><![CDATA[18:57:53.646 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+18:57:54.957 [main] INFO  com.intuit.karate - karate.env system property was: null 
+18:57:55.082 [main] INFO  com.intuit.karate - UUID generado globalmente: 65c203fc-28d0-4496-af6f-df9be5ed5f33 
+18:57:55.148 [main] INFO  com.intuit.karate - >> lock acquired, begin callonce: read('classpath:Helpers/Authentificacion.feature')
+18:57:55.422 [main] DEBUG com.intuit.karate - request:
 1 > POST https://ec-qa-colsubsidio-auth.ecatchbpm.com/api/v7/auth
 1 > Content-Type: application/json; charset=UTF-8
 1 > Content-Length: 433
@@ -70,356 +71,295 @@
 1 > Accept-Encoding: gzip,deflate
 {"id":"bnUpHXfAL9O0Xrj50t624Lxgfm7UHDkRAe2EeB9kC2FwoW72jRjaZHVfmqwGtPgHE270eSdJYzYCT6kCUPfcwriVcPAUTpjDkg1SP7+ihZn9HdmeXoUyB\/pJIvheNiaRJ5R4xXM0s5NgzU48w6NmqkN6NtU+wGJB3Z\/vLkvN5fY=","password":"iSafIfAUsLdIq2sgVik6dSh2WNkoCebPIJMi\/1TpLPqBkSpVbeQ3aWteBrGG9VUKcIAIi7tTpCAWzis1e+YMyQMf8NJhvn756M6Yod3Y1CBwGQc38lu11ZDpwXDdI6bMux6Hq\/fPq5qvtkigpBy4n3yRLjKndULqCO8mmiar6SU=","client_id":9926,"host_name":"hostname","domain":"\/tramites"}
 
-14:06:10.241 [main] DEBUG com.intuit.karate - response time in milliseconds: 927
+18:57:56.193 [main] DEBUG com.intuit.karate - response time in milliseconds: 768
 1 < 200
-1 < Date: Fri, 31 Oct 2025 19:06:10 GMT
+1 < Date: Tue, 04 Nov 2025 23:57:56 GMT
 1 < Content-Type: application/json
 1 < Content-Length: 1536
 1 < Connection: keep-alive
 1 < Vary: Origin
 1 < Access-Control-Allow-Origin: 
 1 < Access-Control-Allow-Credentials: true
-{"error":false,"data":{"access_token":"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiZDFjMDNlYWMtNDBhNS00MDFmLTkyZjktYmM4ZGJmMGIxNzYwIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjIzNzU3MCwiaXNzIjoiRWNhdGNoLUJQTSJ9.cTYqPk6aX_qy10jmkjXue1T0qpC7k824XLtBxTlwUQ7GVBWlcL9p0Ef4KrUpIiIG9p3e7NGz1D-JX7kdyIlmAXy4X7u3QtqsgicuTJ6BHnCMVr6suUNRu89JzSZa82_gtXeAvf4Zt807ZhM36JTp5ppdxtdILQPeQTvKlqH7hl8","refresh_token":"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiY2xpZW50X2lkIjo5OTI2LCJyZWFsX2lwIjoiMjAuMC4zLjE0IiwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImRvbWFpbiI6Ii90cmFtaXRlcyIsImV4cCI6MTc2MjAwOTU3MCwiaXNzIjoiRWNhdGNoLUJQTSJ9.DojTSk61z2sLdR9Un6cnhTLhzj3xDK1xlocftbOqkdsf8nTvebcH2Te25GHMg8_Js-RQEsFl7NBVDNOakXGQoJvJ--1ep5n8cE2V1Qx76DnWU90f0voSpj7ReGRZuGU80o428o3IZH9mj7Yy3C3sAQAy_8h3WbdOfCarzPOE3k4"},"code":29,"type":"1","msg":"Procesado correctamente"}
+{"error":false,"data":{"access_token":"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMGVjYWMyNTEtMzdkZC00NWQwLTkxOWEtMzkyNDYyMDRiZjgwIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY3NiwiaXNzIjoiRWNhdGNoLUJQTSJ9.T_G5u3KHTIWqsLMXMkXYK3IWo6PX-05AlIxNnkYdA2byC4PA1NYM9aOpoI7l0eEi2GIvoniLe5zCGX6HBbIvS4x1e8T-_n0XZStsp5m2CxbHkcXYedHlqVjVodMlzd_6_aQF_FymWFDgE4EEQXeA-cmuv3j5FFwjYiOV3f1RrqM","refresh_token":"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiY2xpZW50X2lkIjo5OTI2LCJyZWFsX2lwIjoiMjAuMC4zLjE0IiwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImRvbWFpbiI6Ii90cmFtaXRlcyIsImV4cCI6MTc2MjM3MjY3NiwiaXNzIjoiRWNhdGNoLUJQTSJ9.I0-ee1x7PbnXFIy37AzwlbiGv6SzFdvjM4MLtut7pyCnX43Lh9gVk4C_ALCF_d8hC9z4NwkpHr_6RIk8Ytz1eIHa_l1sp4_LePGjFZFIRr7-q-A8x1WDBKWOjvxwBimsMo_XQsBfJzZMs-Up4KDGwDiVDbSRPsTyUnXC5imEA5w"},"code":29,"type":"1","msg":"Procesado correctamente"}
 
-14:06:10.255 [main] INFO  com.intuit.karate - [print] Token generado: eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiZDFjMDNlYWMtNDBhNS00MDFmLTkyZjktYmM4ZGJmMGIxNzYwIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjIzNzU3MCwiaXNzIjoiRWNhdGNoLUJQTSJ9.cTYqPk6aX_qy10jmkjXue1T0qpC7k824XLtBxTlwUQ7GVBWlcL9p0Ef4KrUpIiIG9p3e7NGz1D-JX7kdyIlmAXy4X7u3QtqsgicuTJ6BHnCMVr6suUNRu89JzSZa82_gtXeAvf4Zt807ZhM36JTp5ppdxtdILQPeQTvKlqH7hl8 
-14:06:10.257 [main] INFO  com.intuit.karate - << lock released, cached callonce: read('classpath:Helpers/Authentificacion.feature')
-14:06:10.285 [main] INFO  com.intuit.karate - [print] {
-  "process_type_id": 3,
-  "process_id": "1abd76c2-7f09-4103-ba90-660417f00812",
-  "tramites": [
-    {
-      "numero_tramite": 1,
-      "tipo_tramite": "Tramites de trabajadores -- uuid",
-      "estado_tramite": "APROBADO",
-      "documentos": [
-        {
-          "tipo_documento": "Formulario de afiliación y novedades de trabajadores-uuid",
-          "fecha_clasificacion": "2024-10-01T10:00:00Z",
-          "fecha_indexacion": "2024-10-01T10:00:00Z",
-          "datos": [
-            {
-              "campos_ilegibles": [
-              ]
-            }
-          ],
-          "posiciones": {
-          },
-          "scoring": {
-            "tiplogia_scoring": 95.8
-          },
-          "paginas": [
-            {
-              "page_number": 1,
-              "encoding": "",
-              "file_name": "documento1_page1.png",
-              "url": "/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba.png"
-            },
-            {
-              "page_number": 2,
-              "encoding": "",
-              "file_name": "documento1_page2.png",
-              "url": "/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba_2.png"
-            }
-          ],
-          "archivo_agrupado": {
-            "encoding": "",
-            "file_name": "DOCUMENTO_IDENTIFICACION_AFILIADO.pdf",
-            "url": "FTP:RUTA/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf"
-          },
-          "documento_ilegible": false
-        },
-        {
-          "tipo_documento": "Documento de identidad - uuid",
-          "fecha_clasificacion": "2024-10-01T10:00:00Z",
-          "fecha_indexacion": "2024-10-01T10:00:00Z",
-          "datos": [
-            {
-              "datos_identificacion": {
-                "di_primer_nombre": "JUAN",
-                "segundo_nombre": "CARLOS",
-                "primer_apellido": "PEREZ",
-                "segundo_apellido": "LOPEZ",
-                "tipo_identificacion": "CC",
-                "di_numero_identificacion": "1234567890",
-                "fecha_nacimiento": "1995-08-12",
-                "nacionalidad": "CO",
-                "genero": "M",
-                "campos_ilegibles": [
-                  "di_primer_nombre",
-                  "di_numero_identificacion"
-                ]
-              }
-            }
-          ],
-          "posiciones": {
-          },
-          "scoring": {
-            "datos_identificacion_scoring": {
-              "tiplogia_scoring": 98.2
-            }
-          },
-          "paginas": [
-            {
-              "page_number": 1,
-              "encoding": "",
-              "file_name": "documento3_page3.png",
-              "url": "https://example.com/documento3_page3.png"
-            }
-          ],
-          "archivo_agrupado": {
-            "encoding": "",
-            "file_name": "DOCUMENTO_IDENTIFICACION_AFILIADO.pdf",
-            "url": "https://example.com/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf"
-          },
-          "documento_ilegible": false
-        }
-      ]
-    }
-  ]
-}
- 
-14:06:10.289 [main] INFO  com.intuit.karate - [print] {
-  "data": {
-    "process_type_id": "#number",
-    "process_id": "#string",
-    "tramites": [
-      {
-        "numero_tramite": "#number",
-        "tipo_tramite": "#string",
-        "estado_tramite": "#string",
-        "documentos": [
-          {
-            "tipo_documento": "#string",
-            "fecha_clasificacion": "#string",
-            "fecha_indexacion": "#string",
-            "datos": "#[]",
-            "posiciones": {
-              "tipo_aportante": {
-              },
-              "datos_empleador_position": {
-                "representante_legal_position": {
-                },
-                "persona_contacto_caja_position": {
-                }
-              },
-              "responsable_portal_position": {
-              },
-              "firmas_empleador_position": {
-              }
-            },
-            "scoring": {
-              "tiplogia_scoring": "#number",
-              "tipo_aportante_scoring": {
-              },
-              "datos_empleador_scoring": {
-                "representante_legal_scoring": {
-                },
-                "persona_contacto_caja_scoring": {
-                }
-              },
-              "responsable_portal_scoring": {
-              },
-              "firmas_empleador_scoring": {
-              }
-            },
-            "paginas": [
-              {
-                "page_number": "#number",
-                "file_name": "#string",
-                "url": "#string"
-              }
-            ],
-            "archivo_agrupado": {
-              "file_name": "#string",
-              "url": "#string"
-            },
-            "documento_ilegible": "#boolean"
-          }
-        ]
-      }
-    ]
-  }
-}
- 
-14:06:10.293 [main] DEBUG com.intuit.karate - request:
-1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/completados
-1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiZDFjMDNlYWMtNDBhNS00MDFmLTkyZjktYmM4ZGJmMGIxNzYwIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjIzNzU3MCwiaXNzIjoiRWNhdGNoLUJQTSJ9.cTYqPk6aX_qy10jmkjXue1T0qpC7k824XLtBxTlwUQ7GVBWlcL9p0Ef4KrUpIiIG9p3e7NGz1D-JX7kdyIlmAXy4X7u3QtqsgicuTJ6BHnCMVr6suUNRu89JzSZa82_gtXeAvf4Zt807ZhM36JTp5ppdxtdILQPeQTvKlqH7hl8
+18:57:56.199 [main] INFO  com.intuit.karate - << lock released, cached callonce: read('classpath:Helpers/Authentificacion.feature')
+18:57:56.211 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMGVjYWMyNTEtMzdkZC00NWQwLTkxOWEtMzkyNDYyMDRiZjgwIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY3NiwiaXNzIjoiRWNhdGNoLUJQTSJ9.T_G5u3KHTIWqsLMXMkXYK3IWo6PX-05AlIxNnkYdA2byC4PA1NYM9aOpoI7l0eEi2GIvoniLe5zCGX6HBbIvS4x1e8T-_n0XZStsp5m2CxbHkcXYedHlqVjVodMlzd_6_aQF_FymWFDgE4EEQXeA-cmuv3j5FFwjYiOV3f1RrqM
 1 > Content-Type: application/json; charset=UTF-8
-1 > Content-Length: 1807
+1 > Content-Length: 372
 1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
 1 > Connection: Keep-Alive
 1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
 1 > Accept-Encoding: gzip,deflate
-{"process_type_id":3,"process_id":"1abd76c2-7f09-4103-ba90-660417f00812","tramites":[{"numero_tramite":1,"tipo_tramite":"Tramites de trabajadores -- uuid","estado_tramite":"APROBADO","documentos":[{"tipo_documento":"Formulario de afiliación y novedades de trabajadores-uuid","fecha_clasificacion":"2024-10-01T10:00:00Z","fecha_indexacion":"2024-10-01T10:00:00Z","datos":[{"campos_ilegibles":[]}],"posiciones":{},"scoring":{"tiplogia_scoring":95.8},"paginas":[{"page_number":1,"encoding":"","file_name":"documento1_page1.png","url":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba.png"},{"page_number":2,"encoding":"","file_name":"documento1_page2.png","url":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.png"}],"archivo_agrupado":{"encoding":"","file_name":"DOCUMENTO_IDENTIFICACION_AFILIADO.pdf","url":"FTP:RUTA\/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf"},"documento_ilegible":false},{"tipo_documento":"Documento de identidad - uuid","fecha_clasificacion":"2024-10-01T10:00:00Z","fecha_indexacion":"2024-10-01T10:00:00Z","datos":[{"datos_identificacion":{"di_primer_nombre":"JUAN","segundo_nombre":"CARLOS","primer_apellido":"PEREZ","segundo_apellido":"LOPEZ","tipo_identificacion":"CC","di_numero_identificacion":"1234567890","fecha_nacimiento":"1995-08-12","nacionalidad":"CO","genero":"M","campos_ilegibles":["di_primer_nombre","di_numero_identificacion"]}}],"posiciones":{},"scoring":{"datos_identificacion_scoring":{"tiplogia_scoring":98.2}},"paginas":[{"page_number":1,"encoding":"","file_name":"documento3_page3.png","url":"https:\/\/example.com\/documento3_page3.png"}],"archivo_agrupado":{"encoding":"","file_name":"DOCUMENTO_IDENTIFICACION_AFILIADO.pdf","url":"https:\/\/example.com\/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf"},"documento_ilegible":false}]}]}
+{"process_id":"65c203fc-28d0-4496-af6f-df9be5ed5f33","remitente":"jonhjar.guerrero@e-capture.io","email_asunto":"","email_cuerpo":"","fecha_recepcion":"2025-10-09T14:04:05Z","process_type_id":3,"archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
 
-14:06:10.857 [main] DEBUG com.intuit.karate - response time in milliseconds: 564
+18:57:56.621 [main] DEBUG com.intuit.karate - response time in milliseconds: 409
 1 < 201
-1 < Date: Fri, 31 Oct 2025 19:06:10 GMT
+1 < Date: Tue, 04 Nov 2025 23:57:56 GMT
 1 < Content-Type: application/json; charset=utf-8
-1 < Transfer-Encoding: chunked
+1 < Content-Length: 163
 1 < Connection: keep-alive
-{"data":{"process_type_id":3,"process_id":"1abd76c2-7f09-4103-ba90-660417f00812","tramites":[{"numero_tramite":1,"tipo_tramite":"Tramites de trabajadores -- uuid","estado_tramite":"APROBADO","documentos":[{"tipo_documento":"Formulario de afiliación y novedades de trabajadores-uuid","fecha_clasificacion":"2024-10-01T10:00:00Z","fecha_indexacion":"2024-10-01T10:00:00Z","datos":[{}],"posiciones":{"tipo_aportante":{},"datos_empleador_position":{"representante_legal_position":{},"persona_contacto_caja_position":{}},"responsable_portal_position":{},"firmas_empleador_position":{}},"scoring":{"tiplogia_scoring":95.8,"tipo_aportante_scoring":{},"datos_empleador_scoring":{"representante_legal_scoring":{},"persona_contacto_caja_scoring":{}},"responsable_portal_scoring":{},"firmas_empleador_scoring":{}},"paginas":[{"page_number":1,"file_name":"documento1_page1.png","url":"/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba.png"},{"page_number":2,"file_name":"documento1_page2.png","url":"/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba_2.png"}],"archivo_agrupado":{"file_name":"DOCUMENTO_IDENTIFICACION_AFILIADO.pdf","url":"FTP:RUTA/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf"},"documento_ilegible":false},{"tipo_documento":"Documento de identidad - uuid","fecha_clasificacion":"2024-10-01T10:00:00Z","fecha_indexacion":"2024-10-01T10:00:00Z","datos":[{"datos_identificacion":{"segundo_nombre":"CARLOS","primer_apellido":"PEREZ","segundo_apellido":"LOPEZ","tipo_identificacion":"CC","fecha_nacimiento":"1995-08-12","nacionalidad":"CO","genero":"M","campos_ilegibles":["di_primer_nombre","di_numero_identificacion"]}}],"posiciones":{"tipo_aportante":{},"datos_empleador_position":{"representante_legal_position":{},"persona_contacto_caja_position":{}},"responsable_portal_position":{},"firmas_empleador_position":{}},"scoring":{"datos_identificacion_scoring":{"tiplogia_scoring":98.2},"tipo_aportante_scoring":{},"datos_empleador_scoring":{"representante_legal_scoring":{},"persona_contacto_caja_scoring":{}},"responsable_portal_scoring":{},"firmas_empleador_scoring":{}},"paginas":[{"page_number":1,"file_name":"documento3_page3.png","url":"https://example.com/documento3_page3.png"}],"archivo_agrupado":{"file_name":"DOCUMENTO_IDENTIFICACION_AFILIADO.pdf","url":"https://example.com/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf"},"documento_ilegible":false}]}]}}
-
-14:06:10.862 [main] INFO  com.intuit.karate - [print] {
-  "data": {
-    "process_type_id": 3,
-    "process_id": "1abd76c2-7f09-4103-ba90-660417f00812",
-    "tramites": [
-      {
-        "numero_tramite": 1,
-        "tipo_tramite": "Tramites de trabajadores -- uuid",
-        "estado_tramite": "APROBADO",
-        "documentos": [
-          {
-            "tipo_documento": "Formulario de afiliación y novedades de trabajadores-uuid",
-            "fecha_clasificacion": "2024-10-01T10:00:00Z",
-            "fecha_indexacion": "2024-10-01T10:00:00Z",
-            "datos": [
-              {
-              }
-            ],
-            "posiciones": {
-              "tipo_aportante": {
-              },
-              "datos_empleador_position": {
-                "representante_legal_position": {
-                },
-                "persona_contacto_caja_position": {
-                }
-              },
-              "responsable_portal_position": {
-              },
-              "firmas_empleador_position": {
-              }
-            },
-            "scoring": {
-              "tiplogia_scoring": 95.8,
-              "tipo_aportante_scoring": {
-              },
-              "datos_empleador_scoring": {
-                "representante_legal_scoring": {
-                },
-                "persona_contacto_caja_scoring": {
-                }
-              },
-              "responsable_portal_scoring": {
-              },
-              "firmas_empleador_scoring": {
-              }
-            },
-            "paginas": [
-              {
-                "page_number": 1,
-                "file_name": "documento1_page1.png",
-                "url": "/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba.png"
-              },
-              {
-                "page_number": 2,
-                "file_name": "documento1_page2.png",
-                "url": "/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba_2.png"
-              }
-            ],
-            "archivo_agrupado": {
-              "file_name": "DOCUMENTO_IDENTIFICACION_AFILIADO.pdf",
-              "url": "FTP:RUTA/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf"
-            },
-            "documento_ilegible": false
-          },
-          {
-            "tipo_documento": "Documento de identidad - uuid",
-            "fecha_clasificacion": "2024-10-01T10:00:00Z",
-            "fecha_indexacion": "2024-10-01T10:00:00Z",
-            "datos": [
-              {
-                "datos_identificacion": {
-                  "segundo_nombre": "CARLOS",
-                  "primer_apellido": "PEREZ",
-                  "segundo_apellido": "LOPEZ",
-                  "tipo_identificacion": "CC",
-                  "fecha_nacimiento": "1995-08-12",
-                  "nacionalidad": "CO",
-                  "genero": "M",
-                  "campos_ilegibles": [
-                    "di_primer_nombre",
-                    "di_numero_identificacion"
-                  ]
-                }
-              }
-            ],
-            "posiciones": {
-              "tipo_aportante": {
-              },
-              "datos_empleador_position": {
-                "representante_legal_position": {
-                },
-                "persona_contacto_caja_position": {
-                }
-              },
-              "responsable_portal_position": {
-              },
-              "firmas_empleador_position": {
-              }
-            },
-            "scoring": {
-              "datos_identificacion_scoring": {
-                "tiplogia_scoring": 98.2
-              },
-              "tipo_aportante_scoring": {
-              },
-              "datos_empleador_scoring": {
-                "representante_legal_scoring": {
-                },
-                "persona_contacto_caja_scoring": {
-                }
-              },
-              "responsable_portal_scoring": {
-              },
-              "firmas_empleador_scoring": {
-              }
-            },
-            "paginas": [
-              {
-                "page_number": 1,
-                "file_name": "documento3_page3.png",
-                "url": "https://example.com/documento3_page3.png"
-              }
-            ],
-            "archivo_agrupado": {
-              "file_name": "DOCUMENTO_IDENTIFICACION_AFILIADO.pdf",
-              "url": "https://example.com/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf"
-            },
-            "documento_ilegible": false
-          }
-        ]
-      }
-    ]
-  }
-}
- 
----------------------------------------------------------
-feature: classpath:conduitApp/feature/Processcomplet.feature
-scenarios:  1 | passed:  1 | failed:  0 | time: 2.1068
----------------------------------------------------------
-
-Karate version: 1.5.0
-======================================================
-elapsed:   6.15 | threads:    1 | thread time: 2.11 
-features:     1 | skipped:    0 | efficiency: 0.34
-scenarios:    1 | passed:     1 | failed: 0
-======================================================
-
-HTML report: (paste into browser to view) | Karate version: 1.5.0
-file:///C:/Users/sandro%20v%20r/OneDrive%20-%20Universidad%20Nacional%20Agraria%20de%20la%20Selva/Desktop/selenium-eatch%20KARATE%20DSL/KARATE-ECATCH/target/karate-reports/karate-summary.html
-===================================================================
+{"data":{"id":201,"process_id":"65c203fc-28d0-4496-af6f-df9be5ed5f33","created_at":"2025-11-04T23:57:56.684506096Z","updated_at":"2025-11-04T23:57:56.684506096Z"}}
 
 ]]></system-out>
   </testcase>
-  <testcase name="testParallel" classname="conduitApp.ConduitTest" time="3.923">
-    <system-out><![CDATA[14:06:13.093 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
-14:06:13.098 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1761937573094
-14:06:13.114 [main] INFO  com.intuit.karate - karate.env system property was: null 
-14:06:13.122 [main] INFO  com.intuit.karate - >> lock acquired, begin callonce: read('classpath:Helpers/Authentificacion.feature')
-14:06:13.138 [main] DEBUG com.intuit.karate - request:
+  <testcase name="[2:27] P-06 Enviar Recepcion de tramites (esenario Invalido atributo process_id vacio)" classname="conduitApp/feature/ProcesStared" time="0.32">
+    <system-out><![CDATA[18:57:56.647 [main] INFO  com.intuit.karate - karate.env system property was: null 
+18:57:56.649 [main] INFO  com.intuit.karate - UUID generado globalmente: 4ef64803-9700-4903-9419-e4d6aaf9ab75 
+18:57:56.665 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMGVjYWMyNTEtMzdkZC00NWQwLTkxOWEtMzkyNDYyMDRiZjgwIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY3NiwiaXNzIjoiRWNhdGNoLUJQTSJ9.T_G5u3KHTIWqsLMXMkXYK3IWo6PX-05AlIxNnkYdA2byC4PA1NYM9aOpoI7l0eEi2GIvoniLe5zCGX6HBbIvS4x1e8T-_n0XZStsp5m2CxbHkcXYedHlqVjVodMlzd_6_aQF_FymWFDgE4EEQXeA-cmuv3j5FFwjYiOV3f1RrqM
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 336
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"","remitente":"jonhjar.guerrero@e-capture.io","email_asunto":"","email_cuerpo":"","fecha_recepcion":"2025-10-09T14:04:05Z","process_type_id":3,"archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:57:56.957 [main] DEBUG com.intuit.karate - response time in milliseconds: 290
+1 < 400
+1 < Date: Tue, 04 Nov 2025 23:57:57 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 63
+1 < Connection: keep-alive
+{"detail":"invalid UUID length: 0","error":"payload inválido"}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[3:34] P-05 Enviar Recepcion de tramites (esenario Invalido atributo process_id duplicado)" classname="conduitApp/feature/ProcesStared" time="0.314">
+    <system-out><![CDATA[18:57:56.964 [main] INFO  com.intuit.karate - karate.env system property was: null 
+18:57:56.966 [main] INFO  com.intuit.karate - UUID generado globalmente: bec650ce-d8bc-4410-9ae9-b9f311ff11c5 
+18:57:56.975 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMGVjYWMyNTEtMzdkZC00NWQwLTkxOWEtMzkyNDYyMDRiZjgwIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY3NiwiaXNzIjoiRWNhdGNoLUJQTSJ9.T_G5u3KHTIWqsLMXMkXYK3IWo6PX-05AlIxNnkYdA2byC4PA1NYM9aOpoI7l0eEi2GIvoniLe5zCGX6HBbIvS4x1e8T-_n0XZStsp5m2CxbHkcXYedHlqVjVodMlzd_6_aQF_FymWFDgE4EEQXeA-cmuv3j5FFwjYiOV3f1RrqM
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 372
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"d922b551-0c0a-443f-8853-3cd9e980eec7","remitente":"jonhjar.guerrero@e-capture.io","email_asunto":"","email_cuerpo":"","fecha_recepcion":"2025-10-09T14:04:05Z","process_type_id":3,"archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:57:57.272 [main] DEBUG com.intuit.karate - response time in milliseconds: 296
+1 < 409
+1 < Date: Tue, 04 Nov 2025 23:57:57 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 171
+1 < Connection: keep-alive
+{"detail":"process_id duplicado: ERROR: duplicate key value violates unique constraint \"process_started_process_id_key\" (SQLSTATE 23505)","error":"process_id ya existe"}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[4:40] P-07 Enviar Recepcion de tramites (esenario Invalido atributo remitente formato incorrecto)" classname="conduitApp/feature/ProcesStared" time="0.323">
+    <system-out><![CDATA[18:57:57.279 [main] INFO  com.intuit.karate - karate.env system property was: null 
+18:57:57.280 [main] INFO  com.intuit.karate - UUID generado globalmente: 78f4dc0b-8750-4b73-aa1b-01cb96cf6e07 
+18:57:57.290 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMGVjYWMyNTEtMzdkZC00NWQwLTkxOWEtMzkyNDYyMDRiZjgwIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY3NiwiaXNzIjoiRWNhdGNoLUJQTSJ9.T_G5u3KHTIWqsLMXMkXYK3IWo6PX-05AlIxNnkYdA2byC4PA1NYM9aOpoI7l0eEi2GIvoniLe5zCGX6HBbIvS4x1e8T-_n0XZStsp5m2CxbHkcXYedHlqVjVodMlzd_6_aQF_FymWFDgE4EEQXeA-cmuv3j5FFwjYiOV3f1RrqM
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 373
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"d922b551-0c0a-443f-8853-3cd9e980eec7","remitente":"jonhjar.guerreroe-capture.io\"","email_asunto":"","email_cuerpo":"","fecha_recepcion":"2025-10-09T14:04:05Z","process_type_id":3,"archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:57:57.596 [main] DEBUG com.intuit.karate - response time in milliseconds: 304
+1 < 400
+1 < Date: Tue, 04 Nov 2025 23:57:57 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 148
+1 < Connection: keep-alive
+{"detail":"Key: 'CreateProcessStartRequest.Remitente' Error:Field validation for 'Remitente' failed on the 'email' tag","error":"payload inválido"}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[5:47] P-08 Enviar Recepcion de tramites (esenario Invalido atributo remitente vacio)" classname="conduitApp/feature/ProcesStared" time="0.326">
+    <system-out><![CDATA[18:57:57.609 [main] INFO  com.intuit.karate - karate.env system property was: null 
+18:57:57.612 [main] INFO  com.intuit.karate - UUID generado globalmente: c0900fc4-c2a9-4453-901c-31a2c378fd36 
+18:57:57.624 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMGVjYWMyNTEtMzdkZC00NWQwLTkxOWEtMzkyNDYyMDRiZjgwIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY3NiwiaXNzIjoiRWNhdGNoLUJQTSJ9.T_G5u3KHTIWqsLMXMkXYK3IWo6PX-05AlIxNnkYdA2byC4PA1NYM9aOpoI7l0eEi2GIvoniLe5zCGX6HBbIvS4x1e8T-_n0XZStsp5m2CxbHkcXYedHlqVjVodMlzd_6_aQF_FymWFDgE4EEQXeA-cmuv3j5FFwjYiOV3f1RrqM
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 343
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"d922b551-0c0a-443f-8853-3cd9e980eec7","remitente":"","email_asunto":"","email_cuerpo":"","fecha_recepcion":"2025-10-09T14:04:05Z","process_type_id":3,"archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:57:57.924 [main] DEBUG com.intuit.karate - response time in milliseconds: 299
+1 < 400
+1 < Date: Tue, 04 Nov 2025 23:57:58 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 148
+1 < Connection: keep-alive
+{"detail":"Key: 'CreateProcessStartRequest.Remitente' Error:Field validation for 'Remitente' failed on the 'email' tag","error":"payload inválido"}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[6:54] p-09 Enviar Recepcion de tramites (esenario Invalido atributo fecha_recepcion formato incorrecto)" classname="conduitApp/feature/ProcesStared" time="0.32">
+    <system-out><![CDATA[18:57:57.930 [main] INFO  com.intuit.karate - karate.env system property was: null 
+18:57:57.931 [main] INFO  com.intuit.karate - UUID generado globalmente: c96950f4-36e9-4f73-9067-28dfdd6082d7 
+18:57:57.939 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMGVjYWMyNTEtMzdkZC00NWQwLTkxOWEtMzkyNDYyMDRiZjgwIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY3NiwiaXNzIjoiRWNhdGNoLUJQTSJ9.T_G5u3KHTIWqsLMXMkXYK3IWo6PX-05AlIxNnkYdA2byC4PA1NYM9aOpoI7l0eEi2GIvoniLe5zCGX6HBbIvS4x1e8T-_n0XZStsp5m2CxbHkcXYedHlqVjVodMlzd_6_aQF_FymWFDgE4EEQXeA-cmuv3j5FFwjYiOV3f1RrqM
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 364
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"d922b551-0c0a-443f-8853-3cd9e980eec7","remitente":"jonhjar.guerrero@e-capture.io","email_asunto":"","email_cuerpo":"","fecha_recepcion":"209202...-21","process_type_id":3,"archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:57:58.245 [main] DEBUG com.intuit.karate - response time in milliseconds: 306
+1 < 400
+1 < Date: Tue, 04 Nov 2025 23:57:58 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 139
+1 < Connection: keep-alive
+{"detail":"parsing time \"209202...-21\" as \"2006-01-02T15:04:05Z07:00\": cannot parse \"02...-21\" as \"-\"","error":"payload inválido"}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[7:61] P-10 Enviar Recepcion de tramites (esenario Invalido atributo fecha_recepcion vacio)" classname="conduitApp/feature/ProcesStared" time="0.307">
+    <system-out><![CDATA[18:57:58.253 [main] INFO  com.intuit.karate - karate.env system property was: null 
+18:57:58.254 [main] INFO  com.intuit.karate - UUID generado globalmente: 5ae54fd0-00ea-4179-9c2a-161d18861139 
+18:57:58.259 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMGVjYWMyNTEtMzdkZC00NWQwLTkxOWEtMzkyNDYyMDRiZjgwIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY3NiwiaXNzIjoiRWNhdGNoLUJQTSJ9.T_G5u3KHTIWqsLMXMkXYK3IWo6PX-05AlIxNnkYdA2byC4PA1NYM9aOpoI7l0eEi2GIvoniLe5zCGX6HBbIvS4x1e8T-_n0XZStsp5m2CxbHkcXYedHlqVjVodMlzd_6_aQF_FymWFDgE4EEQXeA-cmuv3j5FFwjYiOV3f1RrqM
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 352
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"d922b551-0c0a-443f-8853-3cd9e980eec7","remitente":"jonhjar.guerrero@e-capture.io","email_asunto":"","email_cuerpo":"","fecha_recepcion":"","process_type_id":3,"archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:57:58.553 [main] DEBUG com.intuit.karate - response time in milliseconds: 292
+1 < 400
+1 < Date: Tue, 04 Nov 2025 23:57:58 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 122
+1 < Connection: keep-alive
+{"detail":"parsing time \"\" as \"2006-01-02T15:04:05Z07:00\": cannot parse \"\" as \"2006\"","error":"payload inválido"}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[8:68] p-11 Enviar Recepcion de tramites (esenario Invalido atributo process_type_id formato incorrecto)" classname="conduitApp/feature/ProcesStared" time="0.309">
+    <system-out><![CDATA[18:57:58.558 [main] INFO  com.intuit.karate - karate.env system property was: null 
+18:57:58.559 [main] INFO  com.intuit.karate - UUID generado globalmente: d8d08d41-7e77-46e7-a0e0-08cff339d04a 
+18:57:58.565 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMGVjYWMyNTEtMzdkZC00NWQwLTkxOWEtMzkyNDYyMDRiZjgwIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY3NiwiaXNzIjoiRWNhdGNoLUJQTSJ9.T_G5u3KHTIWqsLMXMkXYK3IWo6PX-05AlIxNnkYdA2byC4PA1NYM9aOpoI7l0eEi2GIvoniLe5zCGX6HBbIvS4x1e8T-_n0XZStsp5m2CxbHkcXYedHlqVjVodMlzd_6_aQF_FymWFDgE4EEQXeA-cmuv3j5FFwjYiOV3f1RrqM
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 376
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"d922b551-0c0a-443f-8853-3cd9e980eec7","remitente":"jonhjar.guerrero@e-capture.io","email_asunto":"","email_cuerpo":"","fecha_recepcion":"2025-10-09T14:04:05Z","process_type_id":"ABC","archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:57:58.863 [main] DEBUG com.intuit.karate - response time in milliseconds: 298
+1 < 400
+1 < Date: Tue, 04 Nov 2025 23:57:58 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 147
+1 < Connection: keep-alive
+{"detail":"json: cannot unmarshal string into Go struct field CreateProcessStartRequest.process_type_id of type int16","error":"payload inválido"}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[9:75] P-12 Enviar Recepcion de tramites (esenario Invalido atributo process_type_id vacio)" classname="conduitApp/feature/ProcesStared" time="0.315">
+    <system-out><![CDATA[18:57:58.871 [main] INFO  com.intuit.karate - karate.env system property was: null 
+18:57:58.872 [main] INFO  com.intuit.karate - UUID generado globalmente: 360376e8-281d-4d26-a65a-8d79bb4a8e83 
+18:57:58.879 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMGVjYWMyNTEtMzdkZC00NWQwLTkxOWEtMzkyNDYyMDRiZjgwIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY3NiwiaXNzIjoiRWNhdGNoLUJQTSJ9.T_G5u3KHTIWqsLMXMkXYK3IWo6PX-05AlIxNnkYdA2byC4PA1NYM9aOpoI7l0eEi2GIvoniLe5zCGX6HBbIvS4x1e8T-_n0XZStsp5m2CxbHkcXYedHlqVjVodMlzd_6_aQF_FymWFDgE4EEQXeA-cmuv3j5FFwjYiOV3f1RrqM
+1 > Content-Type: text/plain; charset=UTF-8
+1 > Content-Length: 17
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+$.process_type_id
+
+18:57:59.180 [main] DEBUG com.intuit.karate - response time in milliseconds: 301
+1 < 400
+1 < Date: Tue, 04 Nov 2025 23:57:59 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 93
+1 < Connection: keep-alive
+{"detail":"invalid character '$' looking for beginning of value","error":"payload inválido"}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[10:89] P-23 Validar Token formato incorrecto" classname="conduitApp/feature/ProcesStared" time="0.306">
+    <system-out><![CDATA[18:57:59.188 [main] INFO  com.intuit.karate - karate.env system property was: null 
+18:57:59.189 [main] INFO  com.intuit.karate - UUID generado globalmente: 0ded212b-d297-45c1-a3b4-4b466e461b51 
+18:57:59.195 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJc2ssss
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 372
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"d922b551-0c0a-443f-8853-3cd9e980eec7","remitente":"jonhjar.guerrero@e-capture.io","email_asunto":"","email_cuerpo":"","fecha_recepcion":"2025-10-09T14:04:05Z","process_type_id":3,"archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:57:59.485 [main] DEBUG com.intuit.karate - response time in milliseconds: 287
+1 < 401
+1 < Date: Tue, 04 Nov 2025 23:57:59 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 129
+1 < Connection: keep-alive
+1 < Www-Authenticate: Bearer realm="api", error="invalid_token", error_description="Token invÃ¡lido: token is malformed: token contains an invalid number of segments"
+{"error":"invalid_token","error_description":"Token inválido: token is malformed: token contains an invalid number of segments"}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[11:96] P-24 Validar Token vacío" classname="conduitApp/feature/ProcesStared" time="1.398">
+    <system-out><![CDATA[18:57:59.492 [main] INFO  com.intuit.karate - karate.env system property was: null 
+18:57:59.494 [main] INFO  com.intuit.karate - UUID generado globalmente: a341598f-dd08-40aa-a204-d3852c7ad343 
+18:57:59.499 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer 
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 372
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"d922b551-0c0a-443f-8853-3cd9e980eec7","remitente":"jonhjar.guerrero@e-capture.io","email_asunto":"","email_cuerpo":"","fecha_recepcion":"2025-10-09T14:04:05Z","process_type_id":3,"archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:57:59.799 [main] DEBUG com.intuit.karate - response time in milliseconds: 300
+1 < 401
+1 < Date: Tue, 04 Nov 2025 23:57:59 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 68
+1 < Connection: keep-alive
+1 < Www-Authenticate: Bearer realm="api", error="invalid_request", error_description="Falta token Bearer"
+{"error":"invalid_request","error_description":"Falta token Bearer"}
+
+---------------------------------------------------------
+feature: classpath:conduitApp/feature/ProcesStared.feature
+scenarios: 11 | passed: 11 | failed:  0 | time: 4.5470
+---------------------------------------------------------
+
+]]></system-out>
+  </testcase>
+  <testcase name="testParallel" classname="conduitApp.ConduitTest" time="11.431">
+    <system-out><![CDATA[18:58:01.260 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+18:58:01.265 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1762300681261
+18:58:01.267 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+18:58:01.275 [main] INFO  com.intuit.karate - karate.env system property was: null 
+18:58:01.277 [main] INFO  com.intuit.karate - UUID generado globalmente: 8125f42e-832a-4fb7-8a76-95f353bae03f 
+18:58:01.283 [main] INFO  com.intuit.karate - >> lock acquired, begin callonce: read('classpath:conduitApp/feature/ProcesStared.feature')
+18:58:01.291 [main] INFO  com.intuit.karate - >> lock acquired, begin callonce: read('classpath:Helpers/Authentificacion.feature')
+18:58:01.297 [main] DEBUG com.intuit.karate - request:
 1 > POST https://ec-qa-colsubsidio-auth.ecatchbpm.com/api/v7/auth
 1 > Content-Type: application/json; charset=UTF-8
 1 > Content-Length: 433
@@ -429,343 +369,612 @@ file:///C:/Users/sandro%20v%20r/OneDrive%20-%20Universidad%20Nacional%20Agraria%
 1 > Accept-Encoding: gzip,deflate
 {"id":"bnUpHXfAL9O0Xrj50t624Lxgfm7UHDkRAe2EeB9kC2FwoW72jRjaZHVfmqwGtPgHE270eSdJYzYCT6kCUPfcwriVcPAUTpjDkg1SP7+ihZn9HdmeXoUyB\/pJIvheNiaRJ5R4xXM0s5NgzU48w6NmqkN6NtU+wGJB3Z\/vLkvN5fY=","password":"iSafIfAUsLdIq2sgVik6dSh2WNkoCebPIJMi\/1TpLPqBkSpVbeQ3aWteBrGG9VUKcIAIi7tTpCAWzis1e+YMyQMf8NJhvn756M6Yod3Y1CBwGQc38lu11ZDpwXDdI6bMux6Hq\/fPq5qvtkigpBy4n3yRLjKndULqCO8mmiar6SU=","client_id":9926,"host_name":"hostname","domain":"\/tramites"}
 
-14:06:13.712 [main] DEBUG com.intuit.karate - response time in milliseconds: 573
+18:58:02.103 [main] DEBUG com.intuit.karate - response time in milliseconds: 804
 1 < 200
-1 < Date: Fri, 31 Oct 2025 19:06:13 GMT
+1 < Date: Tue, 04 Nov 2025 23:58:02 GMT
 1 < Content-Type: application/json
 1 < Content-Length: 1536
 1 < Connection: keep-alive
 1 < Vary: Origin
 1 < Access-Control-Allow-Origin: 
 1 < Access-Control-Allow-Credentials: true
-{"error":false,"data":{"access_token":"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiZjg5MzE0ODctZjQzOS00MTJiLWFkNmQtY2YyODc0YTc4OTlkIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjIzNzU3MywiaXNzIjoiRWNhdGNoLUJQTSJ9.RAkSIXbIoN-boSz6JhQyNgiYgzxRS4l0XLU3S5TTQ_hyh-RwZwp_5zkGqvrQOvmIpBskRmdCIuH6tS5j5ohboxH6QD5QxkKl2vBXeAijDEJ2UyD-GgN5xvtbY0VkjRNo-yfa16zQmZDEnqb1IfVR93-15PI0KOWNc4C2FPVd4tY","refresh_token":"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiY2xpZW50X2lkIjo5OTI2LCJyZWFsX2lwIjoiMjAuMC4zLjE0IiwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImRvbWFpbiI6Ii90cmFtaXRlcyIsImV4cCI6MTc2MjAwOTU3MywiaXNzIjoiRWNhdGNoLUJQTSJ9.j_XzVpcdizeAfzezCMa5f8NuSYwN8c961G0_wOnhFq3lk5rj8HHS1tg7on8yW12CP2SQreteW2q7XWNIgWqvuRqpaAJGuLG_gCmzP7oZmDsHs4apTE1CLC2S-7MWuQa6UFVgL0RT7ZxaJ43wOfc8PbXGOqmxUuNsrzOfY0-LppE"},"code":29,"type":"1","msg":"Procesado correctamente"}
+{"error":false,"data":{"access_token":"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiZDIyOThiZGYtZDU5ZC00YjFmLWEwY2MtOWUwZGMxZThiZTJkIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4MiwiaXNzIjoiRWNhdGNoLUJQTSJ9.See2-ymcVNcDdzT_Si4x5eiMDd4RWYBzmyB0tDl5wq3WI4q5q3iqY0S2-1zkXMy4-HAXc6kvR-f-4dmMb3ThXMUgc6PLJt9kVlfbK1e0_ljG4jBLuBlpq_-DMoAV28sa-yACbyi6wddubNnY1dytSTZeASF-y_6wONiZ2J2CW_s","refresh_token":"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiY2xpZW50X2lkIjo5OTI2LCJyZWFsX2lwIjoiMjAuMC4zLjE0IiwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImRvbWFpbiI6Ii90cmFtaXRlcyIsImV4cCI6MTc2MjM3MjY4MiwiaXNzIjoiRWNhdGNoLUJQTSJ9.TK2cEPfSD4r2bxKGG56gUAFMYwErSenJSDjcb9UKDQxlWLfaVKDtYvxsuin3kPRnXzXWnDwy45ijbAXLB2zAxd-Kh02kOsAZXdcFYmOXaxdpQURLxWC8PqDTV6Tq85iohUAGTY8ucq8CMQwFDTXRy0-KKnr4DZaMNAgT_vZ8BPk"},"code":29,"type":"1","msg":"Procesado correctamente"}
 
-14:06:13.726 [main] INFO  com.intuit.karate - [print] Token generado: eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiZjg5MzE0ODctZjQzOS00MTJiLWFkNmQtY2YyODc0YTc4OTlkIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjIzNzU3MywiaXNzIjoiRWNhdGNoLUJQTSJ9.RAkSIXbIoN-boSz6JhQyNgiYgzxRS4l0XLU3S5TTQ_hyh-RwZwp_5zkGqvrQOvmIpBskRmdCIuH6tS5j5ohboxH6QD5QxkKl2vBXeAijDEJ2UyD-GgN5xvtbY0VkjRNo-yfa16zQmZDEnqb1IfVR93-15PI0KOWNc4C2FPVd4tY 
-14:06:13.727 [main] INFO  com.intuit.karate - << lock released, cached callonce: read('classpath:Helpers/Authentificacion.feature')
-14:06:13.741 [main] INFO  com.intuit.karate - [print] {
-  "process_type_id": 3,
-  "process_id": "1abd76c2-7f09-4103-ba90-660417f00812",
-  "tramites": [
-    {
-      "numero_tramite": 1,
-      "tipo_tramite": "Tramites de trabajadores -- uuid",
-      "estado_tramite": "APROBADO",
-      "documentos": [
-        {
-          "tipo_documento": "Formulario de afiliación y novedades de trabajadores-uuid",
-          "fecha_clasificacion": "2024-10-01T10:00:00Z",
-          "fecha_indexacion": "2024-10-01T10:00:00Z",
-          "datos": [
-            {
-              "campos_ilegibles": [
-              ]
-            }
-          ],
-          "posiciones": {
-          },
-          "scoring": {
-            "tiplogia_scoring": 95.8
-          },
-          "paginas": [
-            {
-              "page_number": 1,
-              "encoding": "",
-              "file_name": "documento1_page1.png",
-              "url": "/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba.png"
-            },
-            {
-              "page_number": 2,
-              "encoding": "",
-              "file_name": "documento1_page2.png",
-              "url": "/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba_2.png"
-            }
-          ],
-          "archivo_agrupado": {
-            "encoding": "",
-            "file_name": "DOCUMENTO_IDENTIFICACION_AFILIADO.pdf",
-            "url": "FTP:RUTA/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf"
-          },
-          "documento_ilegible": false
-        },
-        {
-          "tipo_documento": "Documento de identidad - uuid",
-          "fecha_clasificacion": "2024-10-01T10:00:00Z",
-          "fecha_indexacion": "2024-10-01T10:00:00Z",
-          "datos": [
-            {
-              "datos_identificacion": {
-                "di_primer_nombre": "JUAN",
-                "segundo_nombre": "CARLOS",
-                "primer_apellido": "PEREZ",
-                "segundo_apellido": "LOPEZ",
-                "tipo_identificacion": "CC",
-                "di_numero_identificacion": "1234567890",
-                "fecha_nacimiento": "1995-08-12",
-                "nacionalidad": "CO",
-                "genero": "M",
-                "campos_ilegibles": [
-                  "di_primer_nombre",
-                  "di_numero_identificacion"
-                ]
-              }
-            }
-          ],
-          "posiciones": {
-          },
-          "scoring": {
-            "datos_identificacion_scoring": {
-              "tiplogia_scoring": 98.2
-            }
-          },
-          "paginas": [
-            {
-              "page_number": 1,
-              "encoding": "",
-              "file_name": "documento3_page3.png",
-              "url": "https://example.com/documento3_page3.png"
-            }
-          ],
-          "archivo_agrupado": {
-            "encoding": "",
-            "file_name": "DOCUMENTO_IDENTIFICACION_AFILIADO.pdf",
-            "url": "https://example.com/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf"
-          },
-          "documento_ilegible": false
-        }
-      ]
-    }
-  ]
-}
- 
-14:06:13.744 [main] INFO  com.intuit.karate - [print] {
-  "data": {
-    "process_type_id": "#number",
-    "process_id": "#string",
-    "tramites": [
-      {
-        "numero_tramite": "#number",
-        "tipo_tramite": "#string",
-        "estado_tramite": "#string",
-        "documentos": [
-          {
-            "tipo_documento": "#string",
-            "fecha_clasificacion": "#string",
-            "fecha_indexacion": "#string",
-            "datos": "#[]",
-            "posiciones": {
-              "tipo_aportante": {
-              },
-              "datos_empleador_position": {
-                "representante_legal_position": {
-                },
-                "persona_contacto_caja_position": {
-                }
-              },
-              "responsable_portal_position": {
-              },
-              "firmas_empleador_position": {
-              }
-            },
-            "scoring": {
-              "tiplogia_scoring": "#number",
-              "tipo_aportante_scoring": {
-              },
-              "datos_empleador_scoring": {
-                "representante_legal_scoring": {
-                },
-                "persona_contacto_caja_scoring": {
-                }
-              },
-              "responsable_portal_scoring": {
-              },
-              "firmas_empleador_scoring": {
-              }
-            },
-            "paginas": [
-              {
-                "page_number": "#number",
-                "file_name": "#string",
-                "url": "#string"
-              }
-            ],
-            "archivo_agrupado": {
-              "file_name": "#string",
-              "url": "#string"
-            },
-            "documento_ilegible": "#boolean"
-          }
-        ]
-      }
-    ]
-  }
-}
- 
-14:06:13.748 [main] DEBUG com.intuit.karate - request:
+18:58:02.104 [main] INFO  com.intuit.karate - << lock released, cached callonce: read('classpath:Helpers/Authentificacion.feature')
+18:58:02.108 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiZDIyOThiZGYtZDU5ZC00YjFmLWEwY2MtOWUwZGMxZThiZTJkIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4MiwiaXNzIjoiRWNhdGNoLUJQTSJ9.See2-ymcVNcDdzT_Si4x5eiMDd4RWYBzmyB0tDl5wq3WI4q5q3iqY0S2-1zkXMy4-HAXc6kvR-f-4dmMb3ThXMUgc6PLJt9kVlfbK1e0_ljG4jBLuBlpq_-DMoAV28sa-yACbyi6wddubNnY1dytSTZeASF-y_6wONiZ2J2CW_s
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 372
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"8125f42e-832a-4fb7-8a76-95f353bae03f","remitente":"jonhjar.guerrero@e-capture.io","email_asunto":"","email_cuerpo":"","fecha_recepcion":"2025-10-09T14:04:05Z","process_type_id":3,"archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:58:02.448 [main] DEBUG com.intuit.karate - response time in milliseconds: 339
+1 < 201
+1 < Date: Tue, 04 Nov 2025 23:58:02 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 163
+1 < Connection: keep-alive
+{"data":{"id":203,"process_id":"8125f42e-832a-4fb7-8a76-95f353bae03f","created_at":"2025-11-04T23:58:02.481408474Z","updated_at":"2025-11-04T23:58:02.481408474Z"}}
+
+18:58:02.453 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'uuidUsado' with new value: myId
+18:58:02.453 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'authToken2' with new value: callonce read('classpath:Helpers/Authentificacion.feature')
+18:58:02.454 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'accessToken' with new value: authToken2.authToken
+18:58:02.455 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'requestBody' with new value: read('classpath:Helpers/Data/Request/processStared.json')
+18:58:02.457 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiZDIyOThiZGYtZDU5ZC00YjFmLWEwY2MtOWUwZGMxZThiZTJkIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4MiwiaXNzIjoiRWNhdGNoLUJQTSJ9.See2-ymcVNcDdzT_Si4x5eiMDd4RWYBzmyB0tDl5wq3WI4q5q3iqY0S2-1zkXMy4-HAXc6kvR-f-4dmMb3ThXMUgc6PLJt9kVlfbK1e0_ljG4jBLuBlpq_-DMoAV28sa-yACbyi6wddubNnY1dytSTZeASF-y_6wONiZ2J2CW_s
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 336
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"","remitente":"jonhjar.guerrero@e-capture.io","email_asunto":"","email_cuerpo":"","fecha_recepcion":"2025-10-09T14:04:05Z","process_type_id":3,"archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:58:02.745 [main] DEBUG com.intuit.karate - response time in milliseconds: 287
+1 < 400
+1 < Date: Tue, 04 Nov 2025 23:58:02 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 63
+1 < Connection: keep-alive
+{"detail":"invalid UUID length: 0","error":"payload inválido"}
+
+18:58:02.749 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'uuidUsado' with new value: myId
+18:58:02.750 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'authToken2' with new value: callonce read('classpath:Helpers/Authentificacion.feature')
+18:58:02.753 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'accessToken' with new value: authToken2.authToken
+18:58:02.753 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'requestBody' with new value: read('classpath:Helpers/Data/Request/processStared.json')
+18:58:02.756 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiZDIyOThiZGYtZDU5ZC00YjFmLWEwY2MtOWUwZGMxZThiZTJkIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4MiwiaXNzIjoiRWNhdGNoLUJQTSJ9.See2-ymcVNcDdzT_Si4x5eiMDd4RWYBzmyB0tDl5wq3WI4q5q3iqY0S2-1zkXMy4-HAXc6kvR-f-4dmMb3ThXMUgc6PLJt9kVlfbK1e0_ljG4jBLuBlpq_-DMoAV28sa-yACbyi6wddubNnY1dytSTZeASF-y_6wONiZ2J2CW_s
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 372
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"d922b551-0c0a-443f-8853-3cd9e980eec7","remitente":"jonhjar.guerrero@e-capture.io","email_asunto":"","email_cuerpo":"","fecha_recepcion":"2025-10-09T14:04:05Z","process_type_id":3,"archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:58:03.059 [main] DEBUG com.intuit.karate - response time in milliseconds: 303
+1 < 409
+1 < Date: Tue, 04 Nov 2025 23:58:03 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 171
+1 < Connection: keep-alive
+{"detail":"process_id duplicado: ERROR: duplicate key value violates unique constraint \"process_started_process_id_key\" (SQLSTATE 23505)","error":"process_id ya existe"}
+
+18:58:03.063 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'uuidUsado' with new value: myId
+18:58:03.063 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'authToken2' with new value: callonce read('classpath:Helpers/Authentificacion.feature')
+18:58:03.064 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'accessToken' with new value: authToken2.authToken
+18:58:03.065 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'requestBody' with new value: read('classpath:Helpers/Data/Request/processStared.json')
+18:58:03.069 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiZDIyOThiZGYtZDU5ZC00YjFmLWEwY2MtOWUwZGMxZThiZTJkIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4MiwiaXNzIjoiRWNhdGNoLUJQTSJ9.See2-ymcVNcDdzT_Si4x5eiMDd4RWYBzmyB0tDl5wq3WI4q5q3iqY0S2-1zkXMy4-HAXc6kvR-f-4dmMb3ThXMUgc6PLJt9kVlfbK1e0_ljG4jBLuBlpq_-DMoAV28sa-yACbyi6wddubNnY1dytSTZeASF-y_6wONiZ2J2CW_s
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 373
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"d922b551-0c0a-443f-8853-3cd9e980eec7","remitente":"jonhjar.guerreroe-capture.io\"","email_asunto":"","email_cuerpo":"","fecha_recepcion":"2025-10-09T14:04:05Z","process_type_id":3,"archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:58:03.361 [main] DEBUG com.intuit.karate - response time in milliseconds: 292
+1 < 400
+1 < Date: Tue, 04 Nov 2025 23:58:03 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 148
+1 < Connection: keep-alive
+{"detail":"Key: 'CreateProcessStartRequest.Remitente' Error:Field validation for 'Remitente' failed on the 'email' tag","error":"payload inválido"}
+
+18:58:03.365 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'uuidUsado' with new value: myId
+18:58:03.365 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'authToken2' with new value: callonce read('classpath:Helpers/Authentificacion.feature')
+18:58:03.366 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'accessToken' with new value: authToken2.authToken
+18:58:03.369 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'requestBody' with new value: read('classpath:Helpers/Data/Request/processStared.json')
+18:58:03.372 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiZDIyOThiZGYtZDU5ZC00YjFmLWEwY2MtOWUwZGMxZThiZTJkIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4MiwiaXNzIjoiRWNhdGNoLUJQTSJ9.See2-ymcVNcDdzT_Si4x5eiMDd4RWYBzmyB0tDl5wq3WI4q5q3iqY0S2-1zkXMy4-HAXc6kvR-f-4dmMb3ThXMUgc6PLJt9kVlfbK1e0_ljG4jBLuBlpq_-DMoAV28sa-yACbyi6wddubNnY1dytSTZeASF-y_6wONiZ2J2CW_s
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 343
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"d922b551-0c0a-443f-8853-3cd9e980eec7","remitente":"","email_asunto":"","email_cuerpo":"","fecha_recepcion":"2025-10-09T14:04:05Z","process_type_id":3,"archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:58:03.669 [main] DEBUG com.intuit.karate - response time in milliseconds: 297
+1 < 400
+1 < Date: Tue, 04 Nov 2025 23:58:03 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 148
+1 < Connection: keep-alive
+{"detail":"Key: 'CreateProcessStartRequest.Remitente' Error:Field validation for 'Remitente' failed on the 'email' tag","error":"payload inválido"}
+
+18:58:03.673 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'uuidUsado' with new value: myId
+18:58:03.673 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'authToken2' with new value: callonce read('classpath:Helpers/Authentificacion.feature')
+18:58:03.674 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'accessToken' with new value: authToken2.authToken
+18:58:03.674 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'requestBody' with new value: read('classpath:Helpers/Data/Request/processStared.json')
+18:58:03.677 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiZDIyOThiZGYtZDU5ZC00YjFmLWEwY2MtOWUwZGMxZThiZTJkIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4MiwiaXNzIjoiRWNhdGNoLUJQTSJ9.See2-ymcVNcDdzT_Si4x5eiMDd4RWYBzmyB0tDl5wq3WI4q5q3iqY0S2-1zkXMy4-HAXc6kvR-f-4dmMb3ThXMUgc6PLJt9kVlfbK1e0_ljG4jBLuBlpq_-DMoAV28sa-yACbyi6wddubNnY1dytSTZeASF-y_6wONiZ2J2CW_s
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 364
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"d922b551-0c0a-443f-8853-3cd9e980eec7","remitente":"jonhjar.guerrero@e-capture.io","email_asunto":"","email_cuerpo":"","fecha_recepcion":"209202...-21","process_type_id":3,"archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:58:03.978 [main] DEBUG com.intuit.karate - response time in milliseconds: 300
+1 < 400
+1 < Date: Tue, 04 Nov 2025 23:58:04 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 139
+1 < Connection: keep-alive
+{"detail":"parsing time \"209202...-21\" as \"2006-01-02T15:04:05Z07:00\": cannot parse \"02...-21\" as \"-\"","error":"payload inválido"}
+
+18:58:03.980 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'uuidUsado' with new value: myId
+18:58:03.980 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'authToken2' with new value: callonce read('classpath:Helpers/Authentificacion.feature')
+18:58:03.982 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'accessToken' with new value: authToken2.authToken
+18:58:03.982 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'requestBody' with new value: read('classpath:Helpers/Data/Request/processStared.json')
+18:58:03.986 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiZDIyOThiZGYtZDU5ZC00YjFmLWEwY2MtOWUwZGMxZThiZTJkIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4MiwiaXNzIjoiRWNhdGNoLUJQTSJ9.See2-ymcVNcDdzT_Si4x5eiMDd4RWYBzmyB0tDl5wq3WI4q5q3iqY0S2-1zkXMy4-HAXc6kvR-f-4dmMb3ThXMUgc6PLJt9kVlfbK1e0_ljG4jBLuBlpq_-DMoAV28sa-yACbyi6wddubNnY1dytSTZeASF-y_6wONiZ2J2CW_s
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 352
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"d922b551-0c0a-443f-8853-3cd9e980eec7","remitente":"jonhjar.guerrero@e-capture.io","email_asunto":"","email_cuerpo":"","fecha_recepcion":"","process_type_id":3,"archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:58:04.275 [main] DEBUG com.intuit.karate - response time in milliseconds: 289
+1 < 400
+1 < Date: Tue, 04 Nov 2025 23:58:04 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 122
+1 < Connection: keep-alive
+{"detail":"parsing time \"\" as \"2006-01-02T15:04:05Z07:00\": cannot parse \"\" as \"2006\"","error":"payload inválido"}
+
+18:58:04.278 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'uuidUsado' with new value: myId
+18:58:04.278 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'authToken2' with new value: callonce read('classpath:Helpers/Authentificacion.feature')
+18:58:04.279 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'accessToken' with new value: authToken2.authToken
+18:58:04.280 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'requestBody' with new value: read('classpath:Helpers/Data/Request/processStared.json')
+18:58:04.282 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiZDIyOThiZGYtZDU5ZC00YjFmLWEwY2MtOWUwZGMxZThiZTJkIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4MiwiaXNzIjoiRWNhdGNoLUJQTSJ9.See2-ymcVNcDdzT_Si4x5eiMDd4RWYBzmyB0tDl5wq3WI4q5q3iqY0S2-1zkXMy4-HAXc6kvR-f-4dmMb3ThXMUgc6PLJt9kVlfbK1e0_ljG4jBLuBlpq_-DMoAV28sa-yACbyi6wddubNnY1dytSTZeASF-y_6wONiZ2J2CW_s
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 376
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"d922b551-0c0a-443f-8853-3cd9e980eec7","remitente":"jonhjar.guerrero@e-capture.io","email_asunto":"","email_cuerpo":"","fecha_recepcion":"2025-10-09T14:04:05Z","process_type_id":"ABC","archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:58:04.570 [main] DEBUG com.intuit.karate - response time in milliseconds: 288
+1 < 400
+1 < Date: Tue, 04 Nov 2025 23:58:04 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 147
+1 < Connection: keep-alive
+{"detail":"json: cannot unmarshal string into Go struct field CreateProcessStartRequest.process_type_id of type int16","error":"payload inválido"}
+
+18:58:04.573 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'uuidUsado' with new value: myId
+18:58:04.573 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'authToken2' with new value: callonce read('classpath:Helpers/Authentificacion.feature')
+18:58:04.575 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'accessToken' with new value: authToken2.authToken
+18:58:04.575 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'requestBody' with new value: read('classpath:Helpers/Data/Request/processStared.json')
+18:58:04.577 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiZDIyOThiZGYtZDU5ZC00YjFmLWEwY2MtOWUwZGMxZThiZTJkIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4MiwiaXNzIjoiRWNhdGNoLUJQTSJ9.See2-ymcVNcDdzT_Si4x5eiMDd4RWYBzmyB0tDl5wq3WI4q5q3iqY0S2-1zkXMy4-HAXc6kvR-f-4dmMb3ThXMUgc6PLJt9kVlfbK1e0_ljG4jBLuBlpq_-DMoAV28sa-yACbyi6wddubNnY1dytSTZeASF-y_6wONiZ2J2CW_s
+1 > Content-Type: text/plain; charset=UTF-8
+1 > Content-Length: 17
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+$.process_type_id
+
+18:58:04.868 [main] DEBUG com.intuit.karate - response time in milliseconds: 289
+1 < 400
+1 < Date: Tue, 04 Nov 2025 23:58:04 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 93
+1 < Connection: keep-alive
+{"detail":"invalid character '$' looking for beginning of value","error":"payload inválido"}
+
+18:58:04.871 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'uuidUsado' with new value: myId
+18:58:04.871 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'authToken2' with new value: callonce read('classpath:Helpers/Authentificacion.feature')
+18:58:04.873 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'accessToken' with new value: authToken2.authToken
+18:58:04.873 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'requestBody' with new value: read('classpath:Helpers/Data/Request/processStared.json')
+18:58:04.875 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJc2ssss
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 372
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"d922b551-0c0a-443f-8853-3cd9e980eec7","remitente":"jonhjar.guerrero@e-capture.io","email_asunto":"","email_cuerpo":"","fecha_recepcion":"2025-10-09T14:04:05Z","process_type_id":3,"archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:58:05.166 [main] DEBUG com.intuit.karate - response time in milliseconds: 290
+1 < 401
+1 < Date: Tue, 04 Nov 2025 23:58:05 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 129
+1 < Connection: keep-alive
+1 < Www-Authenticate: Bearer realm="api", error="invalid_token", error_description="Token invÃ¡lido: token is malformed: token contains an invalid number of segments"
+{"error":"invalid_token","error_description":"Token inválido: token is malformed: token contains an invalid number of segments"}
+
+18:58:05.172 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'uuidUsado' with new value: myId
+18:58:05.172 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'authToken2' with new value: callonce read('classpath:Helpers/Authentificacion.feature')
+18:58:05.173 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'accessToken' with new value: authToken2.authToken
+18:58:05.174 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'requestBody' with new value: read('classpath:Helpers/Data/Request/processStared.json')
+18:58:05.175 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer 
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 372
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"d922b551-0c0a-443f-8853-3cd9e980eec7","remitente":"jonhjar.guerrero@e-capture.io","email_asunto":"","email_cuerpo":"","fecha_recepcion":"2025-10-09T14:04:05Z","process_type_id":3,"archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:58:05.476 [main] DEBUG com.intuit.karate - response time in milliseconds: 299
+1 < 401
+1 < Date: Tue, 04 Nov 2025 23:58:05 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 68
+1 < Connection: keep-alive
+1 < Www-Authenticate: Bearer realm="api", error="invalid_request", error_description="Falta token Bearer"
+{"error":"invalid_request","error_description":"Falta token Bearer"}
+
+18:58:05.476 [main] INFO  com.intuit.karate - << lock released, cached callonce: read('classpath:conduitApp/feature/ProcesStared.feature')
+18:58:05.479 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'uuidUsado' with new value: myId
+18:58:05.479 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'authToken2' with new value: callonce read('classpath:Helpers/Authentificacion.feature')
+18:58:05.480 [main] INFO  com.intuit.karate - >> lock acquired, begin callonce: read('classpath:Helpers/Authentificacion.feature')
+18:58:05.484 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-auth.ecatchbpm.com/api/v7/auth
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 433
+1 > Host: ec-qa-colsubsidio-auth.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"id":"bnUpHXfAL9O0Xrj50t624Lxgfm7UHDkRAe2EeB9kC2FwoW72jRjaZHVfmqwGtPgHE270eSdJYzYCT6kCUPfcwriVcPAUTpjDkg1SP7+ihZn9HdmeXoUyB\/pJIvheNiaRJ5R4xXM0s5NgzU48w6NmqkN6NtU+wGJB3Z\/vLkvN5fY=","password":"iSafIfAUsLdIq2sgVik6dSh2WNkoCebPIJMi\/1TpLPqBkSpVbeQ3aWteBrGG9VUKcIAIi7tTpCAWzis1e+YMyQMf8NJhvn756M6Yod3Y1CBwGQc38lu11ZDpwXDdI6bMux6Hq\/fPq5qvtkigpBy4n3yRLjKndULqCO8mmiar6SU=","client_id":9926,"host_name":"hostname","domain":"\/tramites"}
+
+18:58:06.069 [main] DEBUG com.intuit.karate - response time in milliseconds: 583
+1 < 200
+1 < Date: Tue, 04 Nov 2025 23:58:06 GMT
+1 < Content-Type: application/json
+1 < Content-Length: 1536
+1 < Connection: keep-alive
+1 < Vary: Origin
+1 < Access-Control-Allow-Origin: 
+1 < Access-Control-Allow-Credentials: true
+{"error":false,"data":{"access_token":"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiZTJlNmY2ODQtOWI1YS00ZTA3LTgzYzctZWQyYmU5M2RjZmYzIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4NiwiaXNzIjoiRWNhdGNoLUJQTSJ9.RoOKfmBGgo0Q-9GB7EbXnqRQV4HCYnMEd-tiEOmAiuWliCkAeVNZ49lLNrxr_dOGrkT6I8dFfMkjzzLtROGUv5fsNcS7uhPBu05Af4xbiUX0WSz72Yow9dbodq6Kn4sT5euzbHClAgGvwhAuOX5ozupkxwbVROwm0f89-B8CA-M","refresh_token":"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiY2xpZW50X2lkIjo5OTI2LCJyZWFsX2lwIjoiMjAuMC4zLjE0IiwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImRvbWFpbiI6Ii90cmFtaXRlcyIsImV4cCI6MTc2MjM3MjY4NiwiaXNzIjoiRWNhdGNoLUJQTSJ9.Xsv0PqRIAr-EdmEH32mgerczrNlJjUKLAad4TMMnx9W2aua7bJ5V4MCPfrP2Enc2wj97ikVakGj7KSbJZcLK2vd1G_IGLf2KQclFYo8fk7tusgkx0JspW1eBkCye_qUYTpBJb1HlSxEOJWwhzkRtnQYmOHh8G_vM3yHvZDwTH4o"},"code":29,"type":"1","msg":"Procesado correctamente"}
+
+18:58:06.070 [main] INFO  com.intuit.karate - << lock released, cached callonce: read('classpath:Helpers/Authentificacion.feature')
+18:58:06.070 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'accessToken' with new value: authToken2.authToken
+18:58:06.073 [main] DEBUG com.intuit.karate - request:
 1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/completados
-1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiZjg5MzE0ODctZjQzOS00MTJiLWFkNmQtY2YyODc0YTc4OTlkIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjIzNzU3MywiaXNzIjoiRWNhdGNoLUJQTSJ9.RAkSIXbIoN-boSz6JhQyNgiYgzxRS4l0XLU3S5TTQ_hyh-RwZwp_5zkGqvrQOvmIpBskRmdCIuH6tS5j5ohboxH6QD5QxkKl2vBXeAijDEJ2UyD-GgN5xvtbY0VkjRNo-yfa16zQmZDEnqb1IfVR93-15PI0KOWNc4C2FPVd4tY
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiZTJlNmY2ODQtOWI1YS00ZTA3LTgzYzctZWQyYmU5M2RjZmYzIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4NiwiaXNzIjoiRWNhdGNoLUJQTSJ9.RoOKfmBGgo0Q-9GB7EbXnqRQV4HCYnMEd-tiEOmAiuWliCkAeVNZ49lLNrxr_dOGrkT6I8dFfMkjzzLtROGUv5fsNcS7uhPBu05Af4xbiUX0WSz72Yow9dbodq6Kn4sT5euzbHClAgGvwhAuOX5ozupkxwbVROwm0f89-B8CA-M
 1 > Content-Type: application/json; charset=UTF-8
 1 > Content-Length: 1807
 1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
 1 > Connection: Keep-Alive
 1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
 1 > Accept-Encoding: gzip,deflate
-{"process_type_id":3,"process_id":"1abd76c2-7f09-4103-ba90-660417f00812","tramites":[{"numero_tramite":1,"tipo_tramite":"Tramites de trabajadores -- uuid","estado_tramite":"APROBADO","documentos":[{"tipo_documento":"Formulario de afiliación y novedades de trabajadores-uuid","fecha_clasificacion":"2024-10-01T10:00:00Z","fecha_indexacion":"2024-10-01T10:00:00Z","datos":[{"campos_ilegibles":[]}],"posiciones":{},"scoring":{"tiplogia_scoring":95.8},"paginas":[{"page_number":1,"encoding":"","file_name":"documento1_page1.png","url":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba.png"},{"page_number":2,"encoding":"","file_name":"documento1_page2.png","url":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.png"}],"archivo_agrupado":{"encoding":"","file_name":"DOCUMENTO_IDENTIFICACION_AFILIADO.pdf","url":"FTP:RUTA\/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf"},"documento_ilegible":false},{"tipo_documento":"Documento de identidad - uuid","fecha_clasificacion":"2024-10-01T10:00:00Z","fecha_indexacion":"2024-10-01T10:00:00Z","datos":[{"datos_identificacion":{"di_primer_nombre":"JUAN","segundo_nombre":"CARLOS","primer_apellido":"PEREZ","segundo_apellido":"LOPEZ","tipo_identificacion":"CC","di_numero_identificacion":"1234567890","fecha_nacimiento":"1995-08-12","nacionalidad":"CO","genero":"M","campos_ilegibles":["di_primer_nombre","di_numero_identificacion"]}}],"posiciones":{},"scoring":{"datos_identificacion_scoring":{"tiplogia_scoring":98.2}},"paginas":[{"page_number":1,"encoding":"","file_name":"documento3_page3.png","url":"https:\/\/example.com\/documento3_page3.png"}],"archivo_agrupado":{"encoding":"","file_name":"DOCUMENTO_IDENTIFICACION_AFILIADO.pdf","url":"https:\/\/example.com\/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf"},"documento_ilegible":false}]}]}
+{"process_type_id":3,"process_id":"8125f42e-832a-4fb7-8a76-95f353bae03f","tramites":[{"numero_tramite":1,"tipo_tramite":"Tramites de trabajadores -- uuid","estado_tramite":"APROBADO","documentos":[{"tipo_documento":"Formulario de afiliación y novedades de trabajadores-uuid","fecha_clasificacion":"2024-10-01T10:00:00Z","fecha_indexacion":"2024-10-01T10:00:00Z","datos":[{"campos_ilegibles":[]}],"posiciones":{},"scoring":{"tiplogia_scoring":95.8},"paginas":[{"page_number":1,"encoding":"","file_name":"documento1_page1.png","url":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba.png"},{"page_number":2,"encoding":"","file_name":"documento1_page2.png","url":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.png"}],"archivo_agrupado":{"encoding":"","file_name":"DOCUMENTO_IDENTIFICACION_AFILIADO.pdf","url":"FTP:RUTA\/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf"},"documento_ilegible":false},{"tipo_documento":"Documento de identidad - uuid","fecha_clasificacion":"2024-10-01T10:00:00Z","fecha_indexacion":"2024-10-01T10:00:00Z","datos":[{"datos_identificacion":{"di_primer_nombre":"JUAN","segundo_nombre":"CARLOS","primer_apellido":"PEREZ","segundo_apellido":"LOPEZ","tipo_identificacion":"CC","di_numero_identificacion":"1234567890","fecha_nacimiento":"1995-08-12","nacionalidad":"CO","genero":"M","campos_ilegibles":["di_primer_nombre","di_numero_identificacion"]}}],"posiciones":{},"scoring":{"datos_identificacion_scoring":{"tiplogia_scoring":98.2}},"paginas":[{"page_number":1,"encoding":"","file_name":"documento3_page3.png","url":"https:\/\/example.com\/documento3_page3.png"}],"archivo_agrupado":{"encoding":"","file_name":"DOCUMENTO_IDENTIFICACION_AFILIADO.pdf","url":"https:\/\/example.com\/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf"},"documento_ilegible":false}]}]}
 
-14:06:14.070 [main] DEBUG com.intuit.karate - response time in milliseconds: 319
+18:58:06.374 [main] DEBUG com.intuit.karate - response time in milliseconds: 299
 1 < 201
-1 < Date: Fri, 31 Oct 2025 19:06:13 GMT
+1 < Date: Tue, 04 Nov 2025 23:58:06 GMT
 1 < Content-Type: application/json; charset=utf-8
 1 < Transfer-Encoding: chunked
 1 < Connection: keep-alive
-{"data":{"process_type_id":3,"process_id":"1abd76c2-7f09-4103-ba90-660417f00812","tramites":[{"numero_tramite":1,"tipo_tramite":"Tramites de trabajadores -- uuid","estado_tramite":"APROBADO","documentos":[{"tipo_documento":"Formulario de afiliación y novedades de trabajadores-uuid","fecha_clasificacion":"2024-10-01T10:00:00Z","fecha_indexacion":"2024-10-01T10:00:00Z","datos":[{}],"posiciones":{"tipo_aportante":{},"datos_empleador_position":{"representante_legal_position":{},"persona_contacto_caja_position":{}},"responsable_portal_position":{},"firmas_empleador_position":{}},"scoring":{"tiplogia_scoring":95.8,"tipo_aportante_scoring":{},"datos_empleador_scoring":{"representante_legal_scoring":{},"persona_contacto_caja_scoring":{}},"responsable_portal_scoring":{},"firmas_empleador_scoring":{}},"paginas":[{"page_number":1,"file_name":"documento1_page1.png","url":"/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba.png"},{"page_number":2,"file_name":"documento1_page2.png","url":"/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba_2.png"}],"archivo_agrupado":{"file_name":"DOCUMENTO_IDENTIFICACION_AFILIADO.pdf","url":"FTP:RUTA/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf"},"documento_ilegible":false},{"tipo_documento":"Documento de identidad - uuid","fecha_clasificacion":"2024-10-01T10:00:00Z","fecha_indexacion":"2024-10-01T10:00:00Z","datos":[{"datos_identificacion":{"segundo_nombre":"CARLOS","primer_apellido":"PEREZ","segundo_apellido":"LOPEZ","tipo_identificacion":"CC","fecha_nacimiento":"1995-08-12","nacionalidad":"CO","genero":"M","campos_ilegibles":["di_primer_nombre","di_numero_identificacion"]}}],"posiciones":{"tipo_aportante":{},"datos_empleador_position":{"representante_legal_position":{},"persona_contacto_caja_position":{}},"responsable_portal_position":{},"firmas_empleador_position":{}},"scoring":{"datos_identificacion_scoring":{"tiplogia_scoring":98.2},"tipo_aportante_scoring":{},"datos_empleador_scoring":{"representante_legal_scoring":{},"persona_contacto_caja_scoring":{}},"responsable_portal_scoring":{},"firmas_empleador_scoring":{}},"paginas":[{"page_number":1,"file_name":"documento3_page3.png","url":"https://example.com/documento3_page3.png"}],"archivo_agrupado":{"file_name":"DOCUMENTO_IDENTIFICACION_AFILIADO.pdf","url":"https://example.com/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf"},"documento_ilegible":false}]}]}}
+{"data":{"process_type_id":3,"process_id":"8125f42e-832a-4fb7-8a76-95f353bae03f","tramites":[{"numero_tramite":1,"tipo_tramite":"Tramites de trabajadores -- uuid","estado_tramite":"APROBADO","documentos":[{"tipo_documento":"Formulario de afiliación y novedades de trabajadores-uuid","fecha_clasificacion":"2024-10-01T10:00:00Z","fecha_indexacion":"2024-10-01T10:00:00Z","datos":[{}],"posiciones":{"tipo_aportante":{},"datos_empleador_position":{"representante_legal_position":{},"persona_contacto_caja_position":{}},"responsable_portal_position":{},"firmas_empleador_position":{}},"scoring":{"tiplogia_scoring":95.8,"tipo_aportante_scoring":{},"datos_empleador_scoring":{"representante_legal_scoring":{},"persona_contacto_caja_scoring":{}},"responsable_portal_scoring":{},"firmas_empleador_scoring":{}},"paginas":[{"page_number":1,"file_name":"documento1_page1.png","url":"/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba.png"},{"page_number":2,"file_name":"documento1_page2.png","url":"/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba_2.png"}],"archivo_agrupado":{"file_name":"DOCUMENTO_IDENTIFICACION_AFILIADO.pdf","url":"FTP:RUTA/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf"},"documento_ilegible":false},{"tipo_documento":"Documento de identidad - uuid","fecha_clasificacion":"2024-10-01T10:00:00Z","fecha_indexacion":"2024-10-01T10:00:00Z","datos":[{"datos_identificacion":{"segundo_nombre":"CARLOS","primer_apellido":"PEREZ","segundo_apellido":"LOPEZ","tipo_identificacion":"CC","fecha_nacimiento":"1995-08-12","nacionalidad":"CO","genero":"M","campos_ilegibles":["di_primer_nombre","di_numero_identificacion"]}}],"posiciones":{"tipo_aportante":{},"datos_empleador_position":{"representante_legal_position":{},"persona_contacto_caja_position":{}},"responsable_portal_position":{},"firmas_empleador_position":{}},"scoring":{"datos_identificacion_scoring":{"tiplogia_scoring":98.2},"tipo_aportante_scoring":{},"datos_empleador_scoring":{"representante_legal_scoring":{},"persona_contacto_caja_scoring":{}},"responsable_portal_scoring":{},"firmas_empleador_scoring":{}},"paginas":[{"page_number":1,"file_name":"documento3_page3.png","url":"https://example.com/documento3_page3.png"}],"archivo_agrupado":{"file_name":"DOCUMENTO_IDENTIFICACION_AFILIADO.pdf","url":"https://example.com/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf"},"documento_ilegible":false}]}]}}
 
-14:06:14.074 [main] INFO  com.intuit.karate - [print] {
-  "data": {
-    "process_type_id": 3,
-    "process_id": "1abd76c2-7f09-4103-ba90-660417f00812",
-    "tramites": [
-      {
-        "numero_tramite": 1,
-        "tipo_tramite": "Tramites de trabajadores -- uuid",
-        "estado_tramite": "APROBADO",
-        "documentos": [
-          {
-            "tipo_documento": "Formulario de afiliación y novedades de trabajadores-uuid",
-            "fecha_clasificacion": "2024-10-01T10:00:00Z",
-            "fecha_indexacion": "2024-10-01T10:00:00Z",
-            "datos": [
-              {
-              }
-            ],
-            "posiciones": {
-              "tipo_aportante": {
-              },
-              "datos_empleador_position": {
-                "representante_legal_position": {
-                },
-                "persona_contacto_caja_position": {
-                }
-              },
-              "responsable_portal_position": {
-              },
-              "firmas_empleador_position": {
-              }
-            },
-            "scoring": {
-              "tiplogia_scoring": 95.8,
-              "tipo_aportante_scoring": {
-              },
-              "datos_empleador_scoring": {
-                "representante_legal_scoring": {
-                },
-                "persona_contacto_caja_scoring": {
-                }
-              },
-              "responsable_portal_scoring": {
-              },
-              "firmas_empleador_scoring": {
-              }
-            },
-            "paginas": [
-              {
-                "page_number": 1,
-                "file_name": "documento1_page1.png",
-                "url": "/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba.png"
-              },
-              {
-                "page_number": 2,
-                "file_name": "documento1_page2.png",
-                "url": "/colsubsidio-sftp-bucket/colsubsidio/qa-recepcion/Image_prueba_2.png"
-              }
-            ],
-            "archivo_agrupado": {
-              "file_name": "DOCUMENTO_IDENTIFICACION_AFILIADO.pdf",
-              "url": "FTP:RUTA/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf"
-            },
-            "documento_ilegible": false
-          },
-          {
-            "tipo_documento": "Documento de identidad - uuid",
-            "fecha_clasificacion": "2024-10-01T10:00:00Z",
-            "fecha_indexacion": "2024-10-01T10:00:00Z",
-            "datos": [
-              {
-                "datos_identificacion": {
-                  "segundo_nombre": "CARLOS",
-                  "primer_apellido": "PEREZ",
-                  "segundo_apellido": "LOPEZ",
-                  "tipo_identificacion": "CC",
-                  "fecha_nacimiento": "1995-08-12",
-                  "nacionalidad": "CO",
-                  "genero": "M",
-                  "campos_ilegibles": [
-                    "di_primer_nombre",
-                    "di_numero_identificacion"
-                  ]
-                }
-              }
-            ],
-            "posiciones": {
-              "tipo_aportante": {
-              },
-              "datos_empleador_position": {
-                "representante_legal_position": {
-                },
-                "persona_contacto_caja_position": {
-                }
-              },
-              "responsable_portal_position": {
-              },
-              "firmas_empleador_position": {
-              }
-            },
-            "scoring": {
-              "datos_identificacion_scoring": {
-                "tiplogia_scoring": 98.2
-              },
-              "tipo_aportante_scoring": {
-              },
-              "datos_empleador_scoring": {
-                "representante_legal_scoring": {
-                },
-                "persona_contacto_caja_scoring": {
-                }
-              },
-              "responsable_portal_scoring": {
-              },
-              "firmas_empleador_scoring": {
-              }
-            },
-            "paginas": [
-              {
-                "page_number": 1,
-                "file_name": "documento3_page3.png",
-                "url": "https://example.com/documento3_page3.png"
-              }
-            ],
-            "archivo_agrupado": {
-              "file_name": "DOCUMENTO_IDENTIFICACION_AFILIADO.pdf",
-              "url": "https://example.com/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf"
-            },
-            "documento_ilegible": false
-          }
-        ]
-      }
-    ]
-  }
-}
- 
+18:58:06.379 [main] INFO  com.intuit.karate - karate.env system property was: null 
+18:58:06.380 [main] INFO  com.intuit.karate - UUID generado globalmente: 8c0f1623-3617-4e05-b739-c6320a438e9e 
+18:58:06.386 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'uuidUsado' with new value: myId
+18:58:06.386 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'authToken2' with new value: callonce read('classpath:Helpers/Authentificacion.feature')
+18:58:06.387 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'accessToken' with new value: authToken2.authToken
+18:58:06.391 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/completados
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiZTJlNmY2ODQtOWI1YS00ZTA3LTgzYzctZWQyYmU5M2RjZmYzIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4NiwiaXNzIjoiRWNhdGNoLUJQTSJ9.RoOKfmBGgo0Q-9GB7EbXnqRQV4HCYnMEd-tiEOmAiuWliCkAeVNZ49lLNrxr_dOGrkT6I8dFfMkjzzLtROGUv5fsNcS7uhPBu05Af4xbiUX0WSz72Yow9dbodq6Kn4sT5euzbHClAgGvwhAuOX5ozupkxwbVROwm0f89-B8CA-M
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 1771
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_type_id":3,"process_id":"","tramites":[{"numero_tramite":1,"tipo_tramite":"Tramites de trabajadores -- uuid","estado_tramite":"APROBADO","documentos":[{"tipo_documento":"Formulario de afiliación y novedades de trabajadores-uuid","fecha_clasificacion":"2024-10-01T10:00:00Z","fecha_indexacion":"2024-10-01T10:00:00Z","datos":[{"campos_ilegibles":[]}],"posiciones":{},"scoring":{"tiplogia_scoring":95.8},"paginas":[{"page_number":1,"encoding":"","file_name":"documento1_page1.png","url":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba.png"},{"page_number":2,"encoding":"","file_name":"documento1_page2.png","url":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.png"}],"archivo_agrupado":{"encoding":"","file_name":"DOCUMENTO_IDENTIFICACION_AFILIADO.pdf","url":"FTP:RUTA\/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf"},"documento_ilegible":false},{"tipo_documento":"Documento de identidad - uuid","fecha_clasificacion":"2024-10-01T10:00:00Z","fecha_indexacion":"2024-10-01T10:00:00Z","datos":[{"datos_identificacion":{"di_primer_nombre":"JUAN","segundo_nombre":"CARLOS","primer_apellido":"PEREZ","segundo_apellido":"LOPEZ","tipo_identificacion":"CC","di_numero_identificacion":"1234567890","fecha_nacimiento":"1995-08-12","nacionalidad":"CO","genero":"M","campos_ilegibles":["di_primer_nombre","di_numero_identificacion"]}}],"posiciones":{},"scoring":{"datos_identificacion_scoring":{"tiplogia_scoring":98.2}},"paginas":[{"page_number":1,"encoding":"","file_name":"documento3_page3.png","url":"https:\/\/example.com\/documento3_page3.png"}],"archivo_agrupado":{"encoding":"","file_name":"DOCUMENTO_IDENTIFICACION_AFILIADO.pdf","url":"https:\/\/example.com\/DOCUMENTO_IDENTIFICACION_AFILIADO.pdf"},"documento_ilegible":false}]}]}
+
+18:58:06.691 [main] DEBUG com.intuit.karate - response time in milliseconds: 300
+1 < 400
+1 < Date: Tue, 04 Nov 2025 23:58:06 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 63
+1 < Connection: keep-alive
+{"detail":"invalid UUID length: 0","error":"payload inválido"}
+
 ---------------------------------------------------------
 feature: classpath:conduitApp/feature/Processcomplet.feature
-scenarios:  1 | passed:  1 | failed:  0 | time: 0.9589
+scenarios:  2 | passed:  2 | failed:  0 | time: 5.4092
 ---------------------------------------------------------
 
-14:06:14.552 [main] INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 1 (0 remaining) classpath:conduitApp/feature/Processcomplet.feature
+18:58:07.069 [main] INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 2 (1 remaining) classpath:conduitApp/feature/Processcomplet.feature
+18:58:07.074 [main] INFO  com.intuit.karate - karate.env system property was: null 
+18:58:07.075 [main] INFO  com.intuit.karate - UUID generado globalmente: 74efbcd9-d0f9-4976-87e1-a9cdd0d5316b 
+18:58:07.077 [main] INFO  com.intuit.karate - >> lock acquired, begin callonce: read('classpath:Helpers/Authentificacion.feature')
+18:58:07.081 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-auth.ecatchbpm.com/api/v7/auth
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 433
+1 > Host: ec-qa-colsubsidio-auth.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"id":"bnUpHXfAL9O0Xrj50t624Lxgfm7UHDkRAe2EeB9kC2FwoW72jRjaZHVfmqwGtPgHE270eSdJYzYCT6kCUPfcwriVcPAUTpjDkg1SP7+ihZn9HdmeXoUyB\/pJIvheNiaRJ5R4xXM0s5NgzU48w6NmqkN6NtU+wGJB3Z\/vLkvN5fY=","password":"iSafIfAUsLdIq2sgVik6dSh2WNkoCebPIJMi\/1TpLPqBkSpVbeQ3aWteBrGG9VUKcIAIi7tTpCAWzis1e+YMyQMf8NJhvn756M6Yod3Y1CBwGQc38lu11ZDpwXDdI6bMux6Hq\/fPq5qvtkigpBy4n3yRLjKndULqCO8mmiar6SU=","client_id":9926,"host_name":"hostname","domain":"\/tramites"}
+
+18:58:07.662 [main] DEBUG com.intuit.karate - response time in milliseconds: 580
+1 < 200
+1 < Date: Tue, 04 Nov 2025 23:58:07 GMT
+1 < Content-Type: application/json
+1 < Content-Length: 1536
+1 < Connection: keep-alive
+1 < Vary: Origin
+1 < Access-Control-Allow-Origin: 
+1 < Access-Control-Allow-Credentials: true
+{"error":false,"data":{"access_token":"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMTg5ZGUzZWItYmZiYy00MGQ0LWFlNjgtZmM5YzcwOTg5NTQzIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4NywiaXNzIjoiRWNhdGNoLUJQTSJ9.M-SMUVlJsuyr_4DupmLZOs4eqCJSndj_R8QAfuWXlZfTlT1iSo_vIx0q8kbGhEbZFN4eTUlIK21aLDJZGJv-zmP2CnrnM4qG127OlVflaPWSo_Uc_e4ResV8yI3MEk18UbS4qcUe6rtlkcB8mQ4BEgU6dfBWfxkNwPTG4C9v64A","refresh_token":"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiY2xpZW50X2lkIjo5OTI2LCJyZWFsX2lwIjoiMjAuMC4zLjE0IiwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImRvbWFpbiI6Ii90cmFtaXRlcyIsImV4cCI6MTc2MjM3MjY4NywiaXNzIjoiRWNhdGNoLUJQTSJ9.oPMb-LEDcQNxKWewa-DTkVLQam9t_Xb4bBg8aehX3_j4gHB4bbj4bgisvqYmE0cejsmqnAK92gqhnSf7VLcrZSRy4vcz10u-pPxTi7dznOjNmaocrCsm3HCIAVA7zd3XQAOlsoFSpuLUfWnvPgI0t7IfZuspSPKBlAOpf_AeesQ"},"code":29,"type":"1","msg":"Procesado correctamente"}
+
+18:58:07.662 [main] INFO  com.intuit.karate - << lock released, cached callonce: read('classpath:Helpers/Authentificacion.feature')
+18:58:07.664 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMTg5ZGUzZWItYmZiYy00MGQ0LWFlNjgtZmM5YzcwOTg5NTQzIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4NywiaXNzIjoiRWNhdGNoLUJQTSJ9.M-SMUVlJsuyr_4DupmLZOs4eqCJSndj_R8QAfuWXlZfTlT1iSo_vIx0q8kbGhEbZFN4eTUlIK21aLDJZGJv-zmP2CnrnM4qG127OlVflaPWSo_Uc_e4ResV8yI3MEk18UbS4qcUe6rtlkcB8mQ4BEgU6dfBWfxkNwPTG4C9v64A
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 372
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"74efbcd9-d0f9-4976-87e1-a9cdd0d5316b","remitente":"jonhjar.guerrero@e-capture.io","email_asunto":"","email_cuerpo":"","fecha_recepcion":"2025-10-09T14:04:05Z","process_type_id":3,"archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:58:07.975 [main] DEBUG com.intuit.karate - response time in milliseconds: 310
+1 < 201
+1 < Date: Tue, 04 Nov 2025 23:58:08 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 161
+1 < Connection: keep-alive
+{"data":{"id":205,"process_id":"74efbcd9-d0f9-4976-87e1-a9cdd0d5316b","created_at":"2025-11-04T23:58:08.04043547Z","updated_at":"2025-11-04T23:58:08.04043547Z"}}
+
+18:58:07.978 [main] INFO  com.intuit.karate - karate.env system property was: null 
+18:58:07.979 [main] INFO  com.intuit.karate - UUID generado globalmente: 3dd2016e-6469-4c8e-aa9e-93e46c0b3be5 
+18:58:07.982 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMTg5ZGUzZWItYmZiYy00MGQ0LWFlNjgtZmM5YzcwOTg5NTQzIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4NywiaXNzIjoiRWNhdGNoLUJQTSJ9.M-SMUVlJsuyr_4DupmLZOs4eqCJSndj_R8QAfuWXlZfTlT1iSo_vIx0q8kbGhEbZFN4eTUlIK21aLDJZGJv-zmP2CnrnM4qG127OlVflaPWSo_Uc_e4ResV8yI3MEk18UbS4qcUe6rtlkcB8mQ4BEgU6dfBWfxkNwPTG4C9v64A
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 336
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"","remitente":"jonhjar.guerrero@e-capture.io","email_asunto":"","email_cuerpo":"","fecha_recepcion":"2025-10-09T14:04:05Z","process_type_id":3,"archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:58:08.273 [main] DEBUG com.intuit.karate - response time in milliseconds: 290
+1 < 400
+1 < Date: Tue, 04 Nov 2025 23:58:08 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 63
+1 < Connection: keep-alive
+{"detail":"invalid UUID length: 0","error":"payload inválido"}
+
+18:58:08.276 [main] INFO  com.intuit.karate - karate.env system property was: null 
+18:58:08.277 [main] INFO  com.intuit.karate - UUID generado globalmente: 4fca9c22-7bdc-431c-82ce-a2a3c37413ed 
+18:58:08.280 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMTg5ZGUzZWItYmZiYy00MGQ0LWFlNjgtZmM5YzcwOTg5NTQzIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4NywiaXNzIjoiRWNhdGNoLUJQTSJ9.M-SMUVlJsuyr_4DupmLZOs4eqCJSndj_R8QAfuWXlZfTlT1iSo_vIx0q8kbGhEbZFN4eTUlIK21aLDJZGJv-zmP2CnrnM4qG127OlVflaPWSo_Uc_e4ResV8yI3MEk18UbS4qcUe6rtlkcB8mQ4BEgU6dfBWfxkNwPTG4C9v64A
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 372
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"d922b551-0c0a-443f-8853-3cd9e980eec7","remitente":"jonhjar.guerrero@e-capture.io","email_asunto":"","email_cuerpo":"","fecha_recepcion":"2025-10-09T14:04:05Z","process_type_id":3,"archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:58:08.584 [main] DEBUG com.intuit.karate - response time in milliseconds: 304
+1 < 409
+1 < Date: Tue, 04 Nov 2025 23:58:08 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 171
+1 < Connection: keep-alive
+{"detail":"process_id duplicado: ERROR: duplicate key value violates unique constraint \"process_started_process_id_key\" (SQLSTATE 23505)","error":"process_id ya existe"}
+
+18:58:08.587 [main] INFO  com.intuit.karate - karate.env system property was: null 
+18:58:08.588 [main] INFO  com.intuit.karate - UUID generado globalmente: dd734c41-67fd-4a0e-8241-d15279c933a8 
+18:58:08.591 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMTg5ZGUzZWItYmZiYy00MGQ0LWFlNjgtZmM5YzcwOTg5NTQzIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4NywiaXNzIjoiRWNhdGNoLUJQTSJ9.M-SMUVlJsuyr_4DupmLZOs4eqCJSndj_R8QAfuWXlZfTlT1iSo_vIx0q8kbGhEbZFN4eTUlIK21aLDJZGJv-zmP2CnrnM4qG127OlVflaPWSo_Uc_e4ResV8yI3MEk18UbS4qcUe6rtlkcB8mQ4BEgU6dfBWfxkNwPTG4C9v64A
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 373
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"d922b551-0c0a-443f-8853-3cd9e980eec7","remitente":"jonhjar.guerreroe-capture.io\"","email_asunto":"","email_cuerpo":"","fecha_recepcion":"2025-10-09T14:04:05Z","process_type_id":3,"archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:58:08.891 [main] DEBUG com.intuit.karate - response time in milliseconds: 300
+1 < 400
+1 < Date: Tue, 04 Nov 2025 23:58:08 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 148
+1 < Connection: keep-alive
+{"detail":"Key: 'CreateProcessStartRequest.Remitente' Error:Field validation for 'Remitente' failed on the 'email' tag","error":"payload inválido"}
+
+18:58:08.895 [main] INFO  com.intuit.karate - karate.env system property was: null 
+18:58:08.895 [main] INFO  com.intuit.karate - UUID generado globalmente: 3a5f6f3f-7509-4dec-a695-0f1dd4f1e279 
+18:58:08.898 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMTg5ZGUzZWItYmZiYy00MGQ0LWFlNjgtZmM5YzcwOTg5NTQzIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4NywiaXNzIjoiRWNhdGNoLUJQTSJ9.M-SMUVlJsuyr_4DupmLZOs4eqCJSndj_R8QAfuWXlZfTlT1iSo_vIx0q8kbGhEbZFN4eTUlIK21aLDJZGJv-zmP2CnrnM4qG127OlVflaPWSo_Uc_e4ResV8yI3MEk18UbS4qcUe6rtlkcB8mQ4BEgU6dfBWfxkNwPTG4C9v64A
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 343
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"d922b551-0c0a-443f-8853-3cd9e980eec7","remitente":"","email_asunto":"","email_cuerpo":"","fecha_recepcion":"2025-10-09T14:04:05Z","process_type_id":3,"archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:58:09.187 [main] DEBUG com.intuit.karate - response time in milliseconds: 288
+1 < 400
+1 < Date: Tue, 04 Nov 2025 23:58:09 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 148
+1 < Connection: keep-alive
+{"detail":"Key: 'CreateProcessStartRequest.Remitente' Error:Field validation for 'Remitente' failed on the 'email' tag","error":"payload inválido"}
+
+18:58:09.189 [main] INFO  com.intuit.karate - karate.env system property was: null 
+18:58:09.190 [main] INFO  com.intuit.karate - UUID generado globalmente: 795bf1a7-9a79-4af5-92e4-21e2569b69f4 
+18:58:09.194 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMTg5ZGUzZWItYmZiYy00MGQ0LWFlNjgtZmM5YzcwOTg5NTQzIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4NywiaXNzIjoiRWNhdGNoLUJQTSJ9.M-SMUVlJsuyr_4DupmLZOs4eqCJSndj_R8QAfuWXlZfTlT1iSo_vIx0q8kbGhEbZFN4eTUlIK21aLDJZGJv-zmP2CnrnM4qG127OlVflaPWSo_Uc_e4ResV8yI3MEk18UbS4qcUe6rtlkcB8mQ4BEgU6dfBWfxkNwPTG4C9v64A
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 364
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"d922b551-0c0a-443f-8853-3cd9e980eec7","remitente":"jonhjar.guerrero@e-capture.io","email_asunto":"","email_cuerpo":"","fecha_recepcion":"209202...-21","process_type_id":3,"archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:58:09.494 [main] DEBUG com.intuit.karate - response time in milliseconds: 300
+1 < 400
+1 < Date: Tue, 04 Nov 2025 23:58:09 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 139
+1 < Connection: keep-alive
+{"detail":"parsing time \"209202...-21\" as \"2006-01-02T15:04:05Z07:00\": cannot parse \"02...-21\" as \"-\"","error":"payload inválido"}
+
+18:58:09.496 [main] INFO  com.intuit.karate - karate.env system property was: null 
+18:58:09.497 [main] INFO  com.intuit.karate - UUID generado globalmente: 82c5289a-bd54-4a0d-8af5-fdb719228199 
+18:58:09.504 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMTg5ZGUzZWItYmZiYy00MGQ0LWFlNjgtZmM5YzcwOTg5NTQzIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4NywiaXNzIjoiRWNhdGNoLUJQTSJ9.M-SMUVlJsuyr_4DupmLZOs4eqCJSndj_R8QAfuWXlZfTlT1iSo_vIx0q8kbGhEbZFN4eTUlIK21aLDJZGJv-zmP2CnrnM4qG127OlVflaPWSo_Uc_e4ResV8yI3MEk18UbS4qcUe6rtlkcB8mQ4BEgU6dfBWfxkNwPTG4C9v64A
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 352
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"d922b551-0c0a-443f-8853-3cd9e980eec7","remitente":"jonhjar.guerrero@e-capture.io","email_asunto":"","email_cuerpo":"","fecha_recepcion":"","process_type_id":3,"archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:58:09.800 [main] DEBUG com.intuit.karate - response time in milliseconds: 295
+1 < 400
+1 < Date: Tue, 04 Nov 2025 23:58:09 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 122
+1 < Connection: keep-alive
+{"detail":"parsing time \"\" as \"2006-01-02T15:04:05Z07:00\": cannot parse \"\" as \"2006\"","error":"payload inválido"}
+
+18:58:09.804 [main] INFO  com.intuit.karate - karate.env system property was: null 
+18:58:09.805 [main] INFO  com.intuit.karate - UUID generado globalmente: bc18e6c5-6faf-47de-b609-94f2e735b4a5 
+18:58:09.808 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMTg5ZGUzZWItYmZiYy00MGQ0LWFlNjgtZmM5YzcwOTg5NTQzIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4NywiaXNzIjoiRWNhdGNoLUJQTSJ9.M-SMUVlJsuyr_4DupmLZOs4eqCJSndj_R8QAfuWXlZfTlT1iSo_vIx0q8kbGhEbZFN4eTUlIK21aLDJZGJv-zmP2CnrnM4qG127OlVflaPWSo_Uc_e4ResV8yI3MEk18UbS4qcUe6rtlkcB8mQ4BEgU6dfBWfxkNwPTG4C9v64A
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 376
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"d922b551-0c0a-443f-8853-3cd9e980eec7","remitente":"jonhjar.guerrero@e-capture.io","email_asunto":"","email_cuerpo":"","fecha_recepcion":"2025-10-09T14:04:05Z","process_type_id":"ABC","archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:58:10.107 [main] DEBUG com.intuit.karate - response time in milliseconds: 298
+1 < 400
+1 < Date: Tue, 04 Nov 2025 23:58:10 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 147
+1 < Connection: keep-alive
+{"detail":"json: cannot unmarshal string into Go struct field CreateProcessStartRequest.process_type_id of type int16","error":"payload inválido"}
+
+18:58:10.109 [main] INFO  com.intuit.karate - karate.env system property was: null 
+18:58:10.110 [main] INFO  com.intuit.karate - UUID generado globalmente: 124e730c-a020-4f7d-80e0-987deec793ce 
+18:58:10.112 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiMjIzM2E5ZjktMWIzMi00OTA0LTgyZGUtZjdmODVlMmY5M2RlIiwiZG9tYWluIjoiL3RyYW1pdGVzIiwidXNlcm5hbWUiOiJhZG1pbl9jb2xzIiwibmFtZSI6ImFkbWluaXN0cmFkb3IiLCJsYXN0bmFtZSI6ImNvbHN1YnNpZGlvIiwiZW1haWxfbm90aWZpY2F0aW9ucyI6ImFkbWluX2NvbHNAZS1jYXB0dXJlLmlvIiwiaWRlbnRpZmljYXRpb25fbnVtYmVyIjoiODAxODgyODQiLCJjbGllbnRfaWQiOjk5MjYsInJlYWxfaXAiOiIyMC4wLjMuMTQiLCJzZXNzaW9uX2lkIjoiMTg5ZGUzZWItYmZiYy00MGQ0LWFlNjgtZmM5YzcwOTg5NTQzIiwicm9sZXMiOlsiNGMzYmQzMTEtNGFhMy00YmVjLWIxOGYtNDZkZDg5MGE0MTkwIl0sInByb2plY3RzIjpbIjhjYWVlMzhkLTA3YjYtNGVkMC1iNjRmLTdjMWNlMzUyMjIyNCJdLCJjcmVhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJ1cGRhdGVkX2F0IjoiMDAwMS0wMS0wMVQwMDowMDowMFoiLCJjaGFuZ2VfZmlyc3RfcGFzc3dvcmQiOmZhbHNlfSwiaXBfYWRkcmVzcyI6IjIwLjAuMy4xNCIsImV4cCI6MTc2MjYwMDY4NywiaXNzIjoiRWNhdGNoLUJQTSJ9.M-SMUVlJsuyr_4DupmLZOs4eqCJSndj_R8QAfuWXlZfTlT1iSo_vIx0q8kbGhEbZFN4eTUlIK21aLDJZGJv-zmP2CnrnM4qG127OlVflaPWSo_Uc_e4ResV8yI3MEk18UbS4qcUe6rtlkcB8mQ4BEgU6dfBWfxkNwPTG4C9v64A
+1 > Content-Type: text/plain; charset=UTF-8
+1 > Content-Length: 17
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+$.process_type_id
+
+18:58:10.413 [main] DEBUG com.intuit.karate - response time in milliseconds: 299
+1 < 400
+1 < Date: Tue, 04 Nov 2025 23:58:10 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 93
+1 < Connection: keep-alive
+{"detail":"invalid character '$' looking for beginning of value","error":"payload inválido"}
+
+18:58:10.416 [main] INFO  com.intuit.karate - karate.env system property was: null 
+18:58:10.418 [main] INFO  com.intuit.karate - UUID generado globalmente: 4a32fe00-aaa9-4c84-b890-10a41e87e142 
+18:58:10.421 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer eyJc2ssss
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 372
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"d922b551-0c0a-443f-8853-3cd9e980eec7","remitente":"jonhjar.guerrero@e-capture.io","email_asunto":"","email_cuerpo":"","fecha_recepcion":"2025-10-09T14:04:05Z","process_type_id":3,"archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:58:10.718 [main] DEBUG com.intuit.karate - response time in milliseconds: 296
+1 < 401
+1 < Date: Tue, 04 Nov 2025 23:58:10 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 129
+1 < Connection: keep-alive
+1 < Www-Authenticate: Bearer realm="api", error="invalid_token", error_description="Token invÃ¡lido: token is malformed: token contains an invalid number of segments"
+{"error":"invalid_token","error_description":"Token inválido: token is malformed: token contains an invalid number of segments"}
+
+18:58:10.720 [main] INFO  com.intuit.karate - karate.env system property was: null 
+18:58:10.721 [main] INFO  com.intuit.karate - UUID generado globalmente: a3a4a63c-574e-4426-a4be-5abe700a870e 
+18:58:10.724 [main] DEBUG com.intuit.karate - request:
+1 > POST https://ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com/api/v1/cols/tramites/reception
+1 > Authorization: Bearer 
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 372
+1 > Host: ec-qa-colsubsidio-api-cols-tramites.ecatchbpm.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 > Accept-Encoding: gzip,deflate
+{"process_id":"d922b551-0c0a-443f-8853-3cd9e980eec7","remitente":"jonhjar.guerrero@e-capture.io","email_asunto":"","email_cuerpo":"","fecha_recepcion":"2025-10-09T14:04:05Z","process_type_id":3,"archivos_originales":[{"tipo_documental":"UUID","nombre_archivo":"Image_prueba_3.png","url_archivo":"\/colsubsidio-sftp-bucket\/colsubsidio\/qa-recepcion\/Image_prueba_2.pdf"}]}
+
+18:58:11.023 [main] DEBUG com.intuit.karate - response time in milliseconds: 299
+1 < 401
+1 < Date: Tue, 04 Nov 2025 23:58:11 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 68
+1 < Connection: keep-alive
+1 < Www-Authenticate: Bearer realm="api", error="invalid_request", error_description="Falta token Bearer"
+{"error":"invalid_request","error_description":"Falta token Bearer"}
+
+---------------------------------------------------------
+feature: classpath:conduitApp/feature/ProcesStared.feature
+scenarios: 11 | passed: 11 | failed:  0 | time: 3.9112
+---------------------------------------------------------
+
+18:58:11.212 [main] INFO  com.intuit.karate.Suite - <<pass>> feature 2 of 2 (0 remaining) classpath:conduitApp/feature/ProcesStared.feature
 Karate version: 1.5.0
 ======================================================
-elapsed:   1.92 | threads:    1 | thread time: 0.96 
-features:     1 | skipped:    0 | efficiency: 0.50
-scenarios:    1 | passed:     1 | failed: 0
+elapsed:  10.31 | threads:    1 | thread time: 9.32 
+features:     2 | skipped:    0 | efficiency: 0.90
+scenarios:   13 | passed:    13 | failed: 0
 ======================================================
 
 HTML report: (paste into browser to view) | Karate version: 1.5.0
@@ -773,8 +982,10 @@ file:///C:/Users/sandro%20v%20r/OneDrive%20-%20Universidad%20Nacional%20Agraria%
 ===================================================================
 
 ]]></system-out>
-    <system-err><![CDATA[Oct 31, 2025 2:06:14 PM net.masterthought.cucumber.ReportParser parseJsonFiles
+    <system-err><![CDATA[Nov 04, 2025 6:58:11 PM net.masterthought.cucumber.ReportParser parseJsonFiles
 INFO: File 'C:\Users\sandro v r\OneDrive - Universidad Nacional Agraria de la Selva\Desktop\selenium-eatch KARATE DSL\KARATE-ECATCH\target\karate-reports\conduitApp.feature.Processcomplet.json' contains 1 features
+Nov 04, 2025 6:58:11 PM net.masterthought.cucumber.ReportParser parseJsonFiles
+INFO: File 'C:\Users\sandro v r\OneDrive - Universidad Nacional Agraria de la Selva\Desktop\selenium-eatch KARATE DSL\KARATE-ECATCH\target\karate-reports\conduitApp.feature.ProcesStared.json' contains 1 features
 ]]></system-err>
   </testcase>
 </testsuite>

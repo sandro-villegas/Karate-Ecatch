@@ -1,0 +1,32 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <title>Karate Timeline</title>
+    <style>
+      body, html { font-family: arial, sans-serif; font-size: 11pt; }
+      #visualization { box-sizing: border-box; width: 100%; height: 300px; }
+      .vis-item.failed { background-color: #F2928C; }
+      .page-heading { padding: 0.5em; margin-bottom: 0.5em; background-color: lightcyan; border: 1px solid gray; }
+    </style>
+    <script src="res/vis.min.js"></script>
+    <link href="res/vis.min.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <div class="page-heading">
+      <a href="karate-summary.html">Summary</a>
+    </div>     
+    <div id="visualization"></div>
+    <script>
+var groups = [{"content":"main","id":1}];
+var items = [{"id":1,"group":1,"content":"conduitApp\/feature\/Processcomplet[1:10]","start":1762292294536,"end":1762292297504,"title":"conduitApp\/feature\/Processcomplet[1:10] 16:38:14.536-16:38:17.504 Proceso completado"},{"id":2,"group":1,"content":"conduitApp\/feature\/Processcomplet[2:27]","start":1762292297507,"end":1762292297828,"title":"conduitApp\/feature\/Processcomplet[2:27] 16:38:17.507-16:38:17.828 Proceso con error de solicitud (Bad Request)"},{"id":3,"group":1,"content":"conduitApp\/feature\/ProcesStared[1:10]","start":1762292298169,"end":1762292299116,"title":"conduitApp\/feature\/ProcesStared[1:10] 16:38:18.169-16:38:19.116 P-04 Enviar Recepcion de tramites (esenario Valido)"},{"id":4,"group":1,"content":"conduitApp\/feature\/ProcesStared[2:27]","start":1762292299120,"end":1762292299425,"title":"conduitApp\/feature\/ProcesStared[2:27] 16:38:19.120-16:38:19.425 P-06 Enviar Recepcion de tramites (esenario Invalido atributo process_id vacio)"},{"id":5,"group":1,"content":"conduitApp\/feature\/ProcesStared[3:34]","start":1762292299428,"end":1762292299728,"title":"conduitApp\/feature\/ProcesStared[3:34] 16:38:19.428-16:38:19.728 P-05 Enviar Recepcion de tramites (esenario Invalido atributo process_id duplicado)"},{"id":6,"group":1,"content":"conduitApp\/feature\/ProcesStared[4:40]","start":1762292299731,"end":1762292300044,"title":"conduitApp\/feature\/ProcesStared[4:40] 16:38:19.731-16:38:20.044 P-07 Enviar Recepcion de tramites (esenario Invalido atributo remitente formato incorrecto)"},{"id":7,"group":1,"content":"conduitApp\/feature\/ProcesStared[5:47]","start":1762292300047,"end":1762292300357,"title":"conduitApp\/feature\/ProcesStared[5:47] 16:38:20.047-16:38:20.357 P-08 Enviar Recepcion de tramites (esenario Invalido atributo remitente vacio)"}];
+</script>
+    <script>
+      var container = document.getElementById('visualization');
+      var timeline = new vis.Timeline(container);
+      timeline.setOptions({groupOrder: 'content'});
+      timeline.setGroups(new vis.DataSet(groups));
+      timeline.setItems(new vis.DataSet(items));
+    </script>
+  </body>
+</html>
